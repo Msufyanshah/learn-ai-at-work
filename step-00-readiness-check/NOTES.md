@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | 1. The two AI apps | Yes | Used the Step 00 prompt in Claude Desktop to check Copperleaf customers with credit limits above 10k, and confirmed it reads the real files from my project folder (Filesystem connector allowed on my local folder) |
 | 2. Files, folders and zip files | Yes | Zipped the whole clone folder as a test |
-| 3. Keeping your work with GitHub Desktop | Pending (will confirm after I commit, tag and push this file) | — |
+| 3. Keeping your work with GitHub Desktop | Yes | I commit, tag and push this file|
 | 4. Reading Markdown | Yes | Learned how to read Markdown (headings, lists, tables) |
 | 5. Spreadsheets | Yes | Opened invoices.csv from copperleaf in Excel and analysed it |
 | 6. Keeping data safe | Yes | Nothing needed. So far I have only given Claude data from the Step 00 requirements and Copperleaf's made-up files, none of my own or anyone's real data |

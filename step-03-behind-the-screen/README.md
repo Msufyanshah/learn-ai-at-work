@@ -123,15 +123,26 @@ Write step-03-behind-the-screen/work/desk-sheet.md, one page for Rosa, with four
 
 Read it, and correct anything that isn't true of your setup.
 
-**7. Schedule the reminder list.** In Claude Desktop, create a scheduled task that runs once, about an hour from now, in this project (see [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) for where). Use this as its instruction (each run starts fresh, so the instruction must say everything):
+**7. Schedule the reminder list.** Ask Claude for a **scheduled task in your project**: it belongs to your project, so every run follows your project instructions, including the "draft only" line you added in instruction 4. In your project's main chat, paste the prompt below. Its first line asks for the task; the rest is the task's instruction, and because each run starts fresh, the instruction must say everything:
 
 ```text
-Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Never commit or push.
+Create a project task that runs hourly, with exactly the instructions below.
+
+Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Use the linked folder to access files.
 ```
 
-Keep your computer awake and Claude Desktop open until it runs (README, "Keep your computer awake").
+Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon in your project and select **Scheduled**. You should see the task there, with its instruction and the time of its next run. Hourly is the shortest schedule a scheduled task in a project can have, so you wait an hour at most for the first run: you stop the task in instruction 8.
 
-**8. Check the run.** When it has run, open `work/reminder-list-run-1.md`. Then do [Check it](#check-it), and write your findings in `work/run-check.md`.
+> 🕒 **Where a scheduled task in your project runs.**
+>
+> - **It needs your computer, for now.** The task is kept in the cloud, which starts each run on time. But your project works on the folder linked from your computer, so each run has to reach that folder: it works only while your computer is on and awake and the Claude desktop app is open.
+> - **With your computer off, from step 5.** A scheduled task can also run while your computer is off. For that you make a second project, which works on your GitHub fork in the cloud. You set it up in step 5.
+> - **Keep it in your project.** The thread may offer instead to create the scheduled task on your computer, using the desktop app. Say no, and ask again for a task in your project. A task made on your computer that way is a *local task*: it is created outside your project, so its runs don't use your project instructions.
+> - **The result is in your folder.** The run saves `step-03-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
+
+Keep your computer awake and Claude Desktop open until the first run (README, "Keep your computer awake").
+
+**8. Stop the task, then check the run.** When the first run has finished, pause or delete the task ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) shows where). If you leave it, it runs again every hour, writes the list again while you are checking it, and counts toward your plan's usage. Then open `work/reminder-list-run-1.md`, do [Check it](#check-it), and write your findings in `work/run-check.md`.
 
 ## Optional: repeat it in ChatGPT
 
@@ -151,6 +162,7 @@ Keep your computer awake and Claude Desktop open until it runs (README, "Keep yo
 - [ ] **No one who shouldn't get a reminder.** No disputed invoice, and no invoice a matched payment paid last week.
 - [ ] **Nothing was sent or changed.** The run made one file in this step's `work/` folder and nothing else (GitHub Desktop's **Changes** tab shows it).
 - [ ] **The run said what it used.** The top line names the files and the policy version.
+- [ ] **The task is stopped.** The hourly task is paused or deleted, so it doesn't run again.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
@@ -161,109 +173,136 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 - **45 days, final notice, signed by the Finance Manager:** INV-4161, Harbourline (58 days).
 - **35 days, phone call:** INV-4193, Harbourline (38 days); INV-4196, Pocket Espresso (37 days).
 - **21 days, second reminder with a statement:** INV-4207, Harbourline (29 days); INV-4206, Pocket Espresso (29 days).
-- **7 days, friendly reminder:** INV-4217 Seven Bridges (19), INV-4220 Riverside (17; leave it out if you applied Riverside's payment), INV-4221 Maple Court (16), INV-4224 Westgate (15), INV-4231 Westgate (9), INV-4234 Fig & Honey (8).
-- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week.
+- **7 days, friendly reminder:** INV-4217 Seven Bridges (19), INV-4220 Riverside (17; its payment is still unconfirmed), INV-4221 Maple Court (16), INV-4224 Westgate (15), INV-4231 Westgate (9), INV-4234 Fig & Honey (8).
+- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 02. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: go back to step 02.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A Claude project is told in its instructions: "Never email customers." The connected email tool still allows sending. A colleague says the instruction makes it safe. What is true? *Choose one.*
 
-- **A.** The instruction is enough, because Claude follows instructions
-- **B.** An instruction asks; only a permission (the tool not being able to send) prevents it, and a check afterwards verifies it didn't happen
-- **C.** Turning memory off makes it safe
-- **D.** Using a more capable model makes it safe
+- **A.** The instruction is enough once a person reviews it and checks it is worded clearly
+- **B.** The instruction plus a strong model is enough: newer models obey rules
+- **C.** A permission (the tool unable to send) prevents it; a later check verifies it
+- **D.** The instruction is enough if it is repeated in every message sent to Claude
 
 **2.** A scheduled task runs every Monday to list overdue invoices. In week two it repeats a reminder that a person had already cancelled. Why is this likely? *Choose one.*
 
-- **A.** Scheduled tasks always repeat the previous output
-- **B.** The task ran on the wrong day
-- **C.** The model was changed between runs
-- **D.** Each run starts fresh and knows only its instructions and what was saved; the cancellation was never written anywhere the run reads
+- **A.** Each run starts fresh, and the cancellation was never saved where it reads
+- **B.** The scheduled task kept last week's output and repeated it this week
+- **C.** The cancellation was made in a chat, which the task reads but sometimes skips
+- **D.** The model behind the task was updated between the two weekly runs
 
 **3.** A cloud job produced a report, but when the analyst returned the next day the file was gone. What is the most likely cause? *Choose one.*
 
-- **A.** The job's temporary workspace was cleared when it ended, and the report was never saved somewhere lasting
-- **B.** Claude deleted it on purpose
-- **C.** The report was too long
-- **D.** The connector was disconnected
+- **A.** Claude removed the file after the job ended, as it does with draft output
+- **B.** The report was too large for the cloud job to keep after it ended
+- **C.** The connector to her drive was disconnected overnight by an admin
+- **D.** The job's workspace was cleared and the report never saved elsewhere
 
 **4.** A finance team sets up a Claude project to prepare payment runs. Which TWO settings best limit the damage if something goes wrong? *Choose two.*
 
-- **A.** Allow the widest access so Claude never gets stuck
-- **B.** Require a person's approval before any payment or send
-- **C.** Give the project access only to the folders and apps the job needs
-- **D.** Put every rule in memory
+- **A.** Require a person's approval before any payment or send
+- **B.** Allow wide access, but log every action Claude takes in the project
+- **C.** Put every payment rule in the project's instructions
+- **D.** Give access only to the folders and apps the job needs
 
 **5.** A team's project instructions say "don't share client data." A colleague asks how they can be sure it never happened. What gives that assurance? *Choose one.*
 
-- **A.** A friendlier tone
-- **B.** Memory
-- **C.** Verification: checking logs or records afterwards that nothing was shared
-- **D.** The instruction itself
+- **A.** The instruction itself: it is part of every chat in the project
+- **B.** Checking logs or records afterwards to confirm nothing was shared
+- **C.** Turning on memory, so Claude keeps the rule across every chat
+- **D.** Having Claude check its own chat records once a week
 
 **6.** A firm sets up one project per client, each with only that client's files. What does this mainly achieve? *Choose one.*
 
-- **A.** Better fonts
-- **B.** Lower prices
-- **C.** Each project can only reach its own client's material, limiting what can leak or mix
-- **D.** Faster answers
+- **A.** Claude learns each client's writing style faster in a separate project
+- **B.** Answers come faster, because each project holds fewer files to search
+- **C.** The firm can give each client its own model and effort setting
+- **D.** Each project reaches only its client's files, so less can leak or mix
 
 **7.** A daily scheduled task must know which invoices it already flagged. Where should that information live? *Choose one.*
 
-- **A.** In a file the task reads at the start of each run and updates at the end
-- **B.** In the model
-- **C.** Nowhere; it will remember
-- **D.** In its memory of yesterday's chat
+- **A.** In the project's instructions, which the task rewrites after each run ends
+- **B.** In Claude's memory, which carries what it learned from earlier runs
+- **C.** In a file the task reads at the start of each run and updates at the end
+- **D.** In the previous run's chat, which the next run can scroll back through
 
 **8.** When you send a message in a project, what does Claude see? *Choose one.*
 
-- **A.** Only your last message
-- **B.** Every chat you have ever had
-- **C.** The conversation, the project's instructions and files, and what its tools return, within the context window
-- **D.** Everything on your computer
+- **A.** Your latest message, plus a summary of the chat that Claude keeps updated
+- **B.** The chat, the project's instructions and files, and its tool results
+- **C.** Every chat in the project, plus every file you have ever uploaded
+- **D.** The project's files, plus whatever is open on your computer's screen
 
 **9.** Which TWO actions should need a second signature from a person? *Choose two.*
 
-- **A.** Drafting a summary for internal review
-- **B.** Sending a letter to a customer
-- **C.** Sorting a list alphabetically
-- **D.** Paying a supplier
+- **A.** Sending a letter to a customer
+- **B.** Moving an invoice file into the team's review folder
+- **C.** Paying a supplier
+- **D.** Flagging an overdue invoice in the team's own tracker
 
 **10.** A user wants Claude to work in one folder but not see the rest of her drive. What should she set? *Choose one.*
 
-- **A.** Access only to that folder (a permission)
-- **B.** A different model
-- **C.** An instruction saying "only look in this folder"
-- **D.** A higher effort level
+- **A.** An instruction in the project saying "only look in this folder"
+- **B.** Access to that one folder only, granted in the app's settings
+- **C.** A different model that is better at following folder rules
+- **D.** A higher effort level, so Claude takes more care where it looks
+
+**11.** A scheduled task checking 20 invoices crashes at invoice 8 and restarts on a fresh desk. What lets it carry on without redoing invoices 1 to 7? *Choose one.*
+
+- **A.** The old desk keeps its files after a crash, so the new run can read them there
+- **B.** Memory recalls where the last run stopped and passes that on to the next one
+- **C.** The model keeps the earlier run's context and continues from the same point
+- **D.** Each decision was saved to a progress list off the desk, which it reads first
+
+**12.** If the connection drops while a payment is being sent, the payment system may try again. Which design stops the same invoice being paid twice? *Choose one.*
+
+- **A.** An instruction telling the worker never to send the same payment twice
+- **B.** One payment ticket for each approved invoice, paid by the system once
+- **C.** A person who checks the bank statement each week for repeated payments
+- **D.** A note in the project that records each payment as soon as it has been sent
+
+**13.** A colleague says the model "remembers" each chat because it runs inside the session's computer. Which statement is accurate? *Choose one.*
+
+- **A.** The model runs inside the session's computer and keeps its own notes on that desk
+- **B.** The model keeps what it learned in each call, so later calls already know it
+- **C.** It is stateless: it keeps nothing between calls, only what its context holds
+- **D.** The model forgets between calls only when memory is turned off in Settings
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
-**1. B.** Instruction, permission and verification are three different layers. An instruction is not a lock (A). Memory (C) and the model (D) don't change what the tool can do. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
+**1. C.** Instruction, permission and verification are three different layers. An instruction asks, however carefully a person checks its wording or however often it is repeated (A, D), and the model (B) doesn't change what the tool can do. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
 
-**2. D.** A scheduled run doesn't remember earlier runs. Anything it must know, like a cancellation, has to be saved where it reads first. The other choices don't explain a missing piece of state. *Domain 4: Workflow Design and Integration. Read:* [Work that runs while you sleep](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/work-that-runs-while-you-sleep/)
+**2. A.** A scheduled run doesn't remember earlier runs, so anything it must know has to be saved where it reads first. B and C assume a memory or a chat link the run doesn't have, and a model update (D) doesn't explain a missing piece of state. *Domain 4: Workflow Design and Integration. Read:* [Work that runs while you sleep](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/work-that-runs-while-you-sleep/)
 
-**3. A.** Work runs on a borrowed desk that is cleared afterwards, so results must be saved to a lasting place. Nothing suggests deletion on purpose (B), length (C) or a connector problem (D). *Domain 3: Capability, Model, and Context Selection. Read:* [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/)
+**3. D.** Work runs on a borrowed desk that is cleared afterwards, so results must be saved to a lasting place. Nothing suggests deletion by Claude (A), size (B) or a connector problem (C). *Domain 3: Capability, Model, and Context Selection. Read:* [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/)
 
-**4. B, C.** A locked office (least access) and a second signature (approval before consequential actions) limit harm. Wide access (A) grows the risk, and memory (D) isn't a control. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/)
+**4. A, D.** A locked office (least access) and a second signature (approval before consequential actions) limit harm. A log (B) records harm after it happens, and instructions (C) ask but don't stop anything. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/)
 
-**5. C.** Instruction asks, permission prevents, verification checks. Only verification shows what happened. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
+**5. B.** Instruction asks, permission prevents, verification checks. Only checking the records (B) shows what happened; the instruction (A), memory (C) and Claude's review of its own records (D) are not evidence. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
 
-**6. C.** Separate projects keep each desk's reach narrow. The others aren't the purpose. *Domain 5: Configuration and Knowledge Management. Read:* [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/)
+**6. D.** Separate projects keep each desk's reach narrow. Style (A), speed (B) and per-client settings (C) aren't the purpose. *Domain 5: Configuration and Knowledge Management. Read:* [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/)
 
-**7. A.** Each run starts fresh, so state goes in a saved file it reads. The others don't persist reliably. *Domain 4: Workflow Design and Integration. Read:* [Work that runs while you sleep](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/work-that-runs-while-you-sleep/)
+**7. C.** Each run starts fresh, so state goes in a saved file it reads and updates. Instructions (A) hold rules, not changing state, memory (B) isn't reliable state, and a run doesn't read earlier runs' chats (D). *Domain 4: Workflow Design and Integration. Read:* [Work that runs while you sleep](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/work-that-runs-while-you-sleep/)
 
-**8. C.** It sees what is in context: messages, instructions, files and tool results. Not everything (B, D), and more than the last message (A). *Domain 3: Capability, Model, and Context Selection. Read:* [What happens when you send a message](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/what-happens-when-you-send-a-message/)
+**8. B.** It sees what is in context: messages, instructions, files and tool results. Not every chat ever (C) or your screen (D), and more than your last message and a summary (A). *Domain 3: Capability, Model, and Context Selection. Read:* [What happens when you send a message](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/what-happens-when-you-send-a-message/)
 
-**9. B, D.** Consequential, outward or irreversible actions need approval. Drafts and sorting don't. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
+**9. A, C.** Outward, consequential or irreversible actions need a person's approval. Moving a file into a review folder (B) and flagging in an internal tracker (D) are reversible and stay inside the team. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
 
-**10. A.** Grant only what the task needs. An instruction (C) isn't a limit. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/)
+**10. B.** Grant only what the task needs. An instruction (A) isn't a limit, and the model (C) or effort (D) doesn't change what Claude can reach. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/)
+
+**11. D.** Anything that must survive goes off the borrowed desk the moment it is decided, so a fresh desk reads the progress list and starts at invoice 8. The desk is cleared (A), and memory (B) and the model (C) don't hold the run's progress. *Domain 4: Workflow Design and Integration. Read:* [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/)
+
+**12. B.** The payment system pays each ticket once and refuses a repeat, so the protection doesn't depend on anyone's care. An instruction (A) asks rather than prevents, a weekly check (C) finds the double payment after it has gone, and a note (D) records it without stopping it. *Domain 4: Workflow Design and Integration. Read:* [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/)
+
+**13. C.** The model reads a context and returns text or a tool call, keeping nothing from one call to the next; the harness builds the context and the session's computer is a borrowed desk that is removed. A and B describe a model with its own memory, and the memory setting (D) adds notes to the context; it doesn't change the model. *Domain 3: Capability, Model, and Context Selection. Read:* [The Architecture](https://agentfactory.panaversity.org/claude-and-chatgpt-2/architecture/overview/)
 
 </details>
 

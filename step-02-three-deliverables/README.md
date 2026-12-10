@@ -2,11 +2,11 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Turn one piece of receivables work into the three things a business actually uses: a spreadsheet, a document and a short deck. From Copperleaf's open invoices you make an aged receivables sheet, a one-page memo on the accounts most overdue, and five slides for the owner's Monday meeting, and you save each one where the team can find it.
+Turn one piece of receivables work into the three things a business actually uses: a sheet, a doc and a short deck. From Copperleaf's open invoices you make them as Claude **artifacts**, live pieces of work that you keep editing: an aged receivables sheet, a one-page memo on the accounts most overdue, and five slides for the owner's Monday meeting. You improve the memo together with Claude, and when all three are final you save a copy of each as a file in your folder, where the team can find it.
 
 > 🍃 **Copperleaf's ask:** Amira, Copperleaf's owner, asks every month how much customers owe and who is late. She wants one sheet she can sort, one page she can read, and slides she can show the bank.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6a, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6a, and after the checks. Your artifacts stay in Claude's **Artifacts** tab between sittings. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
 ## Learn first
 
@@ -24,7 +24,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 ## Why this step matters
 
-In step 1 the AI gave you a table and a page of text. Real work arrives in other shapes: a spreadsheet someone sorts and filters, a document someone signs, slides someone presents. The apps can now make all three as real files. The skill is not "make slides". It is keeping one set of facts true in every shape: if the sheet says customers owe one amount and the slides say another, the bank stops trusting all of it.
+In step 1 the AI gave you a table and a page of text. Real work arrives in other shapes: a spreadsheet someone sorts and filters, a document someone signs, slides someone presents. Claude can now make all three as **artifacts**: a live sheet, doc or deck that stays in your Claude account and that you, and Claude, keep editing. A file you save from an artifact is only a copy: it doesn't change when the artifact does, so you save copies last, once the work is final. The skill is not "make slides". It is keeping one set of facts true in every shape: if the sheet says customers owe one amount and the slides say another, the bank stops trusting all of it.
 
 An **aged receivables report** sorts what customers owe by how late it is. It is one of the first things an owner, an auditor or a bank asks for, so it is worth getting exactly right.
 
@@ -32,23 +32,24 @@ An **aged receivables report** sorts what customers owe by how late it is. It is
 
 - How to ask for a deliverable in the form its reader needs: a sheet, a document or a deck.
 - How to make three deliverables from one set of figures, so they agree.
-- Where each app saves what it makes, and how to keep it in your folder.
+- The difference between an artifact you keep editing and a file you save from it, and how to keep a copy in your folder.
+- Four ways to improve a doc: type in it yourself, ask Claude about some selected words, leave a comment for Claude, or ask in the chat. A sheet and a deck change in the same ways: type in them, ask Claude about a part, or ask in the chat.
+- How to check who can open an artifact before anyone else sees it.
 - How to check a deliverable's numbers against its sources, not against each other.
 - Optional, on a paid plan: when a connector to your data beats uploading a file.
 
 ## What you will make
 
-All in this step's `work/` folder:
+Three artifacts in Claude, which stay in its **Artifacts** tab, and a copy of each in this step's `work/` folder:
 
-- `work/claude/aged-receivables.xlsx`: every open invoice with its customer, due date, days overdue and age band, and a summary of totals by band and by customer
-- `work/claude/overdue-memo.docx`: a one-page memo to Amira on the accounts most overdue, with what the policy says to do about each
-- `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
+- The sheet **Copperleaf aged receivables**, saved as `work/claude/aged-receivables.xlsx`: every open invoice with its customer, due date, days overdue and age band, and a summary of totals by band and by customer
+- The doc **Overdue accounts memo**, saved as `work/claude/overdue-memo.docx`: a one-page memo to Amira on the accounts most overdue, with what the policy says to do about each
+- The slides **Monday meeting**, saved as `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
 - `work/claude/figures.csv`: the checked figures every later step uses
 - Optional: `work/chatgpt/`, the same files made in ChatGPT
-- `work/my-checks.md`: the three totals you worked out by hand, and whether all three deliverables agree
+- `work/my-checks.md`: Rosa's decisions on the eight payments that need a person, the three totals you worked out by hand, and whether all three deliverables agree
 - Optional, on a paid plan: `work/dashboard-note.md`, on the same view built as a dashboard through a connector
-- `work/memo-rounds.md`: the memo's review rounds with the Dr. Gilsdorf method, each with its grade, and the second AI's review
-- `NOTES.md`: where Claude saved each file (and, if you used ChatGPT, how the two compared)
+- `NOTES.md`: the name of each artifact and where its copy is saved, one line for each of the four ways you improved the memo, one line for each of the three ways you changed the slides, and (if you used ChatGPT) how the two apps compared
 
 ## Key concepts
 
@@ -56,7 +57,8 @@ All in this step's `work/` folder:
 - **Age band:** a range of days overdue, here: not yet due, 1 to 30 days, 31 to 60, 61 to 90 and over 90.
 - **Days overdue:** the number of days from an invoice's due date to the report date. Copperleaf's report date is Monday 2 November 2026.
 - **Deliverable:** a finished piece of work in the form its reader uses, such as a sheet, a document or a deck.
-- **The Dr. Gilsdorf method:** improving a piece of work in many small rounds, by asking the best available AI to review and grade it out of 10 each time, and finishing with an independent review from a different AI.
+- **Artifact:** a live doc, deck or sheet that you keep editing. It is kept in your Claude account, in the Artifacts tab and in the chat that made it, and it starts private.
+- **Copy:** a file saved or exported from an artifact, such as a Word or Excel file. It doesn't update when the artifact changes.
 - **Connector:** a link that lets the app read from another service, such as Google Drive, instead of a file you upload.
 
 ## Do it with Claude
@@ -65,14 +67,21 @@ All in this step's `work/` folder:
 
 **1. Sync and open your project.** Sync your fork and pull in GitHub Desktop, as in step 1. Then open your Claude project's main chat for this step.
 
-**2. Check that Claude can make files.** In Claude Desktop, **Settings → Capabilities** must have file creation turned on (Step 00, A6). Without it, Claude can describe a spreadsheet but can't make one.
+**2. Check that Claude can make artifacts and files.** In Claude Desktop, **Settings → Capabilities** must have **Create and edit files** turned on (Step 00, A6). Without it, Claude can describe a spreadsheet but can't make one. Then find the **Artifacts** tab in Claude's sidebar: the sheet, doc and slides you make in this step will stay there.
 
-**3. Settle the figures first.** One set of figures, then three shapes. Paste:
+> 🆓 **On the free route:** docs and slides work on every plan, but sheets need a paid plan. Make the book's free-plan version instead: in instruction 5, ask for a doc called "Aged receivables sheet" that holds only the two tables, and in instruction 8 save it as a Word copy, `work/claude/aged-receivables.docx`. Its totals are Claude's own arithmetic, not formulas, so add the band totals up yourself in [Check it](#check-it). Without a project on your folder, download each copy from the chat and move it into `work/claude/` yourself (Step 00, A9).
+
+**3. Settle the figures first.** One set of figures, then three shapes. First, Rosa has read your step 01 summary and decided on the eight payments that need a person. Write her decisions in your own words in `work/my-checks.md`, under the heading "Rosa's decisions":
+
+- **Apply three, as the files show:** PAY-9035's 50.49 to INV-4247 as a part payment (50.50 stays open); 281.05 of PAY-9036 to INV-4242, with the 120.00 extra held as unallocated (policy 8.1); and PAY-9038 to INV-4197 (1,395.69) and INV-4256 (1,442.92), as Westgate's remittance (`emails/04`) shows.
+- **Hold the other five as unallocated:** Riverside's PAY-9037 until Ben confirms with the customer what it pays (you do that in step 07), and PAY-9039, PAY-9040, PAY-9041 and PAY-9042 until the customer is contacted (policy 8.2).
+
+Then paste:
 
 ```text
 I'm doing Step 02 of the bootcamp. First, settle the figures, and make no deliverables yet.
 
-Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply only rows marked "matched", and anything I noted in step-01-first-whole-job/work/my-checks.md. Leave every "needs a person" payment unapplied.
+Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply the rows marked "matched" (with any correction I noted in step-01-first-whole-job/work/my-checks.md), and the three payments Rosa approved under "Rosa's decisions" in step-02-three-deliverables/work/my-checks.md, exactly as she approved them. Leave every other "needs a person" payment unapplied, and give me the total left unallocated.
 
 Then, as of Monday 2 November 2026, list every invoice still open, with customer, invoice date, due date, amount still open, days overdue (2 November minus the due date) and age band: not yet due, 1-30, 31-60, 61-90, over 90. Keep disputed invoices out of the bands and show them on their own line.
 
@@ -84,62 +93,81 @@ Save it as step-02-three-deliverables/work/claude/figures.csv and tell me: the t
 **5. Make the sheet.** Paste:
 
 ```text
-Using only step-02-three-deliverables/work/claude/figures.csv, make an Excel workbook, step-02-three-deliverables/work/claude/aged-receivables.xlsx, with two sheets:
+Using only step-02-three-deliverables/work/claude/figures.csv, make a sheet called "Copperleaf aged receivables" with two tabs:
 1. "Invoices": every row, with a filter on the header row, sorted by days overdue, oldest first.
-2. "Summary": the total in each age band and the disputed total, using formulas that add up the Invoices sheet (not typed numbers), then one row per customer with its total and its oldest days overdue.
-Tell me which cells hold the grand total.
+2. "Summary": the total in each age band and the disputed total, using formulas that add up the Invoices tab (not typed numbers), then one row per customer with its total and its oldest days overdue.
+Tell me which cell holds the grand total. Don't save a file yet.
 ```
+
+Open the sheet and click the grand total: it should show a formula, not a typed number.
+
+**5a. Work in the sheet yourself (about 10 minutes).** A sheet is live too: you and Claude edit the same cells ([Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)). On the free route, your table is in a doc, so skip this and go on to instruction 6.
+
+1. **Ask Claude about some cells.** On the Summary tab, select one band total, right-click and choose **Ask Claude**. Ask which rows of the Invoices tab it adds up, and check the answer against the formula you see.
+2. **Type in it yourself.** In an empty cell, type your own SUM of the open amounts on the Invoices tab. It should equal the grand total. Then delete your cell.
+3. **Look at the version history.** Open **Version history** and see the versions Claude and you have made. Don't restore one: restoring an old version also removes every edit made after it.
 
 **6. Make the memo.** Paste:
 
 ```text
-Using the same figures and copperleaf/policies/credit-and-collections-policy.md, write a one-page Word memo to Amira, step-02-three-deliverables/work/claude/overdue-memo.docx. Cover: the total owed, how much is overdue, and the accounts with any invoice more than 30 days overdue. For each of those accounts, say what the policy's reminder schedule (section 5) and hold rule (section 4) call for now, citing the section. Recommend nothing the policy doesn't support, and mark anything that needs Rosa's or Amira's decision.
+Using the same figures and copperleaf/policies/credit-and-collections-policy.md, write a one-page doc to Amira called "Overdue accounts memo". Don't save a file yet. Cover: the total owed, how much is overdue, and the accounts with any invoice more than 30 days overdue. For each of those accounts, say what the policy's reminder schedule (section 5) and hold rule (section 4) call for now, citing the section. Recommend nothing the policy doesn't support, and mark anything that needs Rosa's or Amira's decision.
 ```
 
-**6a. Improve the memo: the Dr. Gilsdorf method (about 45 minutes).** Good writing is rewritten, many times, in small steps. Zia Khan, who leads this bootcamp, learned this from Dr. Gilsdorf, a business communication professor at Arizona State University, and calls this way of working with AI the **Dr. Gilsdorf method**: ask the best model you have to review and grade your work out of 10, improve it a little, and repeat; then, as a last step, give it to a *different* AI for an independent review and bring that review back. Iteration is the key. The book describes it in [How the Panaversity team works, "How do we improve the work?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work). Try it on the memo:
+**6a. Improve the memo together (about 20 minutes).** A doc is live: you and Claude both work on it. Open the memo and improve it once in each of the book's four ways ([Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)):
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/gilsdorf-method-dark.png">
-  <img src="../assets/gilsdorf-method-light.png" alt="Start with your draft. Ask the best AI you have to run the checks, such as every figure matching its source, and grade the work out of 10. Improve it in one small step, then check and grade again, and repeat until every check passes and the grade reaches 9.5. Then give the work to a different AI for an independent review, without the first AI's grades, paste that review back into your first AI, fix what is right and run the checks again. You check the facts and read every change before you commit it. A failed check always outweighs a grade." width="100%">
-</picture>
-
-1. **Round 1: review and grade.** Paste:
+1. **Type in it yourself,** for a small fix, such as a heading or a word you would put differently.
+2. **Select some words and click Edit with Claude** (your app may show **Ask Claude**), to change only those words, for example to make one paragraph shorter.
+3. **Select some words and click Comment,** for a change you want explained. **@Claude** is already in the comment box: write what you want changed, for example `cite the policy section for this hold`, and send it with **Send to Claude** ticked. Claude makes the change and says why.
+4. **Ask in the chat,** for a big change. Paste:
 
    ```text
-   Review step-02-three-deliverables/work/claude/overdue-memo.docx as Amira, Copperleaf's owner, would read it. Grade it out of 10, and list the three changes that would raise the grade most, in order. Don't change the memo yet. Save the grade and the list as "Round 1" in step-02-three-deliverables/work/memo-rounds.md.
+   In the Overdue accounts memo, put the decisions that need Rosa or Amira in a short list at the top. Keep every figure exactly as it is in figures.csv, and tell me what you changed.
    ```
 
-2. **Improve in a small step.** Read the list, decide which changes you agree with, and ask for only those: `Make changes 1 and 2 from Round 1, and nothing else. Keep every figure exactly as it is in figures.csv.`
-3. **Rounds 2 and 3.** Ask for the review and grade again (`Same review, as "Round 2"`), and improve again. Stop when the grade stops rising, or after three rounds.
-4. **A second AI's review.** If you have Codex, OpenAI's agent app, open your bootcamp folder in it, point it to the memo and `figures.csv`, and add `Review only. Don't change any files.` to the prompt below. Otherwise, in ChatGPT, attach the memo and `figures.csv`. With neither, use a fresh Claude chat that has never seen the memo: an incognito chat outside your project ([Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)), with the same two files attached. A different AI notices more, but a fresh chat is still independent of the one that wrote the memo. Then paste:
-
-   ```text
-   Review this memo for Copperleaf's owner. Grade it out of 10 and list what would most improve it. Say if any figure doesn't match figures.csv.
-   ```
-
-   Copy the answer into `memo-rounds.md` as "Second AI" (or "Fresh Claude chat"), then paste it back into your Claude thread: `Here is an independent review from another AI. Which points do you agree with, and which not? Make only the ones I approve:` followed by the points you approve.
-5. **Record it.** In `memo-rounds.md`, keep the grade from each round in a short table.
-
-> ⚠️ **A grade is an opinion, not a check.** An AI can give a 9 to a memo with a wrong number in it, and two AIs can disagree. The method makes writing clearer; it doesn't make facts true. You still check every figure yourself (instruction 9). And only share work with another AI company when you are allowed to: Copperleaf's files are made up, but at your own job, confidential content stays with the tools your organization has approved.
+After each change, check that no figure moved. In `NOTES.md`, write one line for each way: what you asked for and what Claude did. Grading a piece of work in rounds and getting a second AI's review is the [Dr. Gilsdorf method](../step-04-second-opinion/README.md#the-dr-gilsdorf-method), which you learn in step 04.
 
 **7. Make the slides.** Paste:
 
 ```text
-Using the same figures, make five slides for Amira's Monday meeting, step-02-three-deliverables/work/claude/monday-slides.pptx: 1) title and report date, 2) total owed and how much is overdue, 3) a bar chart of the age bands, 4) the five largest balances, 5) what needs a decision this week. Every number must come from figures.csv. Put the source file and date in a small footer on slides 2 to 5.
+Turn the Overdue accounts memo into five slides for Amira's Monday meeting, called "Monday meeting": 1) title and report date, 2) total owed and how much is overdue, 3) a bar chart of the age bands, 4) the five largest balances, 5) what needs a decision this week. Every number must come from figures.csv. Put the source file and date in a small footer on slides 2 to 5. Don't save a file yet.
 ```
 
-**8. Open all three.** Open each file from your folder in its app (Excel, Numbers or Google Sheets for the sheet; Word or Pages for the memo; PowerPoint or Keynote for the slides). If a file won't open, tell Claude which one and what you saw.
+Then change the deck once in each of the book's three ways ([Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)), and check after each change that no figure moved:
+
+1. **Type in it yourself,** for a small fix, such as a shorter slide title.
+2. **Leave a comment for Claude.** Click **Comment**, click a slide or a box on it, write the change you want, and send it with **Send to Claude** ticked.
+3. **Ask in the chat,** for a big change. Paste:
+
+   ```text
+   In the Monday meeting slides, show the amount on each bar of the age-band chart on slide 3, exactly as in figures.csv, with no rounding. Tell me what you changed.
+   ```
+
+Present the deck as Amira would see it: click **Present**, press **F** for full screen, and move through it with the arrow keys. Press **Escape** to end.
+
+**7a. Check who can open them.** A new artifact is private: only you can open it until you share it. Open **Share** on the sheet, the memo and the slides, and confirm that each one is still open only to you. Don't share them: nothing goes to anyone before the checks are done and the right person has signed. And open artifacts other people share with you only if you trust them: a page can hide instructions that try to trick an AI.
+
+**8. Save a copy of each, last.** A copy doesn't change when its artifact does, so save the copies only now that all three are final. Paste:
+
+```text
+Save a copy of each artifact in step-02-three-deliverables/work/claude/: the "Copperleaf aged receivables" sheet as aged-receivables.xlsx, the "Overdue accounts memo" doc as overdue-memo.docx and the "Monday meeting" slides as monday-slides.pptx. Don't change the artifacts. Never commit or push.
+```
+
+If saving into the folder fails, export each one yourself (for the doc, the arrow beside its name, then **Export**) and move the file into `work/claude/`. Then open each copy in its app (Excel, Numbers or Google Sheets for the sheet; Word or Pages for the memo; PowerPoint or Keynote for the slides). If one won't open, tell Claude which one and what you saw.
+
+See for yourself that a copy is only a copy: type one word into the memo artifact, open `overdue-memo.docx` again and see that the word isn't there, then delete the word from the artifact. If you change an artifact later, save its copy again.
 
 **9. Check them.** Do the rest of [Check it](#check-it), and write your results in `work/my-checks.md`.
 
-**10. Optional, on a paid plan: a connector.** Copy the `copperleaf` folder's CSV files into a folder in your own Google Drive. In Claude, connect Google Drive (**Settings → Plugins**), and ask for the same summary as a dashboard that reads from that Drive folder, following the book's [Data, "Going further"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/). In `work/dashboard-note.md`, write when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
+**10. Optional, on a paid plan: a dashboard through a connector.** Put your checked `step-02-three-deliverables/work/claude/figures.csv` in a folder in your own Google Drive and open it as a Google Sheet. (Use `figures.csv`, not `copperleaf/invoices.csv`: the invoices file is from before last week's payments, so its total can't match your sheet.) In Claude, connect Google Drive, and Google Sheets if your app lists it separately (**Settings → Plugins**). Then ask for the age bands and the five largest balances as a Claude Data dashboard that reads from that Google Sheet. Check it the way the book's [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/) page says: open the query behind the total owed and answer three questions (what is counted, which dates, what is left out), then check that the total is the same as your sheet's grand total. (The book's "Going further" does the same with a BigQuery practice dataset.) In `work/dashboard-note.md`, write what the query showed, when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
+
+**11. Optional: one more kind of artifact.** The book shows three more forms a piece of work can take: [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/), [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/). Try one with the same figures, for example a whiteboard that plans Monday's chase-up calls (Whiteboards need a paid plan), or a one-page printable handout of the age bands. In `NOTES.md`, write which reader it would suit better than the sheet, the doc or the slides, and why.
 
 ## Optional: repeat it in ChatGPT
 
 > **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
 1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `copperleaf/invoices.csv`, `copperleaf/policies/credit-and-collections-policy.md` and your checked `step-01-first-whole-job/work/claude/payment-matches.csv` (or your `work/chatgpt/` copy, if you work only in ChatGPT).
-2. Paste the prompts from instructions 3, 5, 6 and 7 in turn, changing `work/claude/` to `work/chatgpt/` and asking for each file to download.
+2. Paste the prompts from instructions 3, 5, 6 and 7 in turn, changing `work/claude/` to `work/chatgpt/` and asking for each one as a file to download. (ChatGPT's own pages and slides live in **Space**, on Pro, Business and Enterprise plans; a file to download works on every plan.)
 3. Download the files into `work/chatgpt/`, open each one, and run the same checks.
 4. In `NOTES.md`, compare: did both apps get the same band totals? Which made the better sheet, memo and slides, and why? Where did each app save the files before you downloaded them?
 
@@ -151,14 +179,18 @@ Using the same figures, make five slides for Amira's Monday meeting, step-02-thr
 - [ ] **Three ages, by hand.** Pick three invoices: one not yet due, one in 1 to 30 days and one of the oldest. Work out each one's days overdue yourself from its due date to 2 November 2026, and check its band.
 - [ ] **The payments really were applied.** Pick two invoices that a matched payment paid last week. Neither should appear as open.
 - [ ] **The disputed invoice is on its own line,** and is not counted as overdue in the bands.
-- [ ] **The sheet uses formulas.** Click a band total on the Summary sheet. The formula bar shows a formula, not a typed number.
+- [ ] **The sheet uses formulas.** In the sheet artifact, click a band total on the Summary tab. It shows a formula, not a typed number. (On the free route, your table in a doc has no formulas: add each band total up yourself instead.)
+- [ ] **The formulas cover every row.** A formula that stops at the old last row is a common mistake. Add a test row at the bottom of the Invoices tab with an open amount of 1,000.00 and a due date after 2 November 2026. The grand total and the not-yet-due total should each rise by exactly 1,000.00. Then delete the test row and check that both totals are back. (Not on the free route: there you add the totals up yourself.)
 - [ ] **All three agree.** The total owed and the overdue total are the same in the sheet, the memo and the slides.
+- [ ] **No rounded figures.** The slides show each figure exactly as the sheet does, such as 36,878.25, not "36.9k": a rounded number can hide a mistake.
+- [ ] **All three are still private.** On each artifact, **Share** shows that only you can open it.
+- [ ] **The copies match.** Each copy in `work/claude/` shows the same total owed as its artifact, and the memo copy has the changes you made in instruction 6a.
 - [ ] **Every policy claim in the memo is right.** Open the policy at each section the memo cites and check it says that.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-If you left Riverside's 495.46 unapplied (the safer choice), your figures as of 2 November 2026 should be:
+With Rosa's three decisions applied and the other five payments held, so that **2,413.22** is unallocated, your figures as of 2 November 2026 should be:
 
 | Band | Amount |
 | --- | --- |
@@ -170,108 +202,153 @@ If you left Riverside's 495.46 unapplied (the safer choice), your figures as of 
 | Disputed (INV-4199, on its own line) | 1,084.06 |
 | **Total still open** | **36,878.25** |
 
-The overdue total (1 to 90 days) is **17,765.64**. If you applied Riverside's payment to INV-4220, the 1 to 30 band is 11,946.45 and the total is 36,382.79. Either way, the sheet, the memo and the slides must all show the same figures.
+The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40**, the run applied only the exact matches and left out Rosa's decisions; if it is 36,382.79, it applied Riverside's payment, which nobody has confirmed yet. The sheet, the memo and the slides must all show the same figures.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A sales director wants the quarter's pipeline as something she can sort and filter, plus a one-page note for the board. Which pair of deliverables fits each reader? *Choose one.*
 
-- **A.** A spreadsheet for the director and a short document for the board
-- **B.** A long chat reply for both
-- **C.** A slide deck for both
-- **D.** A document for the director and a spreadsheet for the board
+- **A.** A sorted table in a long chat reply, which both readers can copy from
+- **B.** One slide deck for both, with the detailed figures in an appendix
+- **C.** A spreadsheet for the director and a short document for the board
+- **D.** A document for the director and a spreadsheet the board can filter
 
 **2.** Claude builds an aged receivables sheet and a memo from it. The memo says 12,400 is over 90 days overdue; the sheet's over-90 column totals 11,900. What should the reviewer do? *Choose one.*
 
-- **A.** Trust the memo, since it was written last
-- **B.** Recompute the over-90 total from the invoice file, then correct whichever deliverable is wrong
-- **C.** Delete both and start again
-- **D.** Average the two figures
+- **A.** Trust the memo: it was written after the sheet was checked
+- **B.** Change the sheet's column to 12,400, so the memo and the sheet agree
+- **C.** Ask Claude which figure is right and fix the other one to match
+- **D.** Recompute the over-90 total from the invoices; fix the wrong one
 
-**3.** After a long session, an analyst's chart exists only inside the chat. Next week she can't find it. What would have prevented this? *Choose one.*
+**3.** An accountant saved a Word copy of a doc artifact for the auditor, then fixed a wrong total in the artifact. What is true of the Word copy? *Choose one.*
 
-- **A.** Taking a screenshot of the chat
-- **B.** Asking Claude to remember the chart
-- **C.** Using a bigger model
-- **D.** Saving the result as a file in a place that lasts, such as her project folder, before ending the session
+- **A.** It updated with the artifact, since both are kept in her Claude account
+- **B.** It still shows the old total, so she saves a new copy and replaces it
+- **C.** It updates the next time the auditor opens it from the shared folder
+- **D.** It now shows both totals, with the fix marked as a tracked change
 
 **4.** A team wants Claude to answer questions from sales figures that live in a shared Google Drive folder and change daily. What is the better approach? *Choose one.*
 
-- **A.** Connect the Drive folder through a connector, so Claude reads the current files
-- **B.** Download the files and upload them to each chat every day
-- **C.** Paste the figures into memory
-- **D.** Ask Claude to guess the latest numbers from last week's
+- **A.** Connect the Drive folder, so Claude reads the current files each time
+- **B.** Upload the files to a project once, so every chat can read them
+- **C.** Download the files and upload them to each new chat every morning
+- **D.** Save the key figures to memory and update them at the end of each week
 
 **5.** A finance team wants an aged-debt report its CFO can filter and its board can skim. Which request asks for the right deliverables? *Choose one.*
 
-- **A.** "Summarise in chat."
-- **B.** "Make slides for everyone."
-- **C.** "Write a report."
-- **D.** "Make a spreadsheet with an age band column for the CFO, and a one-page memo with three key points for the board."
+- **A.** "Write a full aged-debt report that suits both the CFO and the board."
+- **B.** "Make a sheet with age bands for the CFO and a one-page memo for the board."
+- **C.** "Make a slide deck on aged debt, with detail slides the CFO can study closely."
+- **D.** "Summarise aged debt in chat, with a table the CFO can copy into a spreadsheet."
 
 **6.** Claude's five-slide deck repeats the memo word for word. The audience is a busy board. What should change? *Choose one.*
 
-- **A.** Brief the slides for their reader: one point per slide, figures that match the sheet
-- **B.** Use a different template
-- **C.** Add more slides
-- **D.** Remove all figures
+- **A.** Switch to a cleaner template so the slides look less like the memo
+- **B.** Add more slides, so each paragraph of the memo gets its own slide and space
+- **C.** Brief the slides for the board: one point each, figures matching the sheet
+- **D.** Remove the figures from the slides so the board can focus on the main message
 
 **7.** An analyst asks Claude to compute days overdue for 300 invoices. What makes the result trustworthy? *Choose one.*
 
-- **A.** Claude estimates them
-- **B.** She trusts the totals row
-- **C.** She asks for a summary
-- **D.** Claude computes them with code in a sheet, and she spot-checks a few by hand against the report date
+- **A.** Claude computes them with code in a sheet, and she spot-checks a few
+- **B.** Claude works them out in its reply and lists the dates for each invoice
+- **C.** She trusts the totals row: the sheet's formulas were built by Claude
+- **D.** She asks Claude to check its answers twice and review where they differ
 
 **8.** A memo built from a sheet says the total overdue is 18,000; the sheet says 17,800. Which TWO steps are right? *Choose two.*
 
-- **A.** Ask Claude which one it prefers
-- **B.** Correct the deliverable that's wrong, and check the other figures it shares
-- **C.** Recompute the total from the source data
-- **D.** Round both to 18,000
+- **A.** Recompute the total from the source data
+- **B.** Ask Claude which of the two figures is correct
+- **C.** Change the memo to 17,800 to match the sheet
+- **D.** Fix whichever is wrong, then check the other figures they share
 
 **9.** A user wants Claude to read figures from a spreadsheet that updates hourly in her company's drive, without uploading it each time. What does she need? *Choose one.*
 
-- **A.** A connector to that drive
-- **B.** A bigger context window
-- **C.** A higher effort setting
-- **D.** Memory
+- **A.** A bigger context window, so the whole sheet fits in one chat
+- **B.** A connector to that drive, so Claude reads the current file
+- **C.** Memory turned on, so Claude keeps the figures between chats
+- **D.** A project with the sheet uploaded once as project knowledge
 
 **10.** A memo for the board is ready. Which question best tests whether it is fit for its reader? *Choose one.*
 
-- **A.** Does it use bold?
-- **B.** Did Claude enjoy writing it?
-- **C.** Can a board member find the decision needed and the key figure in under a minute?
-- **D.** Is it long enough?
+- **A.** Does it include every figure from the sheet, so nothing is left out?
+- **B.** Does it follow the company's memo template and house style?
+- **C.** Is it at least two pages, so the board sees the full analysis?
+- **D.** Can a board member find the decision and key figure in a minute?
+
+**11.** A school office wants a printable one-page notice for parents, in the school's own colors and fonts. Which approach fits best? *Choose one.*
+
+- **A.** A whiteboard, so the office staff can group their ideas before deciding anything
+- **B.** A spreadsheet with the notice text in its cells and the school colors applied
+- **C.** A long chat answer that describes the layout, for a designer to build later on
+- **D.** Claude Design, using the saved brand, then a check at real size of every word
+
+**12.** A team has an approved poster in Claude Design and wants to try a very different layout. What should it do first? *Choose one.*
+
+- **A.** Nothing: Design keeps every earlier version, so the team can restore one later
+- **B.** Export a PDF copy, because Design doesn't keep old versions of a design yet
+- **C.** Leave a comment on the canvas with Send to Claude unticked, as a saved marker
+- **D.** Ask Claude to remember the approved layout in memory before it changes it
+
+**13.** A team is choosing between three ways to run a new returns process and has only rough notes. Which tool fits this stage? *Choose one.*
+
+- **A.** A slide deck for the managers, so the decision can be presented right away
+- **B.** A spreadsheet that totals the cost of each option from the team's estimates
+- **C.** A whiteboard, to group the ideas, order the steps and show what depends on what
+- **D.** A printable one-page design that shows the chosen option to every member of staff
+
+**14.** A team asks Claude what is missing from its whiteboard, and Claude adds six new risks. What should the team do next? *Choose one.*
+
+- **A.** Decide for each of Claude's ideas whether to keep, change or remove it
+- **B.** Keep all six of them, since Claude adds ideas to the board only when asked
+- **C.** Delete the board and start the plan again from scratch in a doc
+- **D.** Ask Claude to label its own ideas as reviewed, then carry on
+
+**15.** An analyst asks Claude for a spreadsheet, but it answers only with text in the chat. Which setting should she check first? *Choose one.*
+
+- **A.** That memory is turned on, so Claude remembers it can make files for her
+- **B.** That the chat isn't incognito, since incognito chats can't produce files
+- **C.** That Create and edit files is turned on in Settings, under Capabilities
+- **D.** That Research is turned on, so Claude can look up how to build a sheet
 
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all fifteen</summary>
 
-**1. A.** Pick the form the next reader uses: a sheet for someone who sorts and filters, a document for a board that reads a note. One form for everyone (B, C) or the forms swapped (D) ignores the readers. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**1. C.** Pick the form the next reader uses: a sheet for someone who sorts and filters, a document for a board that reads a note. One form for both (A, B) or the forms swapped (D) ignores the readers. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
-**2. B.** When two outputs disagree, go back to the source and recompute; then fix the one that's wrong. Trusting the latest (A) or averaging (D) guesses, and starting again (C) throws away work that may be right. *Domain 2: Output Evaluation and Quality Control. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
+**2. D.** When two outputs disagree, go back to the source and recompute, then fix the one that's wrong. Trusting the later one (A), forcing a match (B) or asking the AI (C) guesses instead of checking. *Domain 2: Output Evaluation and Quality Control. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
 
-**3. D.** Know where your work is saved and keep it somewhere lasting. Memory (B) isn't a file store, a model (C) doesn't change where output lives, and a screenshot (A) isn't a usable chart. *Domain 5: Configuration and Knowledge Management. Read:* [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/)
+**3. B.** A file saved from an artifact is only a copy: it doesn't change when the artifact does, so after any change you save a new copy. A and C treat the copy as live, and D describes something a copy doesn't do. *Domain 5: Configuration and Knowledge Management. Read:* [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/)
 
-**4. A.** A connector lets Claude read the live source instead of a stale copy. Daily uploads (B) are slow and drift, memory (C) isn't for data, and guessing (D) invents figures. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+**4. A.** A connector lets Claude read the live source instead of a copy. A one-time upload (B) goes stale as the figures change, daily uploads (C) are slow and drift, and memory (D) isn't for data. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
 
-**5. D.** Name each deliverable for its reader. The others pick one form for different needs. *Domain 1: Task Definition and Prompting. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**5. B.** Name each deliverable for its reader. One report for both (A), slides (C) or a chat table (D) fit neither a CFO who filters nor a board that skims. *Domain 1: Task Definition and Prompting. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
-**6. A.** Adapt the output to its reader and keep figures consistent. More slides (C) or no figures (D) miss the point. *Domain 1: Task Definition and Prompting. Read:* [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)
+**6. C.** Brief the output for its reader and keep the figures consistent with the source. A template (A) changes looks, more slides (B) keep the copying, and dropping the figures (D) removes what the board needs. *Domain 1: Task Definition and Prompting. Read:* [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)
 
-**7. D.** Use code for exact figures and spot-check against the source. Estimates (A) and unchecked totals (B) aren't evidence. *Domain 3: Capability, Model, and Context Selection. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
+**7. A.** Use code for exact figures and spot-check against the source. Working in a reply (B) is estimation, and an unchecked totals row (C) or Claude checking itself twice (D) is no evidence. *Domain 3: Capability, Model, and Context Selection. Read:* [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)
 
-**8. B, C.** Recompute and fix, then compare shared facts across outputs. Rounding (D) or asking a preference (A) hides the error. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
+**8. A, D.** Recompute and fix, then compare the other facts the outputs share. Asking the AI (B) isn't a check, and matching the memo to the sheet (C) assumes the sheet is right. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
-**9. A.** A connector lets Claude read the live source. The others don't reach the drive. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+**9. B.** A connector lets Claude read the live source. A context window (A) and memory (C) don't reach the drive, and a one-time upload (D) is stale within the hour. *Domain 3: Capability, Model, and Context Selection. Read:* [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
 
-**10. C.** Fit for purpose means the reader can use it. Length (D) and formatting (A) aren't the test. *Domain 2: Output Evaluation and Quality Control. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+**10. D.** Fit for purpose means the reader can use it. Every figure (A) or a longer memo (C) buries the point, and a template (B) is form, not fitness. *Domain 2: Output Evaluation and Quality Control. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+
+**11. D.** Claude Design makes things people look at, such as posters and handouts, and uses a saved design system for the brand; you still check it at real size and read every word. A whiteboard (A) is for thinking before the answer is known, a sheet (B) is for figures, and a description (C) isn't the notice. *Domain 3: Capability, Model, and Context Selection. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+
+**12. B.** Design does not keep old versions yet, so save a PDF before a big change; to go back, you redo the changes. You can also tell Claude "Save what we have and try a completely different approach", and it saves the current design and says where. A (version history) is wrong, a comment (C) saves nothing of the layout, and memory (D) is not a copy of the design. *Domain 4: Workflow Design and Integration. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+
+**13. C.** A whiteboard is for thinking before the final answer is known: grouping ideas, ordering steps and drawing dependencies. When the plan is clear, turn the board into a doc or a deck. Slides (A) and a design (D) present an answer not yet reached, and a sheet (B) handles figures, not the options' shape. *Domain 3: Capability, Model, and Context Selection. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
+
+**14. A.** On the board, Claude's ideas look just like the team's, so a person decides on each one. Keeping them all (B) trusts them unchecked, starting over (C) loses the team's work, and Claude labelling its own ideas (D) is not a review. *Domain 2: Output Evaluation and Quality Control. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
+
+**15. C.** Making files and artifacts needs Create and edit files turned on under Settings, Capabilities (on Team and Enterprise plans, an owner turns it on). Memory (A), incognito (B) and Research (D) don't decide whether Claude can create a file. *Domain 3: Capability, Model, and Context Selection. Read:* [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/)
 
 </details>
 
@@ -287,12 +364,12 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ## Submission checklist
 
-- [ ] `work/claude/` with `figures.csv`, `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`
+- [ ] `work/claude/` with `figures.csv` and a copy of each artifact: `aged-receivables.xlsx` (`aged-receivables.docx` on the free route), `overdue-memo.docx` and `monday-slides.pptx`
 - [ ] Optional: `work/chatgpt/` with ChatGPT's files
 - [ ] `work/my-checks.md` with your three hand-worked totals and the result of every check
 - [ ] **Checked:** the grand total and three ages worked out by you, and the same figures in all three deliverables
-- [ ] `work/memo-rounds.md`: at least two rounds, each with its grade, and a second AI's review
-- [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and where each saved its files
+- [ ] `NOTES.md`: the name of each artifact, one line for each of the four ways you improved the memo, and one line for each of the three ways you changed the slides
+- [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and where each kept its work
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] Optional: `work/dashboard-note.md`
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)

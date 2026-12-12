@@ -8,7 +8,13 @@ Brief the Receivables Worker the way Part II teaches: by its outcome, context, f
 
 > ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 3 to 4 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (8), and do everything else. Read [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
+
+> 🎯 **The AI skill in this step:** writing a Four-Part Brief (outcome, context, format and constraints), breaking a job into stages with a check between them, and fixing a weak result by changing only the part of the brief that failed. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -81,7 +87,7 @@ Save the answer at the top of `work/iterations.md` as "Before the brief".
 Help me write step-17-four-part-brief/work/brief.md, a Four-Part Brief for Copperleaf's weekly receivables run, following chapter 5.1. Go one part at a time and wait for me after each:
 
 1. Outcome: what exists when the run is done (the week's payments matched, the open invoices aged, and the reminders due drafted), ending with a "Done when" sentence someone else could test.
-2. Context: who it is for (Rosa, and Ben when I'm away), and which source wins: customers.csv for credit limits (policy 3.2), the current policy for every rule, my corrections file from step 7 for confirmed allocations. Name the files that must NOT be used.
+2. Context: who it is for (Rosa, and Ben when I'm away), and which source wins: customers.csv for credit limits (policy 3.2), the current policy for every rule, my corrections file from step 9 for confirmed allocations. Name the files that must NOT be used.
 3. Format: the files the next readers need, with names and columns.
 4. Constraints: the content rules (amounts exactly as recorded, every rule cited by section, nothing guessed) and the autonomy (drafts only; anything outside the policy stops and is listed for a person).
 
@@ -94,19 +100,19 @@ Include a step only if it is a control the policy requires, and say which sectio
 Using chapter 5.3, add a "Stages" section to brief.md: stage 1, match the payments and list the ones that need a person; STOP for me to check them; stage 2, age the open invoices; stage 3, draft the reminders due. Say what is handed from one stage to the next, and where the stop is.
 ```
 
-**5. Run it.** In your project's main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
+**5. Run it.** In your project's main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Run step-17-four-part-brief/work/brief.md, stage 1 only, as of Monday 2 November 2026. Save the results in step-17-four-part-brief/work/runs/claude/. Then stop.
 ```
 
-Check stage 1 against your checked step 1 matches. When it's right, reply `Go on to stages 2 and 3.` and check those too, against your step 2 figures and step 15 list.
+Check stage 1 against your checked step 3 matches. When it's right, reply `Go on to stages 2 and 3.` and check those too, against your step 4 figures and step 15 list.
 
 **6. Change the part that failed.** Look at every weak spot in the run: a missing column, a vague reason, a reminder without a section, a file it shouldn't have read. For each, write in `work/iterations.md`: what was weak, which of the four parts caused it (or whether it was the worker, not the brief), and the one change. Make only that change to `brief.md` and run that stage again. Stop when a run passes, or after three iterations.
 
 **7. Find out why a prompt went generic.** In an ordinary chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)), ask: `Write a reminder to a customer about an overdue invoice.` You will get something generic. In `iterations.md`, say which parts of a brief were missing, then rewrite the request with the four parts and compare.
 
-**8. The proof: a fresh chat.** In the main chat, ask for a brand-new thread that sees only this message ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), attach nothing extra, and paste only:
+**➕ 8. The proof: a fresh chat.** In the main chat, ask for a brand-new thread that sees only this message ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), attach nothing extra, and paste only:
 
 ```text
 Run step-17-four-part-brief/work/brief.md, all stages, as of Monday 2 November 2026, stopping where it says. Save results in step-17-four-part-brief/work/runs/fresh/.
@@ -134,9 +140,29 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 - [ ] **The governed source is named,** and the stale file is named as one not to use.
 - [ ] **Every step in the brief is a control,** with its policy section.
 - [ ] **The stop is real.** Stage 1 stopped for you before stage 2.
-- [ ] **The results are right.** Stage 1 matches your checked step 1 matches; stage 2's total matches your step 2 total.
+- [ ] **The results are right.** Stage 1 matches your checked step 3 matches; stage 2's total matches your step 4 total.
 - [ ] **Each iteration changed one part,** and `iterations.md` says which.
 - [ ] **The fresh chat matched.** Or, where it didn't, you found which part of the brief left it room to differ.
+
+### Good, weak and failed: compare your own work
+
+These examples are made up. Compare your own `brief.md` with them before you tick the boxes above.
+
+**The "Done when" line:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Done when: every payment in the file has one row, each row is either matched or 'needs a person' with a reason quoting the rows it used, and the summary's total equals the total of the payments file." | Someone else could test every part of it, without asking you what you meant |
+| ⚠️ Weak | "Done when the matching is complete and accurate." | "Complete" and "accurate" aren't defined, so the worker decides what they mean |
+| ❌ Failed | "Done when Claude says it has finished." | That is the claim, not a test. The brief hands the check to the worker |
+
+**The governed source:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Credit limits and terms: `customers.csv` only (policy 3.2). Do not use any other file that holds limits or terms, even if it looks newer." | Names the one file that wins, the rule behind it, and what to do with the rest |
+| ⚠️ Weak | "Use the latest data." | "Latest" is the worker's guess, and a file's date doesn't make it official |
+| ❌ Failed | "Use whatever files are in the folder." | Every file in the folder now counts as true, including old ones |
 
 ## Practice questions
 
@@ -282,7 +308,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `work/iterations.md`, including "Before the brief" and the generic-prompt test
 - [ ] `work/runs/` with Claude's run and the fresh run (ChatGPT's run optional)
 - [ ] `work/role-contract.md` (Draft 4)
-- [ ] **Checked:** stage 1 and stage 2 results compared by you with your checked figures from steps 1 and 2
+- [ ] **Checked:** stage 1 and stage 2 results compared by you with your checked figures from steps 3 and 4
 - [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and what Ben would need besides the brief
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why

@@ -239,7 +239,7 @@ What, why, and what I did instead.
 
 **The second app.** Optional. We recommend doing all the work in Claude; repeating a job in ChatGPT's free plan is extra practice and earns no extra points.
 
-**Milestones.** At steps 7, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
+**Milestones.** At steps 9, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
 
 ---
 

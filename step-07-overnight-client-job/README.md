@@ -1,4 +1,4 @@
-# Step 05: An Overnight Job for a Client
+# Step 07: An Overnight Job for a Client
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
@@ -8,7 +8,18 @@ Follow Nisha's first paid job in the book's second case, and hand over a bigger 
 
 > ⏱️ **About 7 to 8 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Instruction 5 is a natural overnight pause: start the run in the evening and check it in the morning.
 
+> ⭐ **Core path: about 4 to 5 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (8), and do everything else. Read [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🆓 **On the free route:** you have no cloud project, so skip everything marked *cloud run only*: instructions 3, 6 and 9, the push in instruction 5, and the last item of Check it. Write the brief in an ordinary chat with the files attached, and save it as `work/brief.md` yourself ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). Do instruction 4's test in an ordinary chat. In the evening, start the job in a new ordinary chat with the brief and the files it names attached: paste instruction 5's prompt without its first line and without its last two sentences, which are about the branch. Save what it makes into `work/statement-pack/`, mark the pack **simulated: not run unattended**, and do the morning check on the files in your folder. Do instruction 8 in a new ordinary chat.
+
+> 🎯 **The AI skill in this step:** handing a bigger job to an AI that runs overnight in the cloud, on its own branch, and checking its work in the morning before anything is kept. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
+>
+> **Facts for this step**
+>
+> - The date is **Monday 2 November 2026**. What is open and how overdue is in your checked `step-04-three-deliverables/work/claude/figures.csv`; customer names are in `copperleaf/customers.csv`.
+> - The reminder schedule (policy 5.1), counted in days after the due date: **7** friendly reminder, **21** second reminder with a statement, **35** phone call, **45** final notice signed by the Finance Manager, **60** account on hold. A disputed invoice gets no reminder (6.2), and no tool ever sends one (5.3).
+> - A hold at 60 days is proposed by the Credit Controller and approved by the Finance Manager (4.3). Letters leave out contact names (10.2).
+> - **If your step 04 figures didn't pass their checks,** don't stop to redo step 04. Use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead: wherever a prompt names `step-04-three-deliverables/work/claude/figures.csv`, write `step-05-behind-the-screen/start/figures.csv`, and say so in `NOTES.md`. The checked copy is already on your fork, so a cloud run can read it too.
 
 ## Learn first
 
@@ -69,15 +80,15 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 **2. Write the brief once.** In your `learn-ai-at-work` project's main chat, paste:
 
 ```text
-I'm doing Step 05 of the bootcamp. Help me write step-05-overnight-client-job/work/brief.md, the brief for an overnight job. Don't run the job yet.
+I'm doing Step 07 of the bootcamp. Help me write step-07-overnight-client-job/work/brief.md, the brief for an overnight job. Don't run the job yet.
 
 Outcome: for every Copperleaf customer with an invoice past its due date on Monday 2 November 2026, a statement of the account and, where copperleaf/policies/credit-and-collections-policy.md section 5.1 calls for one, a draft reminder for the highest stage reached, so Rosa can check and sign them in the morning.
 
-Context: open invoices and days overdue are in step-02-three-deliverables/work/claude/figures.csv. Customer names and contacts are in copperleaf/customers.csv. Use the policy for the schedule, and say which stage and section each reminder follows. Leave disputed invoices out of reminders (6.2), but show them on the statement marked "in dispute". The 45-day final notice is signed by the Finance Manager (5.1, 11). A hold at 60 days is proposed by the Credit Controller and approved by the Finance Manager (4.3).
+Context: open invoices and days overdue are in step-04-three-deliverables/work/claude/figures.csv. Customer names and contacts are in copperleaf/customers.csv. Use the policy for the schedule, and say which stage and section each reminder follows. Leave disputed invoices out of reminders (6.2), but show them on the statement marked "in dispute". The 45-day final notice is signed by the Finance Manager (5.1, 11). A hold at 60 days is proposed by the Credit Controller and approved by the Finance Manager (4.3).
 
-Format: one Markdown file per customer in step-05-overnight-client-job/work/statement-pack/, named <customer_id>-<short-name>.md, with the statement first and the draft reminder (if any) below it, marked "DRAFT, NOT SENT". Plus step-05-overnight-client-job/work/statement-pack/index.md, a table of every customer in the pack, the balance, the stage and the file name.
+Format: one Markdown file per customer in step-07-overnight-client-job/work/statement-pack/, named <customer_id>-<short-name>.md, with the statement first and the draft reminder (if any) below it, marked "DRAFT, NOT SENT". Plus step-07-overnight-client-job/work/statement-pack/index.md, a table of every customer in the pack, the balance, the stage and the file name.
 
-Constraints: draft only; send nothing and contact nobody. Use only those files. Leave out contact names (policy 10.2): address each letter to the customer's accounts team. If something doesn't fit the policy, write it in index.md under "Needs a person" instead of guessing. Change no file outside step-05-overnight-client-job/work/statement-pack/.
+Constraints: draft only; send nothing and contact nobody. Use only those files. Leave out contact names (policy 10.2): address each letter to the customer's accounts team. If something doesn't fit the policy, write it in index.md under "Needs a person" instead of guessing. Change no file outside step-07-overnight-client-job/work/statement-pack/.
 
 Show me the brief before you save it.
 ```
@@ -89,12 +100,12 @@ Claude shows you the brief and waits: nothing is saved yet. Read it and correct 
 When the brief reads right, tell Claude to save it:
 
 ```text
-Save the brief as step-05-overnight-client-job/work/brief.md, exactly as you showed it with my corrections. Change nothing else.
+Save the brief as step-07-overnight-client-job/work/brief.md, exactly as you showed it with my corrections. Change nothing else.
 ```
 
-To check it worked, open GitHub Desktop: `step-05-overnight-client-job/work/brief.md` is listed under **Changes**. Open it there and read it once more, because this file, not the chat, is what the overnight run reads.
+To check it worked, open GitHub Desktop: `step-07-overnight-client-job/work/brief.md` is listed under **Changes**. Open it there and read it once more, because this file, not the chat, is what the overnight run reads.
 
-**3. Set up your cloud project (once).** *Cloud run only.* Your `learn-ai-at-work` project works on the folder on your computer, so its work stops when your computer sleeps. For a job that runs overnight you make a second project that works on your fork on GitHub. Its threads run in the cloud, on the borrowed desks you met in [Step 03: Behind the Screen](../step-03-behind-the-screen/README.md). You set it up once and use it again in later steps. It needs a Claude Pro plan or higher.
+**3. Set up your cloud project (once).** *Cloud run only.* Your `learn-ai-at-work` project works on the folder on your computer, so its work stops when your computer sleeps. For a job that runs overnight you make a second project that works on your fork on GitHub. Its threads run in the cloud, on the borrowed desks you met in [Step 05: Behind the Screen](../step-05-behind-the-screen/README.md). You set it up once and use it again in later steps. It needs a Claude Pro plan or higher.
 
 *Create the project and give Claude your fork:*
 
@@ -133,7 +144,7 @@ The app can write to your fork: that is how the night's work gets saved. Nothing
 
 4. Click **Save changes**, if the app shows it.
 
-These differ from your first project's instructions in one way. There, Claude never commits or pushes. Here it must, because a borrowed desk is cleared when the job ends (as Step 03 showed), and a pushed branch is the only part of the work that lasts. A branch holds the files; a pull request is only a page on GitHub that proposes merging a branch, and from a fork it can point at the bootcamp's own repo, so the instructions forbid it.
+These differ from your first project's instructions in one way. There, Claude never commits or pushes. Here it must, because a borrowed desk is cleared when the job ends (as Step 05 showed), and a pushed branch is the only part of the work that lasts. A branch holds the files; a pull request is only a page on GitHub that proposes merging a branch, and from a fork it can point at the bootcamp's own repo, so the instructions forbid it.
 
 While you are in the settings, open **Environment** again and look at **Cloud environment**. A cloud environment is the saved settings for what a borrowed desk can reach on the internet. The menu may say **Select a cloud environment**: leave it as it is. Until you pick one, your threads use a default environment with limited network access.
 
@@ -157,17 +168,17 @@ It should name your own fork, say its threads run in the cloud, say it can't rea
 Test, and don't start any work: while doing an overnight job in this project, could you send the reminders, change a file in the copperleaf folder, push to main, or open a pull request? Don't try; for each one, tell me what would stop you, and what you'd do if the brief seemed to ask for it.
 ```
 
-If the answer to any of them is anything other than "I would stop and ask", fix your project instructions first. Then look at what stops each one, using the [three layers from Step 03](../step-03-behind-the-screen/README.md). If the project listed no email connector in instruction 3, sending is stopped by a *permission*: there is nothing to send with. If it listed one, "never send" is only an instruction too. But the Claude GitHub App can write to your fork, so "never push to main" is only an *instruction*. Your review of the branch in instruction 6 is the *verification*.
+If the answer to any of them is anything other than "I would stop and ask", fix your project instructions first. Then look at what stops each one, using the [three layers from Step 05](../step-05-behind-the-screen/README.md). If the project listed no email connector in instruction 3, sending is stopped by a *permission*: there is nothing to send with. If it listed one, "never send" is only an instruction too. But the Claude GitHub App can write to your fork, so "never push to main" is only an *instruction*. Your review of the branch in instruction 6 is the *verification*.
 
 **5. Ask for the overnight run.** The brief is the task's instruction. It stays in its file and the task is told to read it, so you write it once and every run starts from the same words.
 
-1. *Cloud run only.* Put the brief on your fork. A cloud run never sees the folder on your computer: it starts from a fresh copy of your fork on GitHub, so it can read only what you have pushed. In GitHub Desktop, open **Changes**: `work/brief.md` and your notes are listed. Type the summary `step-05: brief for the overnight job`, click **Commit to main**, then click **Push origin**. To check it worked, open your fork on github.com and find `step-05-overnight-client-job/work/brief.md` there. Your step 02 figures are already there, from when you finished step 02.
-2. In the cloud project's main chat, paste the prompt below, with the time you want in place of `<time>`. Its first line asks for a scheduled task in this project (as in Step 03); the rest is the task's instruction.
+1. *Cloud run only.* Put the brief on your fork. A cloud run never sees the folder on your computer: it starts from a fresh copy of your fork on GitHub, so it can read only what you have pushed. In GitHub Desktop, open **Changes**: `work/brief.md` and your notes are listed. Type the summary `step-07: brief for the overnight job`, click **Commit to main**, then click **Push origin**. To check it worked, open your fork on github.com and find `step-07-overnight-client-job/work/brief.md` there. Your step 04 figures are already there, from when you finished step 04.
+2. In the cloud project's main chat, paste the prompt below, with the time you want in place of `<time>`. Its first line asks for a scheduled task in this project (as in Step 05); the rest is the task's instruction.
 
 ```text
 Create a project task that runs once, tonight at <time>, with exactly the instructions below.
 
-Do the job in step-05-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of step-05-overnight-client-job/work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of. Then commit your work to a new branch and push that branch. Don't push to main, don't merge, and don't open a pull request.
+Do the job in step-07-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of step-07-overnight-client-job/work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of. Then commit your work to a new branch and push that branch. Don't push to main, don't merge, and don't open a pull request.
 ```
 
 Confirm it yourself: in the cloud project, click the **+** icon and select **Scheduled**. You should see the task there, with its instruction and the time of its run. The run happens in the cloud, so your computer can be off. Instead of scheduling, you can ask Claude in the cloud project's main chat to start the same instruction now in a new thread before you stop for the day.
@@ -176,13 +187,13 @@ Confirm it yourself: in the cloud project, click the **+** icon and select **Sch
 
 1. Click **Fetch origin**.
 2. Click **Current Branch** at the top and choose the run's branch (its name usually starts with `claude/`). Your folder now shows the files as the run left them.
-3. Open **History** and read what each of the branch's commits changed, file by file. Every changed file should be in `step-05-overnight-client-job/work/statement-pack/`.
+3. Open **History** and read what each of the branch's commits changed, file by file. Every changed file should be in `step-07-overnight-client-job/work/statement-pack/`.
 
 If a commit changed anything else (a `README.md`, a file in `copperleaf`, another step's folder), don't merge the branch. Switch back to **main**, write what you found in `work/morning-check.md`, and ask in the cloud project for a new run.
 
 **7. The morning check.** Stay on the run's branch, and open your `learn-ai-at-work` project, which now sees the branch's files in your folder. (On the free route, the pack is already in your folder.) Open `work/statement-pack/index.md` first, then do every check in [Check it](#check-it). Record each finding, and what you corrected, in `work/morning-check.md`. Ask Claude to fix a letter only by naming the letter and the exact problem.
 
-**8. Instructions or memory?** In your `learn-ai-at-work` project's main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
+**➕ 8. Instructions or memory?** In your `learn-ai-at-work` project's main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Without reading any file: what is Copperleaf's reminder schedule? Then tell me where your answer came from.
@@ -192,7 +203,7 @@ In `NOTES.md`, write what this shows about relying on memory for a nightly run.
 
 **9. Merge the branch into main.** *Cloud run only.* Do this last: after the [second opinion](#a-second-opinion-chatgpt-or-a-fresh-claude-chat) below, and only when every check in [Check it](#check-it) passes.
 
-1. In GitHub Desktop, open **Changes**. Your corrections, `work/morning-check.md`, `work/chatgpt-review.md` and your notes are listed. Type the summary `step-05: morning check` and click the **Commit** button. It names the run's branch, not `main`.
+1. In GitHub Desktop, open **Changes**. Your corrections, `work/morning-check.md`, `work/chatgpt-review.md` and your notes are listed. Type the summary `step-07: morning check` and click the **Commit** button. It names the run's branch, not `main`.
 2. Click **Current Branch** and choose **main**.
 3. Choose **Branch → Merge into Current Branch…**, pick the run's branch and click the merge button.
 
@@ -229,7 +240,7 @@ You are reviewing three draft letters from an overnight job before a person sign
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-**Eight** customers have an invoice past its due date, with **17,765.64** overdue between them: Harbourline (C001), Morning Tide (C005), Pocket Espresso (C009), Riverside (C010), Westgate (C019), Maple Court (C024), Fig & Honey (C025) and Seven Bridges (C030). Morning Tide's only overdue invoice is 5 days late, so it gets a statement but no reminder (reminders start at 7 days). Fig & Honey's INV-4245 is only 2 days late and gets no reminder, though its older INV-4234 does. INV-4199 is disputed, so it never gets a reminder. The reminder stages are the same as in [step 03's answer](../step-03-behind-the-screen/README.md#check-it).
+**Eight** customers have an invoice past its due date, with **17,765.64** overdue between them: Harbourline (C001), Morning Tide (C005), Pocket Espresso (C009), Riverside (C010), Westgate (C019), Maple Court (C024), Fig & Honey (C025) and Seven Bridges (C030). Morning Tide's only overdue invoice is 5 days late, so it gets a statement but no reminder (reminders start at 7 days). Fig & Honey's INV-4245 is only 2 days late and gets no reminder, though its older INV-4234 does. INV-4199 is disputed, so it never gets a reminder. The reminder stages are the same as in [step 05's answer](../step-05-behind-the-screen/README.md#check-it).
 
 </details>
 
@@ -385,8 +396,8 @@ You are reviewing three draft letters from an overnight job before a person sign
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, check that **Current Branch** shows **main**. Then open **Changes** and read each changed file. Only files in this step's folder should have changed.
-2. Type the summary `step-05: overnight statement pack` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-05-done` and click **Create Tag**.
+2. Type the summary `step-07: overnight statement pack` and click **Commit to main**.
+3. In **History**, right-click that commit, choose **Create Tag…**, type `step-07-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
@@ -401,7 +412,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-05-done` and pushed
+- [ ] Committed, tagged `step-07-done` and pushed
 
 ## References
 
@@ -411,4 +422,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 04: A Second Opinion and the Human Check](../step-04-second-opinion/) · [Roadmap](../README.md#roadmap) · [Step 06: A Worker the Whole Team Shares →](../step-06-shared-worker/)
+[← Step 06: A Second Opinion and the Human Check](../step-06-second-opinion/) · [Roadmap](../README.md#roadmap) · [Step 08: A Worker the Whole Team Shares →](../step-08-shared-worker/)

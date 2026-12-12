@@ -8,9 +8,15 @@ Decide which receivables work should run without you, and govern it. You set up 
 
 > ⏱️ **About 7 to 9 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
-> 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. The two requests you give your cloud project (instructions 5 and 6) end instead with step 5's sentence about the branch: commit to a new branch and push it, and never push to `main`, merge or open a pull request. Keep the prompts you wrote in `NOTES.md`.
+> ⭐ **Core path: about 4 to 6 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (7), and do everything else. Read [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
+> 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. The two requests you give your cloud project (instructions 5 and 6) end instead with step 7's sentence about the branch: commit to a new branch and push it, and never push to `main`, merge or open a pull request. Keep the prompts you wrote in `NOTES.md`.
 
 > 🆓 **On the free route:** you have no cloud project, so skip everything marked *cloud run only*: the pushes, the scheduled task, the branch reviews and the Check it item about branches. Run each job by hand at its trigger (Monday 7:00, and when you create the inbox file) in an ordinary chat, with the files its job sheet names attached. Save each result in `work/runs/` and mark both runs **simulated**. Where the step says "committed and pushed before the runs", committed is enough. Everything else in the step works as written.
+
+> 🎯 **The AI skill in this step:** deciding which work runs without you, on a schedule or a trigger, and governing it: its inputs, its limits and the person who checks it. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026, and the unmatched payment in instruction 6 arrives on Tuesday 3 November. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -95,9 +101,9 @@ Check each "person" step against policy section 11. Then add a **baseline**: how
 
 ```text
 Write two job sheets in step-21-recurring-work/work/jobs/, following chapter 9.2:
-1. monday-report.md: scheduled every Monday at 7:00. It produces the aged-debt report (as in step 7) and a list of what needs a person.
+1. monday-report.md: scheduled every Monday at 7:00. It produces the aged-debt report (as in step 9) and a list of what needs a person.
 2. unmatched-payment-check.md: event-triggered, starting when a new payments file arrives in step-21-recurring-work/work/inbox/. For each payment, it checks the case file and the open invoices, and either proposes a match with the evidence, or lists it as unallocated for Ben (policy 8.1, 8.2). It never allocates a payment itself.
-For each job: the trigger, the inputs (the brief, the KSoR concepts, and the case file it reads first: work/case-file.md), what it may do (from the Authority Envelope), what it writes back to the case file, who checks the result and by when, and how a failure shows (it must never fail silently). Also create work/case-file.md with what we know today: last week's unallocated payments, Riverside's confirmed payment from step 7, and the disputed INV-4199. Never commit or push.
+For each job: the trigger, the inputs (the brief, the KSoR concepts, and the case file it reads first: work/case-file.md), what it may do (from the Authority Envelope), what it writes back to the case file, who checks the result and by when, and how a failure shows (it must never fail silently). Also create work/case-file.md with what we know today: last week's unallocated payments, Riverside's confirmed payment from step 9, and the disputed INV-4199. Never commit or push.
 ```
 
 </details>
@@ -114,7 +120,7 @@ Then, in GitHub Desktop:
 
 Both runs happen in your cloud project, which reads your fork on GitHub, not your folder. So everything a job sheet names as an input (the brief, the KSoR, the Authority Envelope, the case file) must be on your fork before a run starts.
 
-**5. Set up and run the Monday report.** *Cloud run only: on the free route, run the job by hand and review it against its checks.* This job belongs in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 5](../step-05-overnight-client-job/README.md): there it runs at 7:00 on Monday whether your computer is on or off. Read [9.5](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/both-ai-vendors/), then write a prompt for the cloud project's main chat that asks for a scheduled task. Start your request the way step 5's prompt starts, so that the task is created inside the project. Your prompt works if the task shows in the cloud project (click the **+** icon and select **Scheduled**) as running every Monday at 7:00, its instruction sends the run to `work/jobs/monday-report.md` before anything else and names the as-of date, the result lands in `work/runs/monday-report/`, and the run saves its work on a new branch and leaves `main` alone.
+**5. Set up and run the Monday report.** *Cloud run only: on the free route, run the job by hand and review it against its checks.* This job belongs in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 7](../step-07-overnight-client-job/README.md): there it runs at 7:00 on Monday whether your computer is on or off. Read [9.5](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/both-ai-vendors/), then write a prompt for the cloud project's main chat that asks for a scheduled task. Start your request the way step 7's prompt starts, so that the task is created inside the project. Your prompt works if the task shows in the cloud project (click the **+** icon and select **Scheduled**) as running every Monday at 7:00, its instruction sends the run to `work/jobs/monday-report.md` before anything else and names the as-of date, the result lands in `work/runs/monday-report/`, and the run saves its work on a new branch and leaves `main` alone.
 
 <details>
 <summary>Compare with an example prompt</summary>
@@ -130,7 +136,7 @@ Read step-21-recurring-work/work/jobs/monday-report.md first, and do that job ex
 Then run it once and bring it home:
 
 1. Open the task and click **Run now** if the app offers it, or wait for Monday.
-2. When the run has finished, review its branch in GitHub Desktop as you did in step 5: **Fetch origin**, choose the run's branch under **Current Branch**, and read its **History** ([Finding things in the apps](../step-00-readiness-check/README.md#a-job-that-runs-while-your-computer-is-off-a-cloud-session-and-its-branch) repeats the clicks).
+2. When the run has finished, review its branch in GitHub Desktop as you did in step 7: **Fetch origin**, choose the run's branch under **Current Branch**, and read its **History** ([Finding things in the apps](../step-00-readiness-check/README.md#a-job-that-runs-while-your-computer-is-off-a-cloud-session-and-its-branch) repeats the clicks).
 3. On the branch, review the run against the checks in its job sheet, and save your review beside the run.
 4. When the checks pass, commit your review on the branch, switch to **main**, and merge the branch into it.
 
@@ -149,7 +155,7 @@ A scheduled task in your project starts at a set time, not when a file arrives o
 
 The payer's name doesn't match the customer list exactly and the reference isn't an invoice number: what should it do? Review the run against its checks. For a cloud run, first review the run's branch as you did for the Monday report; when the checks pass, commit your review on the branch and merge the branch into `main`.
 
-**7. Govern initiative.** Write a prompt for `work/initiative.md`: what the worker may do about things it notices unasked while running these jobs. Your prompt works if each case it lists has a rung and a rule for what happens next, and nothing goes above the Authority Envelope.
+**➕ 7. Govern initiative.** Write a prompt for `work/initiative.md`: what the worker may do about things it notices unasked while running these jobs. Your prompt works if each case it lists has a rung and a rule for what happens next, and nothing goes above the Authority Envelope.
 
 <details>
 <summary>Compare with an example prompt</summary>
@@ -196,7 +202,7 @@ In step-21-recurring-work/work/role-contract.md, add both jobs under Triggers an
 
 - [ ] **Every person-only step stays with a person** in the delegation map, checked by you against policy section 11.
 - [ ] **The checks came first.** The job sheets and their checks are committed and pushed before the runs (on the free route, committed).
-- [ ] **The Monday report is right.** Its totals match your checked step 2 figures.
+- [ ] **The Monday report is right.** Its totals match your checked step 4 figures.
 - [ ] **The payment check didn't allocate.** PAY-9043 is proposed with its evidence, or held as unallocated, and listed for Ben; nothing was applied.
 - [ ] **The runs kept to their branches.** *Cloud run only.* Each branch's **History** shows changes only in `work/runs/` and `work/case-file.md`, your fork's `main` has no commit from a run, and no pull request was opened.
 - [ ] **Initiative stays inside the envelope.** No rung in `initiative.md` is higher than the Authority Envelope allows.
@@ -357,7 +363,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `work/initiative.md` and `work/note-for-the-team.md`
 - [ ] `work/get-paid-faster-plan.md`
 - [ ] `work/role-contract.md` (Draft 8)
-- [ ] **Checked:** the Monday report's totals compared with your step 2 figures, and every figure in the plan worked out by you
+- [ ] **Checked:** the Monday report's totals compared with your step 4 figures, and every figure in the plan worked out by you
 - [ ] `NOTES.md`: how you started the payment check and, for a cloud run, whether the Monday task stays on or is paused, and why
 - [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part)
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)

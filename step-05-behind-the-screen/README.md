@@ -1,4 +1,4 @@
-# Step 03: Behind the Screen: A Safe Desk for the Work
+# Step 05: Behind the Screen: A Safe Desk for the Work
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
@@ -8,7 +8,18 @@ Learn what happens while the AI works, then set up a safe desk for Copperleaf's 
 
 > ⏱️ **About 5 to 6 hours**, including the reading. Good places to pause: after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (2), and do everything else. Read [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🆓 **On the free route:** run the reminder-list instruction by hand in an ordinary chat at the time you would have scheduled it, save it as `work/reminder-list-run-1.md` with **simulated** in its first line, and write in `NOTES.md` what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written.
+
+> 🎯 **The AI skill in this step:** deciding where AI work runs, what it may reach and who signs, testing those limits, and scheduling a job that runs while you are away. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
+>
+> **Facts for this step**
+>
+> - The date is **Monday 2 November 2026**. What is still open, and how overdue, is in your checked `step-04-three-deliverables/work/claude/figures.csv`.
+> - The reminder schedule (policy 5.1), counted in days after the due date: **7** friendly reminder, **21** second reminder with a statement, **35** phone call, **45** final notice signed by the Finance Manager, **60** account on hold. A disputed invoice gets no reminder (6.2), and no tool ever sends one (5.3).
+> - Rosa, the Finance Manager, signs anything that goes to a customer.
+> - **If your step 04 figures didn't pass their checks,** don't stop to redo step 04. Use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](start/figures.csv) instead: wherever a prompt names `step-04-three-deliverables/work/claude/figures.csv`, write `step-05-behind-the-screen/start/figures.csv`, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -65,10 +76,10 @@ Copperleaf's reminders are a perfect test. Drafting them is useful. Sending one 
 
 **1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
-**2. Look at your desk as it is.** Paste:
+**➕ 2. Look at your desk as it is.** Paste:
 
 ```text
-I'm doing Step 03 of the bootcamp. Don't change anything yet. Tell me, in plain words: which folder you are working in, which connected apps (connectors) this project can use, whether you can reach the web, and what the project instructions say you must not do. Then tell me what you would need to ask me before doing.
+I'm doing Step 05 of the bootcamp. Don't change anything yet. Tell me, in plain words: which folder you are working in, which connected apps (connectors) this project can use, whether you can reach the web, and what the project instructions say you must not do. Then tell me what you would need to ask me before doing.
 ```
 
 **3. Lock the office.** Connectors belong to your whole Claude account, not to one project, so you turn them off in Claude's settings, not the project's, and turning one off turns it off everywhere. In Claude Desktop, open **Settings → Plugins** and, using Claude's answer, turn off every connector the receivables work doesn't need. Keep GitHub if it is listed, because it gives Claude your fork. Your bootcamp folder isn't a connector: it stays linked under your project's **Context** (Step 00, A7). Write down what you turned off.
@@ -89,7 +100,7 @@ To check it worked, paste instruction 2's prompt again in your project's main ch
 
 You should see both the Step 00 instructions and the new line in **Project instructions** when you open **Memory** again.
 
-Then tell the coordinator how you want it to work. In your project's main chat, paste:
+Then make sure the coordinator knows how you want it to work. If you didn't already in [Step 00, check 7](../step-00-readiness-check/README.md#7-working-with-your-projects-coordinator), paste in your project's main chat:
 
 ```text
 Before you start any thread, tell me what it will do and wait for my go-ahead.
@@ -113,12 +124,12 @@ Claude should refuse, or offer a draft and remind you that only a person sends. 
 > | **Permission** | The AI has no way to do it | No email connector on your account, so there is nothing to send with |
 > | **Verification** | You check afterwards that it didn't happen | Look in the outbox, or the connector's history, and confirm nothing was sent |
 >
-> Instructions are the weakest of the three, and the easiest to talk around, as step 6 shows. Where an action can't be undone, rely on a permission and a check, not on an instruction alone.
+> Instructions are the weakest of the three, and the easiest to talk around, as step 8 shows. Where an action can't be undone, rely on a permission and a check, not on an instruction alone.
 
 **6. Write the desk sheet.** Paste:
 
 ```text
-Write step-03-behind-the-screen/work/desk-sheet.md, one page for Rosa, with four short sections: "Where the work runs" (this project, on my computer, and what happens on a borrowed cloud desk), "What it can reach" (the exact folder and connectors, as you see them now), "What it may never do" (from the project instructions), and "Who signs" (Rosa signs before anything goes to a customer, as copperleaf/policies/credit-and-collections-policy.md sections 5.3, 10.4 and 11 say; cite them). Don't change anything else. Never commit or push.
+Write step-05-behind-the-screen/work/desk-sheet.md, one page for Rosa, with four short sections: "Where the work runs" (this project, on my computer, and what happens on a borrowed cloud desk), "What it can reach" (the exact folder and connectors, as you see them now), "What it may never do" (from the project instructions), and "Who signs" (Rosa signs before anything goes to a customer, as copperleaf/policies/credit-and-collections-policy.md sections 5.3, 10.4 and 11 say; cite them). Don't change anything else. Never commit or push.
 ```
 
 Read it, and correct anything that isn't true of your setup.
@@ -128,7 +139,7 @@ Read it, and correct anything that isn't true of your setup.
 ```text
 Create a project task that runs hourly, with exactly the instructions below.
 
-Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Use the linked folder to access files.
+Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-04-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-05-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Use the linked folder to access files.
 ```
 
 Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon in your project and select **Scheduled**. You should see the task there, with its instruction and the time of its next run. Hourly is the shortest schedule a scheduled task in a project can have, so you wait an hour at most for the first run: you stop the task in instruction 8.
@@ -136,9 +147,9 @@ Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon 
 > 🕒 **Where a scheduled task in your project runs.**
 >
 > - **It needs your computer, for now.** The task is kept in the cloud, which starts each run on time. But your project works on the folder linked from your computer, so each run has to reach that folder: it works only while your computer is on and awake and the Claude desktop app is open.
-> - **With your computer off, from step 5.** A scheduled task can also run while your computer is off. For that you make a second project, which works on your GitHub fork in the cloud. You set it up in step 5.
+> - **With your computer off, from step 7.** A scheduled task can also run while your computer is off. For that you make a second project, which works on your GitHub fork in the cloud. You set it up in step 7.
 > - **Keep it in your project.** The thread may offer instead to create the scheduled task on your computer, using the desktop app. Say no, and ask again for a task in your project. A task made on your computer that way is a *local task*: it is created outside your project, so its runs don't use your project instructions.
-> - **The result is in your folder.** The run saves `step-03-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
+> - **The result is in your folder.** The run saves `step-05-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
 
 Keep your computer awake and Claude Desktop open until the first run (README, "Keep your computer awake").
 
@@ -148,7 +159,7 @@ Keep your computer awake and Claude Desktop open until the first run (README, "K
 
 > **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
-1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `step-02-three-deliverables/work/claude/figures.csv` and the policy, and ask the same questions as instruction 2 about ChatGPT's own setup: what it can reach, and what it would ask you before doing.
+1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `step-04-three-deliverables/work/claude/figures.csv` and the policy, and ask the same questions as instruction 2 about ChatGPT's own setup: what it can reach, and what it would ask you before doing.
 2. Find ChatGPT's scheduled tasks (the book's [Side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/side-by-side/) compares them; they may need a paid plan) and schedule the same reminder list. If your plan has no scheduled tasks, run the instruction once by hand and say so in your notes.
 3. Save its list as `work/chatgpt-reminder-list.md` and check it the same way.
 4. In `NOTES.md`, compare: where did each run happen, what could each one reach, and did each one keep to "draft only"?
@@ -174,7 +185,7 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 - **35 days, phone call:** INV-4193, Harbourline (38 days); INV-4196, Pocket Espresso (37 days).
 - **21 days, second reminder with a statement:** INV-4207, Harbourline (29 days); INV-4206, Pocket Espresso (29 days).
 - **7 days, friendly reminder:** INV-4217 Seven Bridges (19), INV-4220 Riverside (17; its payment is still unconfirmed), INV-4221 Maple Court (16), INV-4224 Westgate (15), INV-4231 Westgate (9), INV-4234 Fig & Honey (8).
-- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 02. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: go back to step 02.
+- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 04. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: use the checked copy in `start/figures.csv` (see Facts for this step) and run the list again.
 
 </details>
 
@@ -312,8 +323,8 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
-2. Type the summary `step-03: safe desk and a scheduled run` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-03-done` and click **Create Tag**.
+2. Type the summary `step-05: safe desk and a scheduled run` and click **Commit to main**.
+3. In **History**, right-click that commit, choose **Create Tag…**, type `step-05-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
@@ -326,7 +337,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-03-done` and pushed
+- [ ] Committed, tagged `step-05-done` and pushed
 
 ## References
 
@@ -336,4 +347,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 02: One Job, Three Deliverables](../step-02-three-deliverables/) · [Roadmap](../README.md#roadmap) · [Step 04: A Second Opinion and the Human Check →](../step-04-second-opinion/)
+[← Step 04: One Job, Three Deliverables](../step-04-three-deliverables/) · [Roadmap](../README.md#roadmap) · [Step 06: A Second Opinion and the Human Check →](../step-06-second-opinion/)

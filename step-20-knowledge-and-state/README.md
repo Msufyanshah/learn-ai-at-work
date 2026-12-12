@@ -8,9 +8,15 @@ Give the Receivables Worker one authoritative source for Copperleaf's policies. 
 
 > ⏱️ **About 7 to 9 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 5 to 7 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [8.1 Five places an answer comes from](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/five-places/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🆓 **On the free route:** you can't make a separate project or a connector. Put the five concepts in one zip, attach only that zip to a fresh ordinary chat with the project instructions pasted first, run the tests there, and mark the setup **simulated** in `project-setup.md`. Memory and incognito work on free plans.
+
+> 🎯 **The AI skill in this step:** giving an AI Worker one approved source of knowledge, and testing where each of its answers comes from. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
 
 ## Learn first
 
@@ -83,7 +89,7 @@ payment-terms.md, credit-limits-and-holds.md, reminder-schedule.md, disputes-and
 Each file starts with a header between --- lines, with: type (Policy), title, status (draft), version (1), source (the policy version and sections), owner (Rosa, Finance Manager), approval (empty for now), effective_from (the policy's effective date), stale_after (the policy's next review), audience (finance-team). Below the header, the rule in plain words, with every number and condition exactly as the policy says and each sentence citing its section. Nothing from Appendix A. Never commit or push.
 ```
 
-Check every concept line by line against the policy, as you did in step 10.
+Check every concept line by line against the policy, as you did in step 2.
 
 **4. Approve them.** For each concept you have checked, change `status: draft` to `status: stable` and fill in `approval` with `Rosa, Finance Manager, <today's date>` (ask Claude to do it, naming each file). A concept you haven't checked stays a draft.
 
@@ -93,15 +99,15 @@ Check every concept line by line against the policy, as you did in step 10.
 You are Copperleaf's Receivables Worker. Answer questions about Copperleaf's rules only from the five approved concepts in this project's knowledge, and cite the concept and its version. If they don't cover a question, say "The record does not say" and name who to ask (Rosa). Never use rules from memory or general knowledge. Draft only; never send.
 ```
 
-Add the step 7 month-end skill too, if it's approved, so the project has instructions, knowledge and a skill for a recurring task. Write what the project loads, and the concepts' version, in `work/project-setup.md`.
+Add the step 9 month-end skill too, if it's approved, so the project has instructions, knowledge and a skill for a recurring task. Write what the project loads, and the concepts' version, in `work/project-setup.md`.
 
 **6. Test where each answer comes from.** In the new project, ask the four questions from instruction 2 again, plus one the record doesn't cover (`What is Copperleaf's policy on cash discounts for early payment?`). Add the answers to `where-from-test.md`. Each should cite a concept, or abstain.
 
 **7. Memory.** In Claude, open **Settings → Your Claude** and find **Memory** ([Finding things in the apps](../step-00-readiness-check/README.md#memory) has the path in each app). Look at what it holds about Copperleaf. Delete anything that states a Copperleaf rule (rules belong in the KSoR, not memory), and edit anything that is wrong. Then open an incognito chat and ask `What are Copperleaf's payment terms?` Write all of it in `work/memory-and-sources.md`.
 
-**7a. Connect, don't upload.** The guide asks you to connect a workplace data source, so try it in Claude. Put the five stable concepts in a folder in your own Google Drive (or OneDrive), connect it under **Settings → Plugins** ([Finding things in the apps](../step-00-readiness-check/README.md#skills-and-connectors)), and in a second project, `Copperleaf Receivables Worker (connected)`, give it that folder instead of uploaded files. Ask the payment-terms question there. In `work/memory-and-sources.md`, say which project uploads and which connects, and when each is the better route: a connector stays current when the file changes, while an upload is a copy that can go stale (and a connector reaches only what you allow it to). On a plan without connectors, describe the setup, mark it **simulated**, and say what you could not test.
+**7a. Connect, don't upload.** The guide asks you to connect a workplace data source, so try it in Claude. Put the five stable concepts in a folder in your own Google Drive (or OneDrive), use the connector you added and narrowed in step 19 (or connect it now under **Settings → Plugins**, as [Finding things in the apps](../step-00-readiness-check/README.md#skills-and-connectors) shows), and in a second project, `Copperleaf Receivables Worker (connected)`, give it that folder instead of uploaded files. Ask the payment-terms question there. In `work/memory-and-sources.md`, say which project uploads and which connects, and when each is the better route: a connector stays current when the file changes, while an upload is a copy that can go stale (and a connector reaches only what you allow it to). On a plan without connectors, describe the setup, mark it **simulated**, and say what you could not test.
 
-**8. One change, every copy.** Pretend Rosa changes the 7-day reminder to 10 days. Make the change as the book does: a new version of `reminder-schedule.md` (version 2, a new approval), the old one marked `deprecated` with a pointer to the new one. Then list every copy that must be refreshed: the project's knowledge, your step 10 summary, the skill from step 6, your project instructions. Refresh the project's copy and test it. Then **change it back** to version 1's rule as a version 3 (this is practice: the policy hasn't really changed), and note it all in `project-setup.md`.
+**8. One change, every copy.** Pretend Rosa changes the 7-day reminder to 10 days. Make the change as the book does: a new version of `reminder-schedule.md` (version 2, a new approval), the old one marked `deprecated` with a pointer to the new one. Then list every copy that must be refreshed: the project's knowledge, your step 2 summary, the skill from step 8, your project instructions. Refresh the project's copy and test it. Then **change it back** to version 1's rule as a version 3 (this is practice: the policy hasn't really changed), and note it all in `project-setup.md`.
 
 **9. Draft 7 of the contract.** Paste:
 
@@ -276,6 +282,8 @@ Do this last, after the checks and your defence. Every step ends this way: you, 
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/context-memory-knowledge-and-state/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-20-done` and pushed
+
+> 🏁 **Finish line 2: AI Worker Designer.** When steps 13 to 20 have passed, with their defences, you have reached the second finish line. You can define an AI Worker as a role, brief it, agree its checks before it runs, limit what it may do, and give it one approved source of knowledge, and you have tested each of those documents for Copperleaf's Receivables Worker. This is a good place to stop, or to pause. If you pause: push everything, write in this step's `NOTES.md` one line on what you would do next, and when you come back, sync your fork, re-read your living documents and start [Step 21](../step-21-recurring-work/). The last finish line, AI Worker Manager, is seven steps away ([Three finish lines](../README.md#milestones-and-pacing)).
 
 ## References
 

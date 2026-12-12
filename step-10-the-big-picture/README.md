@@ -1,12 +1,16 @@
-# Step 08: The Big Picture: From Chatbot to AI Worker
+# Step 10: The Big Picture: From Chatbot to AI Worker
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Step back and see where the work you did in steps 1 to 7 fits in the bigger change the book describes. You redo one piece of Copperleaf's Monday work three ways, the way the Preface shows Maria's invoices: as a chatbot question, as a delegated task, and as a standing responsibility with rules. Then you write Amira a one-page briefing: where Copperleaf stands on the ladder of interaction and the five horizons, what the next rung would ask of it, and which claims about AI products are dated, as the Preface insists. You finish by choosing your own route through the book, the four exams and the ways to earn.
+Step back and see where the work you did in steps 3 to 9 fits in the bigger change the book describes. You redo one piece of Copperleaf's Monday work three ways, the way the Preface shows Maria's invoices: as a chatbot question, as a delegated task, and as a standing responsibility with rules. Then you write Amira a one-page briefing: where Copperleaf stands on the ladder of interaction and the five horizons, what the next rung would ask of it, and which claims about AI products are dated, as the Preface insists. You finish by choosing your own route through the book, the four exams and the ways to earn.
 
 > 🍃 **Copperleaf's ask:** Amira keeps hearing that AI will change how companies like Copperleaf work. Before she spends more money on it, she wants a plain one-page answer: what is changing, where Copperleaf is today, and what comes next.
 
 > ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (6), and do everything else. Read [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+
+> 🎯 **The AI skill in this step:** seeing where AI work is heading, on the ladder of interaction and the five horizons, and placing a real piece of work on it. Copperleaf is only the material you practise on.
 
 ## Learn first
 
@@ -73,7 +77,7 @@ Describe, in under 200 words, how "find the payments that need a person" would w
 **3. Write the three ways down.** Paste:
 
 ```text
-Write step-08-the-big-picture/work/three-ways.md: a table with three rows (chatbot question, delegated task, standing responsibility) and the columns: what I typed, what came back, which rung of the ladder of interaction it is (from the book's Preface), and what my job became (asking, checking, or setting limits and reviewing). Base it on what we did in this thread. Never commit or push.
+Write step-10-the-big-picture/work/three-ways.md: a table with three rows (chatbot question, delegated task, standing responsibility) and the columns: what I typed, what came back, which rung of the ladder of interaction it is (from the book's Preface), and what my job became (asking, checking, or setting limits and reviewing). Base it on what we did in this thread. Never commit or push.
 ```
 
 Correct anything that isn't what happened.
@@ -81,12 +85,12 @@ Correct anything that isn't what happened.
 **4. Draft the briefing for Amira.** Paste:
 
 ```text
-Draft step-08-the-big-picture/work/briefing-for-amira.md, one page for Copperleaf's owner, in plain words. Sections: "What is changing" (the ladder of interaction and the five horizons, as the book's Preface and Five Horizons pages describe them; quote no more than one short line); "Where Copperleaf is today" (based on what we did in steps 1 to 7 of this bootcamp: which rungs the work is on now); "What the next rung would ask of Copperleaf" (the briefing, limits, checking and an accountable person it would need); and "Claims with a date" (every statement about a specific product's features, price or availability, each with the date and source, or removed). Keep it to one page. Never commit or push.
+Draft step-10-the-big-picture/work/briefing-for-amira.md, one page for Copperleaf's owner, in plain words. Sections: "What is changing" (the ladder of interaction and the five horizons, as the book's Preface and Five Horizons pages describe them; quote no more than one short line); "Where Copperleaf is today" (based on what we did in steps 3 to 9 of this bootcamp: which rungs the work is on now); "What the next rung would ask of Copperleaf" (the briefing, limits, checking and an accountable person it would need); and "Claims with a date" (every statement about a specific product's features, price or availability, each with the date and source, or removed). Keep it to one page. Never commit or push.
 ```
 
 **5. Date every product claim.** Read the draft. For each claim about a product, open the source it gives and check the claim is there and the date is right. Where it has no source, either find one in the book (for example, [Which plan has what](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/#which-plan-has-what)) or remove the claim. Ask Claude to make only those changes.
 
-**6. Choose your route.** Read How to Use This Book, the Certification and Portfolio Roadmaps, the FDE 2027 Master Plan and From Skills to Income. Then paste:
+**➕ 6. Choose your route.** Read How to Use This Book, the Certification and Portfolio Roadmaps, the FDE 2027 Master Plan and From Skills to Income. Then paste:
 
 ```text
 Ask me five short questions, one at a time, to help me choose my route through The AI Agent Factory: my job, the time I have, whether I want to build or manage, which exam I'm aiming for, and how I'd like to earn. Then suggest a route using only the book's own routes and the four ways to earn, and say which pages you based it on.
@@ -110,7 +114,7 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 ## Check it
 
 - [ ] **The rungs are the book's.** Each rung in `three-ways.md` matches the Preface's ladder of interaction; check each one against the page.
-- [ ] **"Where Copperleaf is today" is true.** Everything it says Copperleaf does now is something you did in steps 1 to 7.
+- [ ] **"Where Copperleaf is today" is true.** Everything it says Copperleaf does now is something you did in steps 3 to 9.
 - [ ] **Every product claim is dated and sourced,** and you opened each source.
 - [ ] **One page, plain words.** Amira could read it in five minutes without asking what a word means.
 - [ ] **Your route is yours.** `NOTES.md` explains it in your own words, not the AI's.
@@ -240,8 +244,8 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
-2. Type the summary `step-08: the big picture` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-08-done` and click **Create Tag**.
+2. Type the summary `step-10: the big picture` and click **Commit to main**.
+3. In **History**, right-click that commit, choose **Create Tag…**, type `step-10-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
@@ -252,7 +256,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `NOTES.md`: your route through the book, the exams you plan to take, and one way to earn
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-08-done` and pushed
+- [ ] Committed, tagged `step-10-done` and pushed
 
 ## References
 
@@ -261,4 +265,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 07: One Setup for the Month-End](../step-07-month-end-setup/) · [Roadmap](../README.md#roadmap) · [Step 09: What AI Actually Is →](../step-09-what-ai-actually-is/)
+[← Step 09: One Setup for the Month-End](../step-09-month-end-setup/) · [Roadmap](../README.md#roadmap) · [Step 11: AI Fluency: The 4Ds →](../step-11-ai-fluency/)

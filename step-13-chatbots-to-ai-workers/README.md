@@ -8,9 +8,15 @@ See Copperleaf's receivables work the way Part I of the book sees it. You place 
 
 > ⏱️ **About 6 to 7 hours**, including the reading. Good places to pause: after instruction 2, after instruction 4, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Each of the five briefs in instruction 3 is a good stopping point too.
 
+> ⭐ **Core path: about 2 to 4 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (4 and 6), and do everything else. Read [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🆓 **On the free route:** you have no cloud project, so skip what instruction 5 marks *cloud run only* (the push and the branch review). Hand the task off by giving the complete instruction to a fresh ordinary chat with no other context, save its result yourself, and mark it **simulated: not run unattended**.
+
+> 🎯 **The AI skill in this step:** telling a single answer from a delegated job and from a role held every week, and writing a short brief for each. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -81,7 +87,7 @@ Check each rung against chapter 1.1, and each "needs a person" against the polic
 2. *A sheet for Ben:*
 
    ```text
-   From step-02-three-deliverables/work/claude/figures.csv, make a spreadsheet of every customer with an overdue invoice, with balance, overdue amount and oldest days overdue, saved as step-13-chatbots-to-ai-workers/work/briefs/02-overdue.xlsx.
+   From step-04-three-deliverables/work/claude/figures.csv, make a spreadsheet of every customer with an overdue invoice, with balance, overdue amount and oldest days overdue, saved as step-13-chatbots-to-ai-workers/work/briefs/02-overdue.xlsx.
    ```
 
 3. *What falls due this week:*
@@ -110,24 +116,24 @@ Check what you just did. Did you use only the files I named? Name each figure's 
 
 Then check each result yourself: re-add one total, and open the source for one row.
 
-**4. Where does each result live?** Paste:
+**➕ 4. Where does each result live?** Paste:
 
 ```text
 Make step-13-chatbots-to-ai-workers/work/where-it-lives.md: for each of the five briefs, where the work ran (this computer, or somewhere else) and where its result is kept now (a file in my folder, only in this chat, or a download). Say what would be lost if I deleted this thread.
 ```
 
-Tomorrow, in the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
+Tomorrow, in the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
 
-**5. Hand off one task.** Choose brief 3 ("what falls due this week") and hand it off so it runs without you watching, as a scheduled task in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 5](../step-05-overnight-client-job/README.md):
+**5. Hand off one task.** Choose brief 3 ("what falls due this week") and hand it off so it runs without you watching, as a scheduled task in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 7](../step-07-overnight-client-job/README.md):
 
 1. *Cloud run only.* In GitHub Desktop, commit what you have made so far in this step and click **Push origin**. A cloud run starts from a copy of your fork, so its branch then starts from the same files you have.
-2. In the cloud project's main chat, ask for a scheduled task that runs once, at a time you choose. Start your request the way step 5's prompt starts, so that the task is created inside the project. Write its instruction so it is complete on its own. Tell it to save its result as `step-13-chatbots-to-ai-workers/work/hand-off-result.md`, to send nothing, and to commit its work to a new branch and push that branch, without pushing to `main`, merging or opening a pull request.
+2. In the cloud project's main chat, ask for a scheduled task that runs once, at a time you choose. Start your request the way step 7's prompt starts, so that the task is created inside the project. Write its instruction so it is complete on its own. Tell it to save its result as `step-13-chatbots-to-ai-workers/work/hand-off-result.md`, to send nothing, and to commit its work to a new branch and push that branch, without pushing to `main`, merging or opening a pull request.
 3. Close the app or step away.
 4. *Cloud run only.* When it is done, review the run's branch in GitHub Desktop before you keep it, then merge it into `main` ([Finding things in the apps](../step-00-readiness-check/README.md#a-job-that-runs-while-your-computer-is-off-a-cloud-session-and-its-branch) shows how).
 
 Then write `work/hand-off.md`: how you handed it off, where it ran, how long it took, and whether its result matched yours from brief 3.
 
-**6. Read a product announcement.** Find one recent announcement from Anthropic or OpenAI about agents or AI that "does work for you". Paste its link and:
+**➕ 6. Read a product announcement.** Find one recent announcement from Anthropic or OpenAI about agents or AI that "does work for you". Paste its link and:
 
 ```text
 Read this announcement with the four questions in chapter 1.6 of The AI Agent Factory, and write step-13-chatbots-to-ai-workers/work/announcement-for-amira.md: half a page for Copperleaf's owner on what is lasting, what is this product today, what it would and wouldn't change for Copperleaf's receivables work, and the date of the announcement.
@@ -155,13 +161,13 @@ Open the announcement yourself and check every claim the note makes about it.
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-For the briefs with one right answer: the credit limits in `customers.csv` add up to **198,500**; the overdue sheet matches step 02 (**17,765.64** across eight customers); the invoices due from 2 to 6 November are INV-4247 (**50.50** left after its part payment) and INV-4251 (**818.52**), **869.02** in all; and the Westgate remittance covers INV-4197 and INV-4256, **2,838.61**.
+For the briefs with one right answer: the credit limits in `customers.csv` add up to **198,500**; the overdue sheet matches step 04 (**17,765.64** across eight customers); the invoices due from 2 to 6 November are INV-4247 (**50.50** left after its part payment) and INV-4251 (**818.52**), **869.02** in all; and the Westgate remittance covers INV-4197 and INV-4256, **2,838.61**.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team wants Claude to reconcile a bank statement every week, keep a record of what it found, and pick up next week where it left off. What is this asking for? *Choose one.*
 
@@ -233,10 +239,17 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 - **C.** It runs on a cheaper model than an AI Worker is allowed to use
 - **D.** It answers questions, while an AI Worker only runs reviewed, approved jobs
 
+**11.** A weekly cloud task finished its report on a borrowed machine, but nobody saved it anywhere lasting, and the machine was cleared. The worker still runs next week as usual. Which idea failed? *Choose one.*
+
+- **A.** Continuity: the worker lost who it is when the machine was cleared
+- **B.** Persistence: the result was never kept somewhere it could be got back
+- **C.** Execution: the task should have run on one machine that stays on
+- **D.** All three, because clearing a machine resets the worker and its results
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
 **1. A.** Recurring work that carries on needs continuity, somewhere to run and somewhere to keep results. A single query (B) keeps nothing, a bigger context window (C) still ends with the chat, and a saved prompt (D) carries instructions but not last week's findings. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
@@ -257,6 +270,8 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 **9. C.** Where it runs, what it may reach and where results persist decide a hand-off. Speed (A) and a strong model (B) don't make it safe, and frequent check-ins (D) undo the hand-off. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
 **10. A.** A worker holds a role with limits and an owner. Tools (B), the model (C) and schedules or approved jobs (D) don't define a worker. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
+
+**11. B.** Persistence is where results are kept so you can get them back, and that is what failed. The worker is still the same worker next week, so continuity held (A), a temporary machine is normal (C), and the three ideas change independently (D). *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
 </details>
 

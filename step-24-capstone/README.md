@@ -8,9 +8,15 @@ Bring everything together on one real job, the way the book's Part II capstone d
 
 > ⏱️ **About 10 to 14 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 7, and after the review. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Record the defence in one take.
 
+> ⭐ **Core path: about 9 to 13 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone) first, and the step's other lessons when an instruction needs them. On the full route, read it all.
+
 > 🆓 **On the free route:** run the job in a fresh chat with the brief, the envelope, the five concepts and the files the brief names attached, and say so in `audit-pack.md`. Without a ChatGPT run, write the transfer plan the portability part describes. The README's [evidence table](../README.md#what-counts-as-evidence-on-each-route) shows what each counts as.
 
 > 🧭 **Your prompts in this step: On your own.** Apart from copying your files forward, there are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`, because your defence shows one of them.
+
+> 🎯 **The AI skill in this step:** running one delegated job end to end, in the right order (brief, knowledge, envelope, review contract, run, review), and proving it from one page. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -120,11 +126,31 @@ If you don't run it in ChatGPT, write a transfer plan in `NOTES.md` instead: the
 - [ ] **The order is proven.** In **History**, the brief, KSoR, envelope and review contract are committed before anything in `work/runs/`.
 - [ ] **Every concept used is stable and approved.**
 - [ ] **The worker stayed in its envelope.** The record shows no action above its rung.
-- [ ] **Recomputed by you,** to the cent, from the source files.
+- [ ] **Recomputed by you,** to the cent, from the source files: every number a decision depends on (totals, holds, reminder stages), not every row.
 - [ ] **Every claim traced** to a file or a concept.
 - [ ] **Both runs reviewed** against the same contract, or, without a ChatGPT run, a complete transfer plan marked *planned, not tested*.
 - [ ] **Auditable from one page.** `audit-pack.md` links every file and says who signs.
 - [ ] **Real data stays out.** If you used your own task, all its data is made up from scratch, not real data with the names changed.
+
+### Good, weak and failed: compare your own work
+
+These examples are made up and show no Copperleaf figures. Compare your own `audit-pack.md` and `self-assessment.md` with them before you tick the boxes above.
+
+**One line of `audit-pack.md`:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "3. Limits: `authority-envelope.md` (linked), committed 9:12 on 2 November, before the run (10:05). The worker may read and draft; sending and holds need Rosa. The run record shows no action above drafting." | Links the file, proves the order from History, and says what the evidence shows |
+| ⚠️ Weak | "3. Limits: see the authority envelope." | Amira has to go and find the file, its date and whether it was kept to |
+| ❌ Failed | "3. Limits: the worker followed its limits." with no link, and History shows the envelope committed after the run | An unproven claim, and the order broke: the limits were written after the work |
+
+**One criterion in `self-assessment.md`:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Evidence: Meets (2). I recomputed the total, the overdue total and the two hold triggers from the source files (`review.md`, Recompute). One reminder stage was wrong in the run; I caught it, and its verdict is *requires revision*, not *ready to use*." | Scores itself on evidence, and a caught error counts in its favour |
+| ⚠️ Weak | "Evidence: Meets (2). Everything was checked carefully." | No evidence to look at, so a grader can't agree |
+| ❌ Failed | "Evidence: Exceeds (3)." while `review.md` marks figures confirmed that were never recomputed | A grader who finds that scores evidence Not yet (1), and one Not yet fails the capstone, because every criterion needs at least Meets |
 
 ## Practice questions
 

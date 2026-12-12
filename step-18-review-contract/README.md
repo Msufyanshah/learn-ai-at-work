@@ -8,7 +8,13 @@ Write the checks before you delegate, then hold the result to them. You agree a 
 
 > ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 3, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 4 to 6 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
+
+> 🎯 **The AI skill in this step:** writing the review contract before you delegate, then holding the result to its four checks: recompute, trace, match and compare. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -82,7 +88,7 @@ Answer each row in your own words. Rosa's ask (the reminder to a customer who ha
 
 **3. Commit it before the run.** In GitHub Desktop, commit `review-contract.md` on its own with the summary `step-18: review contract, before the run`, and push. This order is graded: a contract written after its run fails.
 
-**4. Run the job.** In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
+**4. Run the job.** In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Run step-18-review-contract/work/brief.md, all stages, as of Monday 2 November 2026, stopping where it says. Save the results in step-18-review-contract/work/run/, with a record.md of every file you read and every step.
@@ -131,13 +137,32 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 - [ ] **The contract came first.** In **History**, `review-contract.md` is committed before anything in `work/run/`.
 - [ ] **Rosa's case is a test.** A success test would catch a reminder to a customer who has paid.
 - [ ] **All four checks, in order,** with findings for each.
-- [ ] **Recomputed by you,** to the cent, from the source files.
+- [ ] **Recomputed by you,** to the cent, from the source files: the numbers a decision depends on, such as the total, the overdue total and any figure that triggers a hold or a reminder stage, not every row. A spreadsheet sum is fine.
 - [ ] **Every citation opened.** No research claim is marked confirmed unless you opened the page.
 - [ ] **A verdict for every output,** with what happens next.
 
+### Good, weak and failed: compare your own work
+
+These examples use a made-up customer, "Example Deli" (`C099`), that is **not in your files**, so they show the standard without giving away any answer. Compare your own `review.md` with them before you tick the boxes above.
+
+**A finding in `review.md`:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Recompute (check 1), by me. The run lists a 35-day phone call for Example Deli's INV-4950. Due date 25 September; on 2 November that is 38 days overdue, which is the 35-day stage in policy 5.1. `payments-week-44.csv` has no payment from Example Deli. Agrees." | Recomputes the one number the decision depends on, from the source files, cites the rule, and checks the case Rosa worried about (a customer who has paid) |
+| ⚠️ Weak | "Recompute: the reminder stages look right." | "Look right" is a reading, not a recomputation. It would miss a reminder to a customer who paid last week |
+| ❌ Failed | "Recompute: the run's own record says all reminder stages were verified." | The worker's word about its own work is the claim being checked, not evidence |
+
+**The order in GitHub Desktop's History:**
+
+| | What History shows | Why |
+| --- | --- | --- |
+| ✅ Good | `review-contract.md` committed first, then `work/run/`, then `review.md` | The checks were fixed before anyone saw the result, so they couldn't be bent to fit it |
+| ❌ Failed | `work/run/` committed first, the contract an hour later | However good the contract is, it was written after the result. Run the job again after the contract is committed |
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
 
@@ -230,10 +255,24 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 - **C.** It should not be used, because two workers make the same mistakes
 - **D.** It can search widely; the person who signs checks each issue
 
+**14.** A worker makes two things: an internal first draft of a policy note that the manager will rewrite herself, and next week's supplier payment file. How deep should each review go? *Choose one.*
+
+- **A.** The same full contract for both, so the team keeps one standard for all work
+- **B.** A light check for the draft; full contract and a named signer for payments
+- **C.** A sample check on both, since both come from the same worker and brief
+- **D.** The full contract on the draft, because written words are harder to check
+
+**15.** A research report from Claude cites six sources for a rule on charging interest on late payments, and a manager will rely on it. What should the reviewer do with the citations? *Choose one.*
+
+- **A.** Accept each one that has a link and a date, since those show a real source
+- **B.** Ask Claude whether each citation supports the claim, and keep those it backs
+- **C.** Open two at random, and accept the rest if both of those two hold up
+- **D.** Open every one and mark it confirmed, wrong or not found before it is used
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all thirteen</summary>
+<summary>Open the answers only after you have answered all fifteen</summary>
 
 **1. D.** A claim that cites nothing can't be traced, so trace every claim to its source. Length (A), timing (B) and neatness (C) aren't warnings in themselves. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
@@ -260,6 +299,10 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 **12. A.** An audience check compares the readers' versions fact by fact, because short versions drift. Rewriting (B) can drift again, checking one version (C) misses the others, and waiting for readers (D) lets a wrong fact be acted on. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
 
 **13. D.** A second worker finds possible problems fast, but it can miss things, invent problems and flag honest abstentions, so the person who signs checks each finding. It can't replace (A) or sign for (B) the person, and refusing it outright (C) wastes a useful search. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+
+**14. B.** Match the depth to the consequence of an error: work that moves money gets the full contract and a named signer, and a draft you will rewrite yourself gets a light check. One standard for everything (A) wastes effort on the draft, a sample (C) is too thin for payments, and D has it backwards. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+
+**15. D.** Trace every claim: a citation counts only once someone has opened it and found it says what the report claims. A link and a date (A) can point to a page that says something else, Claude checking itself (B) is not a check, and a sample (C) is too thin for a rule a manager will act on. *Domain 2: Output Evaluation and Quality Control. Read:* [Lab 6, Task 12](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/lab/#task-12-the-terms-report)
 
 </details>
 

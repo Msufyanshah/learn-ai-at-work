@@ -8,7 +8,13 @@ Name the parts of a governed AI Worker and decide which ones Copperleaf must own
 
 > ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 3 to 4 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (9), and do everything else. Read [4.1 Six layers, six verbs](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/five-layers/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
+
+> 🎯 **The AI skill in this step:** naming the layers of a governed AI Worker, and deciding which ones a company rents and which it must own. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
 
 ## Learn first
 
@@ -79,7 +85,7 @@ Using chapter 4.1 of The AI Agent Factory, start step-16-architecture/work/archi
 Fill in the KSoR row. Where are Copperleaf's approved rules today? Is there one approved copy, with an owner and a date, or several copies? Name every copy you can find in my repo.
 ```
 
-Check the list yourself: the policy, your step 10 summary, the rules in your project instructions, the skill files from steps 6 and 7. Which one should win?
+Check the list yourself: the policy, your step 2 summary, the rules in your project instructions, the skill files from steps 8 and 9. Which one should win?
 
 **4. Memory: what it remembers.** Paste:
 
@@ -95,7 +101,7 @@ Then, in Claude's settings, look at what memory holds (if it is on) and compare.
 Fill in the SSoR row. Where would the worker look to know where each piece of work stands, for example that PAY-9037 was confirmed by phone, or that INV-4199 is in dispute? Is there one case file per matter today? Use chapter 4.4.
 ```
 
-(Step 7's `corrections.csv` is a start of one.)
+(Step 9's `corrections.csv` is a start of one.)
 
 **6. DSoR: the door it acts through.** Paste:
 
@@ -117,7 +123,7 @@ Check every "keep" against your repo: is it really a file Copperleaf owns?
 Update step-16-architecture/work/role-contract.md to Draft 3: under "What it works with", name the KSoR (the governed source of Copperleaf's rules, and its owner), what Memory may and may not keep, and the case files (SSoR) it reads and writes. Add a Change log line: today's date, approved by Rosa (pending), "Draft 3: knowledge, memory and state named, from step 16". Change nothing else.
 ```
 
-**9. Write Amira's answer.** In `NOTES.md`, in your own words, answer the accountant's question in under 300 words, using your map and move test.
+**➕ 9. Write Amira's answer.** In `NOTES.md`, in your own words, answer the accountant's question in under 300 words, using your map and move test.
 
 ## Optional: repeat it in ChatGPT
 

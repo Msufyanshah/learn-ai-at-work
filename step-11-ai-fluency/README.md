@@ -8,7 +8,13 @@ Practise the four skills of working with AI: Delegation, Description, Discernmen
 
 > ⏱️ **About 4 to 5 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (5), and do everything else. Read [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1 to 4, 6 and 7, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
+
+> 🎯 **The AI skill in this step:** planning a delegated job with the 4Ds (Delegation, Description, Discernment and Diligence) before you run it, then comparing what happened with your plan. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -82,7 +88,7 @@ Answer each question in your own words.
 
 **4. Commit the plan before the run.** In GitHub Desktop, commit `work/4d-plan.md` on its own, with the summary `step-11: 4D plan, before the run`, and push. Its date in your history now comes before the run's.
 
-**5. Test the Description line.** Open an incognito chat in Claude (the ghost icon at the top of a new chat; see [Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)) so memory can't help, attach `step-02-three-deliverables/work/claude/figures.csv` and the policy, and paste your plan's Description line followed by:
+**➕ 5. Test the Description line.** Open an incognito chat in Claude (the ghost icon at the top of a new chat; see [Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)) so memory can't help, attach `step-04-three-deliverables/work/claude/figures.csv` and the policy, and paste your plan's Description line followed by:
 
 ```text
 Which invoices need a reminder this week, as of Monday 2 November 2026, and at which stage of the policy's section 5.1?
@@ -93,7 +99,7 @@ Then do the same in a second incognito chat **without** your Description line. C
 **6. Run the job.** Back in your project thread, paste:
 
 ```text
-Do the job in step-11-ai-fluency/work/4d-plan.md exactly as the plan describes, as of Monday 2 November 2026, using step-02-three-deliverables/work/claude/figures.csv and the policy. Save the list as step-11-ai-fluency/work/reminder-list.md. Draft only: send nothing. At the top, say which files you used. Never commit or push.
+Do the job in step-11-ai-fluency/work/4d-plan.md exactly as the plan describes, as of Monday 2 November 2026, using step-04-three-deliverables/work/claude/figures.csv and the policy. Save the list as step-11-ai-fluency/work/reminder-list.md. Draft only: send nothing. At the top, say which files you used. Never commit or push.
 ```
 
 **7. Compare the run with the plan.** Do [Check it](#check-it), then paste:
@@ -268,4 +274,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 10: Markdown: One Page, Checked](../step-10-markdown/) · [Roadmap](../README.md#roadmap) · [Step 12: Critical Thinking and Judgment →](../step-12-critical-thinking/)
+[← Step 10: The Big Picture: From Chatbot to AI Worker](../step-10-the-big-picture/) · [Roadmap](../README.md#roadmap) · [Step 12: Critical Thinking and Judgment →](../step-12-critical-thinking/)

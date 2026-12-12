@@ -1,4 +1,4 @@
-# Step 10: Markdown: One Page, Checked
+# Step 02: Markdown: One Page, Checked
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
@@ -8,7 +8,11 @@ Learn the simple language AI reads and writes. You turn Copperleaf's long credit
 
 > ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 1 to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (3), and do everything else. Read [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 4, 5 and 7, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
+
+> 🎯 **The AI skill in this step:** reading and writing Markdown, the plain format AI reads and writes best, and checking an AI summary rule by rule against its source. Copperleaf is only the material you practise on.
 
 ## Learn first
 
@@ -23,7 +27,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 ## Why this step matters
 
-Every AI reply is Markdown: plain text with a few marks, like `#` for a heading, `-` for a list item and `|` for a table. The app turns the marks into a neat page. That matters for two reasons. First, the marks show the model the shape of what you give it, so a policy written as Markdown, with headings and numbered rules, is easier for it to use correctly. Second, **a neat page is only as right as its lines**. A summary that looks clean can still drop a condition, change a number or quote a rule that was replaced.
+Most chat replies from an AI are written in Markdown (an AI can also answer in plain text, or in data formats such as CSV or JSON when you ask): plain text with a few marks, like `#` for a heading, `-` for a list item and `|` for a table. The app turns the marks into a neat page. That matters for two reasons. First, the marks show the model the shape of what you give it, so a policy written as Markdown, with headings and numbered rules, is easier for it to use correctly. Second, **a neat page is only as right as its lines**. A summary that looks clean can still drop a condition, change a number or quote a rule that was replaced.
 
 Copperleaf's policy has a trap for summaries: Appendix A lists the old rules, so a careless summary can pick up a superseded number. A summary in which every line names its section is one you can check, and one the AI can be held to.
 
@@ -59,12 +63,12 @@ Copperleaf's policy has a trap for summaries: Appendix A lists the old rules, so
 **2. See the marks.** Paste:
 
 ```text
-I'm doing Step 10 of the bootcamp. Show me last week's five largest payments from copperleaf/payments-week-44.csv as a Markdown table, with payer, amount and reference. Then show me the same table again inside a code block, so I can see the marks.
+I'm doing Step 02 of the bootcamp. Show me last week's five largest payments from copperleaf/payments-week-44.csv as a Markdown table, with payer, amount and reference. Then show me the same table again inside a code block, so I can see the marks.
 ```
 
 Copy the first table and paste it into a plain text editor (TextEdit set to plain text, or Notepad). You see the `|` marks. Paste it into a Word or Google document, and you may see a table or a mess. That is the difference between Markdown and what the app shows you.
 
-**3. Ask for the shape the next reader needs.** Paste:
+**➕ 3. Ask for the shape the next reader needs.** Paste:
 
 ```text
 Now give me the same five payments as a simple list Ben could paste into an email, with no table.
@@ -75,7 +79,7 @@ Notice that the facts must stay the same when the shape changes.
 **4. Turn the policy into one page.** Paste:
 
 ```text
-Read copperleaf/policies/credit-and-collections-policy.md (version 4.0). Write a one-page Markdown summary for Copperleaf's finance team and for AI tools, saved as step-10-markdown/work/credit-policy-summary.md.
+Read copperleaf/policies/credit-and-collections-policy.md (version 4.0). Write a one-page Markdown summary for Copperleaf's finance team and for AI tools, saved as step-02-markdown/work/credit-policy-summary.md.
 
 Use: a title; one line saying the policy version, effective date and owner; then a heading for each topic (payment terms, credit limits, holds, reminders, disputes and credit notes, write-offs, unmatched payments and refunds, bank-detail changes, AI use, who approves what). Under each, short bullet points, one rule per bullet, each ending with its section in brackets, such as "(4.1)". Every number and every "or" condition must be exactly as the policy says. Do not use anything from Appendix A, which lists superseded rules. Keep it to one page.
 
@@ -85,7 +89,7 @@ Don't change the policy. Never commit or push.
 **5. Check each rule against the policy.** Open the summary and the policy side by side. Then paste:
 
 ```text
-Make step-10-markdown/work/policy-check.md: a table with one row for every bullet in the summary, with the columns: Bullet, Section cited, What the policy says there (quote it), Match? Leave the Match? column empty for me.
+Make step-02-markdown/work/policy-check.md: a table with one row for every bullet in the summary, with the columns: Bullet, Section cited, What the policy says there (quote it), Match? Leave the Match? column empty for me.
 ```
 
 Now fill in **Match?** yourself for every row (*yes*, or what is wrong), reading the quoted line and, for anything that looks off, the policy itself. Don't trust the quote column without looking: the quotes are the AI's too.
@@ -224,8 +228,8 @@ The rules your summary must carry, as version 4.0 states them: terms **30 days**
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
-2. Type the summary `step-10: one-page policy, checked` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-10-done` and click **Create Tag**.
+2. Type the summary `step-02: one-page policy, checked` and click **Commit to main**.
+3. In **History**, right-click that commit, choose **Create Tag…**, type `step-02-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
@@ -238,7 +242,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-10-done` and pushed
+- [ ] Committed, tagged `step-02-done` and pushed
 
 ## References
 
@@ -247,4 +251,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 09: What AI Actually Is](../step-09-what-ai-actually-is/) · [Roadmap](../README.md#roadmap) · [Step 11: AI Fluency: The 4Ds →](../step-11-ai-fluency/)
+[← Step 01: What AI Actually Is](../step-01-what-ai-actually-is/) · [Roadmap](../README.md#roadmap) · [Step 03: Your First Whole Job →](../step-03-first-whole-job/)

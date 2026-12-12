@@ -9,13 +9,19 @@ This guide is for students who take the bootcamp [Put AI Workers to Work](../REA
 
 Many AI courses teach people how to prompt. This bootcamp teaches you how to **delegate, manage, verify and govern** AI-enabled work: hand an AI a whole job, check what comes back against the facts, keep it inside its limits, and sign only what you have checked. That is a far more valuable skill over a working life than any prompt, and it is exactly what the exam's scenarios test.
 
-The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 15 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 329 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+Most importantly, the classes teach a progression that goes far beyond ordinary AI literacy:
+
+> **Understand AI → Use AI → Delegate to AI → Verify AI → Design AI Workers → Govern and manage AI Workers**
+
+Classes 2 to 6 take you from understanding AI to delegating work and verifying it; classes 7 to 10 to designing an AI Worker; classes 11 and 12 to governing and managing one. The README's [six stages](../README.md#beyond-ai-literacy-the-six-stages) table shows which steps practise each.
+
+The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 347 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
 **Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; class 13 explains both.
 
 ## Where you are heading: three levels
 
-The 13 classes take you through three levels, so you have a useful skill long before the end. They are this bootcamp's own markers of progress, not extra certifications.
+The 13 classes take you through three levels, so you have a useful skill long before the end. Each level is a **finish line**: a real place to stop, or to pause, with finished work to show for it ([Three finish lines](../README.md#milestones-and-pacing) in the README says what each leaves you with). They are this bootcamp's own markers of progress, not extra certifications. Before the first one comes a **first win**: after class 3 (steps 1 to 4), you know why an AI can sound right and be wrong, and you have already handed an AI a whole job, checked it and made three deliverables from it.
 
 | Level | Reached after | What you can do |
 | --- | --- | --- |
@@ -27,11 +33,11 @@ The 13 classes take you through three levels, so you have a useful skill long be
 
 ```text
 - [ ] Class 1: Get set up and hand over your first job
-- [ ] Class 2: Your first whole job, in three deliverables
-- [ ] Class 3: A safe desk and a second opinion
-- [ ] Class 4: Overnight jobs, a shared worker and the month-end (defence)
-- [ ] Class 5: The big picture, and what AI actually is
-- [ ] Class 6: Judgment: the 4Ds and critical thinking
+- [ ] Class 2: Foundations: what AI is, and Markdown
+- [ ] Class 3: Your first whole job, in three deliverables
+- [ ] Class 4: A safe desk and a second opinion
+- [ ] Class 5: Overnight jobs, a shared worker and the month-end (defence)
+- [ ] Class 6: The big picture and judgment
       Level 1 reached: AI Work Practitioner
 - [ ] Class 7: From chatbots to AI Workers: the Role Contract
 - [ ] Class 8: The operating rhythm and the architecture (defence)
@@ -62,11 +68,11 @@ You don't need to read this whole guide now. Do these five things, and come back
 - [How every class works](#how-every-class-works)
 - [Part 2: The 13 classes](#part-2-the-13-classes)
   - [Class 1: Get set up and hand over your first job](#class-1-get-set-up-and-hand-over-your-first-job)
-  - [Class 2: Your first whole job, in three deliverables](#class-2-your-first-whole-job-in-three-deliverables)
-  - [Class 3: A safe desk and a second opinion](#class-3-a-safe-desk-and-a-second-opinion)
-  - [Class 4: Overnight jobs, a shared worker and the month-end](#class-4-overnight-jobs-a-shared-worker-and-the-month-end)
-  - [Class 5: The big picture, and what AI actually is](#class-5-the-big-picture-and-what-ai-actually-is)
-  - [Class 6: Judgment: the 4Ds and critical thinking](#class-6-judgment-the-4ds-and-critical-thinking)
+  - [Class 2: Foundations: what AI is, and Markdown](#class-2-foundations-what-ai-is-and-markdown)
+  - [Class 3: Your first whole job, in three deliverables](#class-3-your-first-whole-job-in-three-deliverables)
+  - [Class 4: A safe desk and a second opinion](#class-4-a-safe-desk-and-a-second-opinion)
+  - [Class 5: Overnight jobs, a shared worker and the month-end](#class-5-overnight-jobs-a-shared-worker-and-the-month-end)
+  - [Class 6: The big picture and judgment](#class-6-the-big-picture-and-judgment)
   - [Class 7: From chatbots to AI Workers: the Role Contract](#class-7-from-chatbots-to-ai-workers-the-role-contract)
   - [Class 8: The operating rhythm and the architecture](#class-8-the-operating-rhythm-and-the-architecture)
   - [Class 9: The brief, and the checks before the run](#class-9-the-brief-and-the-checks-before-the-run)
@@ -156,7 +162,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 3. **Check the work** against Copperleaf's files, using the step's checks.
 4. **Read the changes in GitHub Desktop.** Every changed file is listed with what changed, line by line. Open any sheet, document or slide file the job made.
 5. **Commit and push.** Write a short summary, click **Commit to main**, then **Push origin**.
-6. **Tag the finished step.** In **History**, right-click the commit, choose **Create Tag…**, name it `step-NN-done` (for example `step-01-done`), and click **Push origin**.
+6. **Tag the finished step.** In **History**, right-click the commit, choose **Create Tag…**, name it `step-NN-done` (for example `step-03-done`), and click **Push origin**.
 
 Your work stays in your own fork. Never open a pull request to the bootcamp's repository; you submit through the bootcamp's submission form ([SUBMITTING.md](../SUBMITTING.md)).
 
@@ -178,7 +184,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 
 **ChatGPT is optional, and skipped in class.** Every step ends with an optional part that repeats the job in ChatGPT. It earns no points, so class time goes to Claude only; do it at home if you want the extra practice. Where a step asks for a second AI's opinion, a fresh Claude chat that hasn't seen the work is enough.
 
-**In your own field, at home.** Steps 1, 7, 12, 18 and 22 end with an *In your own field* box: the same skill on a small job from your own work, with made-up data. It is optional and earns no points, but it is the best way to carry the skill into your own job. If you do it, do it at home after classes 2, 4, 6, 9 and 11, and bring one line about it to the next class.
+**In your own field, at home.** Steps 3, 9, 12, 18 and 22 end with an *In your own field* box: the same skill on a small job from your own work, with made-up data. It is optional and earns no points, but it is the best way to carry the skill into your own job. If you do it, do it at home after classes 3, 5, 6, 9 and 11, and bring one line about it to the next class.
 
 **Work in each class.** The class length is left open, but the total work is not. These are the bootcamp's own estimates for a beginner: reading, the job and its checks, in class and at home together. They include the optional ChatGPT part; skipping it saves about an hour a step. Nobody has measured them in class yet, so record your own hours in NOTES.md.
 
@@ -191,7 +197,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 | 5 | 08, 09, 10 | 9 to 12 hours |
 | 6 | 11, 12 | 9 to 12 hours |
 | 7 | 13, 14 | 10 to 13 hours |
-| 8 | 15, 16 | 10 to 13 hours |
+| 8 | 15, 16 | 11 to 14 hours |
 | 9 | 17, 18 | 11 to 15 hours |
 | 10 | 19, 20 | 13 to 17 hours |
 | 11 | 21, 22, 23 | 20 to 26 hours |
@@ -216,7 +222,7 @@ This section explains exactly how to do the bootcamp on a free Claude account, a
 
 **2. In every step, work in an ordinary chat.** Claude can't open your folder on a free account, so you carry the files to it and carry its work back:
 
-1. Open Claude and start a **new chat** for each step. Rename it to the step, for example *Step 05*, so you can find it again.
+1. Open Claude and start a **new chat** for each step. Rename it to the step, for example *Step 07*, so you can find it again.
 2. Paste the **project instructions** from Step 00 (A7) as your first message, so the chat follows the same rules a project would. Leave out their first two sentences, which are about your folder, and start from *Never commit or push: I review, commit and push in GitHub Desktop.*
 3. **Attach the files the prompt names.** Drag them from your folder (Finder on a Mac, File Explorer on Windows) into the chat. Attach only what the prompt names; if a prompt names a whole folder, zip it first (right-click the folder, then **Compress** on a Mac or **Send to → Compressed (zipped) folder** on Windows).
 4. **Paste the step's prompt.** Where a prompt says "save it in `work/`", Claude will show the file in the chat instead.
@@ -232,16 +238,16 @@ This section explains exactly how to do the bootcamp on a free Claude account, a
 
 Never present a simulated run as a live one, not even by leaving the label off: that fails the step.
 
-**4. What you do in each class.** Classes 5, 6, 8 and 9 need nothing from Pro, and neither do steps 22, 23, 25 and 27. Everything else is below, in the steps' own words.
+**4. What you do in each class.** Classes 2, 6, 8 and 9 need nothing from Pro, and neither do steps 22, 23, 25 and 27. Everything else is below, in the steps' own words.
 
 | Class | Step | Pro feature | What you do on the free route | Label it |
 | --- | --- | --- | --- | --- |
 | 1 | 00 | A Claude project on your folder (A7) | Do A9 instead: ordinary chats, files attached, work saved by hand | "free route, no project" in your results table |
-| 2 | 02 | A connector (optional part only) | Skip it: it is optional and earns no points | Nothing |
-| 3 | 03 | A scheduled task (the reminder list) | Run the reminder-list instruction by hand at the time you would have scheduled it; save it as `work/reminder-list-run-1.md`. In `NOTES.md`, write what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written | **simulated** in the file's first line |
-| 4 | 05 | An overnight scheduled job | Start the job in an ordinary chat in the evening; do the morning check exactly as written | **simulated: not run unattended** on the pack |
-| 4 | 06 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
-| 4 | 07 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
+| 3 | 04 | A connector (optional part only) | Skip it: it is optional and earns no points | Nothing |
+| 4 | 05 | A scheduled task (the reminder list) | Run the reminder-list instruction by hand at the time you would have scheduled it; save it as `work/reminder-list-run-1.md`. In `NOTES.md`, write what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written | **simulated** in the file's first line |
+| 5 | 07 | An overnight scheduled job | Start the job in an ordinary chat in the evening; do the morning check exactly as written | **simulated: not run unattended** on the pack |
+| 5 | 08 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
+| 5 | 09 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
 | 7 | 13 | Handing work off (a scheduled task in your cloud project) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
 | 10 | 19 | Project permissions, and the connectors on your account, to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
 | 10 | 20 | A separate project with only approved knowledge, and a connector | Put the five concepts in one zip, attach only that zip to a fresh chat with the project instructions pasted first, and run the tests there. Memory and incognito work on free plans | **simulated** in `project-setup.md` |
@@ -284,7 +290,7 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 | 5. Configuration and knowledge management | 15% |
 | 6. Responsible use, data protection and governance | 17% |
 
-**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 15 scenario questions in this style, 329 in all, enough to cover what the step teaches. After finishing a step's work, answer them all on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
+**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 347 in all, enough to cover what the step teaches. After finishing a step's work, answer them all on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
 
 **In class,** the instructor works through a few of the harder homework questions with the class, and you argue them out in pairs before the answer is shown. The timed sittings come later: the Basic Concepts sample exam in class 6, then in class 13 the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B.
 
@@ -295,30 +301,31 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/class-milestones-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="../assets/class-milestones-light.png">
-  <img src="../assets/class-milestones-light.png" alt="The 13 classes in six milestones: classes 1 to 4, 5 and 6, 7 and 8, 9 and 10, 11, then 12 and 13. Classes 1, 3, 4, 7, 10, 11, 12 and 13 use Claude Pro for some part; classes 4, 8, 10, 11 and 12 end with a project defence." width="100%">
+  <img src="../assets/class-milestones-light.png" alt="The 13 classes in six milestones: classes 1 to 5, 6, 7 and 8, 9 and 10, 11, then 12 and 13. Classes 1, 3, 4, 5, 7, 10, 11, 12 and 13 use Claude Pro for some part; classes 5, 8, 10, 11 and 12 end with a project defence." width="100%">
 </picture>
 
 A Pro mark means some part of the class uses a Pro feature; each class's Claude plan line says which part. In class 13 that is only the feature drill.
 
-## Milestone 1: hand over whole jobs
+## Milestone 1: foundations, then whole jobs
 
 ### Class 1: Get set up and hand over your first job
 
 **Bootcamp:** [Start here: your first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai) and [Step 00: Get Set Up and Check You're Ready](../step-00-readiness-check)
 
-**New words:** the GitHub words in the table below; **project**, a space in Claude that keeps one piece of work together, with its files, instructions and conversations; **thread**, one conversation inside a project, one per step. All are in the bootcamp's [Words you will meet](../README.md#words-you-will-meet).
+**New words:** the GitHub words in the table below; **project**, a space in Claude that keeps one piece of work together, with its files, instructions and conversations; **coordinator**, Claude in the project's main chat, which you brief; **thread**, a separate working session the coordinator starts for each job. All are in the bootcamp's [Words you will meet](../README.md#words-you-will-meet).
 
 **By the end of this class, you can:**
 
 - install Claude Desktop and GitHub Desktop and sign in to both
 - hand Claude a short job and find a mistake in what comes back by checking it line by line
+- brief your project's coordinator, find the threads it starts in the Overview pane, read a thread's full result and answer it inside the thread
 - explain GitHub's basic words (repository, fork, clone, commit, push, tag, sync) and use each one: read a change, then commit, push and tag it in GitHub Desktop, while Claude never commits
 
 **Deliverables:** Claude Desktop and GitHub Desktop installed and signed in; your fork cloned with GitHub Desktop; a Claude project on that folder with the standing instruction "never commit or push"; Step 00's NOTES.md with the seven check results; the first commit, pushed.
 
 **Description:** The class starts with the two apps everything else runs on. You install Claude Desktop and GitHub Desktop and sign in, creating your Claude and GitHub accounts as you go (A1, A2, A5). Your first job is done straight away in Claude Desktop. You paste in Copperleaf's meeting notes and ask for an action plan and a follow-up email. Then you check it line by line and find the mistake hidden in the notes. The four safety ideas follow from that one job. The rest of the class is setup done together on the projector: fork the bootcamp (A3), clone it with GitHub Desktop (A4), let Claude make files (A6), and create the Claude project (A7). The seven short checks are done at home. Setup is where beginners give up when alone, so ask a helper as soon as you are stuck.
 
-**In class:** the installs and the meeting-notes job; then GitHub basics, learned by doing them on your own fork: fork, clone, the Claude project (or the free-route setup, A9), and one full round of change, read, commit and push. This is the heaviest class for beginners, and it may be split over two meetings.
+**In class:** the installs and the meeting-notes job; then GitHub basics, learned by doing them on your own fork: fork, clone, the Claude project (or the free-route setup, A9), meeting your coordinator (Step 00's check 7: a quick question, two threads at once, steering one thread), and one full round of change, read, commit and push. This is the heaviest class for beginners, and it may be split over two meetings.
 
 **GitHub basics, one word at a time.** Each word is taught at the moment you do it, not in a lecture:
 
@@ -351,47 +358,77 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **At home:** the seven checks of Step 00, Part B, each with its own short test; the results in NOTES.md, committed, tagged step-00-done and pushed; then the reading for class 2.
 
-**Claude plan:** free, except Pro for the Claude project on the folder (A7). Without Pro, you set up the free route (A9).
+**Claude plan:** free, except Pro for the Claude project on the folder (A7). Check that your project has the new coordinator; if not, join the [waitlist](https://claude.com/form/projects) and use the [stand-in](../step-00-readiness-check/README.md#no-coordinator-yet-the-stand-in) until it arrives. Without Pro, you set up the free route (A9).
 
 **Read before class 2** (at home; class 2 opens with a recall, and its book catch-up slides are only a minimum):
 
-- Step 01: Your First Whole Job: [Claude and ChatGPT 2.0](https://agentfactory.panaversity.org/claude-and-chatgpt-2/overview/); [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/); [The two apps side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/the-two-apps/); [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/); [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
-- Step 02: One Job, Three Deliverables: [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/); [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/); [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/); [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/); [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/); [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/); [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+- Step 01: What AI Actually Is: [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/); [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/); [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/); [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
+- Step 02: Markdown: One Page, Checked: [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/); [0.2.2 What comes back](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/); [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/); [0.2.4 Keep a page as a file in your app](https://agentfactory.panaversity.org/how-ai-works/markdown/both-ai-vendors/)
 
-**If you read only one:** [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/), because it walks through the whole-job habit that class 2 practises.
+**If you read only one:** [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/), because it explains why an AI can be confidently wrong, the puzzle of step 1.
 
-### Class 2: Your first whole job, in three deliverables
+### Class 2: Foundations: what AI is, and Markdown
 
-**Bootcamp:** [Step 01: Your First Whole Job](../step-01-first-whole-job) and [Step 02: One Job, Three Deliverables](../step-02-three-deliverables)
+**Bootcamp:** [Step 01: What AI Actually Is](../step-01-what-ai-actually-is) and [Step 02: Markdown: One Page, Checked](../step-02-markdown)
+
+**New words:** **model**, the AI system behind Claude, chosen per job (stronger models cost more); **context window**, everything the model can see for this reply: your messages, attached files and tool results; **stateless**, keeping nothing between replies, so a new chat knows nothing of the last; **harness**, the program around the model that builds its window and runs its tools; **tool**, something the AI can use, such as code or web search, instead of guessing; **Markdown**, simple formatted text with marks such as `#` for a heading.
+
+**By the end of this class, you can:**
+
+- explain why an AI can be confidently wrong, and show how a source, a tool or web search changes its answer
+- explain why a model is stateless, why the harness around it matters as well as the model, and why a bigger model's new skills still need checking
+- choose a model for a job by testing a cheaper one, not by guessing
+- turn a long policy into a Markdown page whose every rule matches the source
+
+**Deliverables:** `field-notes.md` and `model-choices.md` (step 1); `credit-policy-summary.md` and `policy-check.md` (step 2).
+
+**Description:** These two short steps come before any whole job on purpose: every later class asks you to check the AI's work, and this class shows you why. In step 1 you find out why an AI said "90 days" when Copperleaf's policy says 60. You ask a question it can't know, put the policy in front of it, push back, start new chats to see that the model is stateless, count with and without a tool (the same model in a different harness), and test a cheaper model instead of guessing. In step 2 you turn the credit policy into one Markdown page, check every rule against the policy yourself, and use the page in a new chat. The checking you learn: every answer has a source, and every rule on the page matches the policy.
+
+**In class:** step 1 instructions 1 to 10, and step 2 instructions 1 to 5.
+
+**At home:** step 1's cheaper-model test (instruction 11); step 2's fix and the new-chat test (instructions 6 and 7). On the core path, skip the instructions marked ➕, and read each step's must-read lesson (in its ⭐ note) before the Check yourself round, then only what you missed.
+
+**Claude plan:** free.
+
+**Read before class 3** (at home; class 3 opens with a recall):
+
+- Step 03: Your First Whole Job: [Claude and ChatGPT 2.0](https://agentfactory.panaversity.org/claude-and-chatgpt-2/overview/); [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/); [Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/); [The two apps side by side](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/the-two-apps/); [What stays your responsibility](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/what-stays-your-responsibility/); [Which model for which job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/which-model/)
+- Step 04: One Job, Three Deliverables: [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/); [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/); [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/); [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/); [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/); [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/); [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/)
+
+**If you read only one:** [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/), because it walks through the whole-job habit that class 3 practises.
+
+### Class 3: Your first whole job, in three deliverables
+
+**Bootcamp:** [Step 03: Your First Whole Job](../step-03-first-whole-job) and [Step 04: One Job, Three Deliverables](../step-04-three-deliverables)
 
 **New words:** **brief**, the instructions for a whole job: the result wanted, the background, the form and the limits; **CSV file**, a spreadsheet saved as plain text; **artifact**, a live sheet, doc or deck in Claude that you keep editing; **copy**, a file saved from an artifact, which doesn't change when the artifact does; **invoice, payment, remittance**, explained in [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes).
 
 **By the end of this class, you can:**
 
 - hand over a whole job in one brief and ask for the evidence behind each result
-- check every match and figure against the source files before anything is made from them
+- check the result by its evidence (the count, the total and every exception) before anything is made from it
 - make a sheet, a doc and slides as artifacts, improve the doc yourself and with Claude, and save a copy of each once it is final
 
-**Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 1); `figures.csv`, the sheet, memo and slides artifacts with their copies `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`, and `my-checks.md` (step 2).
+**Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 3); `figures.csv`, the sheet, memo and slides artifacts with their copies `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`, and `my-checks.md` (step 4).
 
-**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do two short warm-ups, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 2 you settle and check the figures before anything is made, make the sheet, memo and slides as artifacts, improve the memo yourself and with Claude, and save a copy of each when it is final. The checking you learn: trace each match and figure to the source files, and open every file the job made.
+**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do one short warm-up, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 4 you settle and check the figures before anything is made, make the sheet, memo and slides as artifacts, improve the memo yourself and with Claude, and save a copy of each when it is final. The checking you learn: trace each match and figure to the source files, and open every file the job made.
 
-**In class:** all of step 1 (warm-up 5a, the whole job, the checks), and step 2 up to checking the figures (instructions 1 to 4).
+**In class:** all of step 3 (warm-up 5a, the whole job, the checks), and step 4 up to checking the figures (instructions 1 to 4).
 
-**At home:** warm-up 5b; step 2's sheet, memo and slides artifacts, improving the memo, saving and opening the copies, and checking them.
+**At home:** step 4's sheet, memo and slides artifacts, improving the memo, saving and opening the copies, and checking them.
 
-**Claude plan:** free, with the sheet as a table in a doc. Pro for a real sheet with formulas and for step 2's optional connector.
+**Claude plan:** free, with the sheet as a table in a doc. Pro for a real sheet with formulas and for step 4's optional connector.
 
-**Read before class 3** (at home; class 3 opens with a recall):
+**Read before class 4** (at home; class 4 opens with a recall):
 
-- Step 03: Behind the Screen: A Safe Desk for the Work: [What happens when you send a message](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/what-happens-when-you-send-a-message/); [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/); [Work that runs while you sleep](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/work-that-runs-while-you-sleep/); [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/); [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/); [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/); [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/)
-- Step 04: A Second Opinion and the Human Check: [Case 1: Nisha's AI Team](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/overview/); [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/); [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/); [How the Panaversity team works: keeping the rounds honest](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
+- Step 05: Behind the Screen: A Safe Desk for the Work: [What happens when you send a message](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/what-happens-when-you-send-a-message/); [Why the borrowed desk gets cleared](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/why-the-borrowed-desk-gets-cleared/); [Work that runs while you sleep](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/work-that-runs-while-you-sleep/); [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/); [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/); [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/); [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/)
+- Step 06: A Second Opinion and the Human Check: [Case 1: Nisha's AI Team](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/overview/); [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/); [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/); [How the Panaversity team works: keeping the rounds honest](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-you-keep-the-rounds-honest)
 
 **If you read only one:** [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/), because it explains the difference between an instruction and a real lock, which you test in class.
 
-### Class 3: A safe desk and a second opinion
+### Class 4: A safe desk and a second opinion
 
-**Bootcamp:** [Step 03: Behind the Screen](../step-03-behind-the-screen) and [Step 04: A Second Opinion and the Human Check](../step-04-second-opinion)
+**Bootcamp:** [Step 05: Behind the Screen](../step-05-behind-the-screen) and [Step 06: A Second Opinion and the Human Check](../step-06-second-opinion)
 
 **New words:** **instruction**, telling the AI what not to do, which it can still get wrong; **permission**, a setting that makes it unable to; **verification**, checking afterwards that it didn't; **scheduled task**, a job Claude runs at a set time without you; **second opinion**, a review by an AI that hasn't seen the first one's grades; **Dr. Gilsdorf method**, improving work in small rounds toward 9.5 out of 10, then a second AI's review, where a failed check outweighs any grade.
 
@@ -401,27 +438,27 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 - schedule a run and check its record afterwards
 - improve a summary in graded rounds with the Dr. Gilsdorf method, get an independent review, and still check every figure yourself
 
-**Deliverables:** `desk-sheet.md`, `reminder-list-run-1.md` and `run-check.md` (step 3); `goal.md`, `rounds.md`, `bank-summary.md`, `fact-check.md` and `bank-summary.pdf` (step 4).
+**Deliverables:** `desk-sheet.md`, `reminder-list-run-1.md` and `run-check.md` (step 5); `goal.md`, `rounds.md`, `bank-summary.md`, `fact-check.md` and `bank-summary.pdf` (step 6).
 
 **Description:** You lock down what the project can reach, add a second signature, test the lock, and schedule the reminder list to run without you. Then you write the goal before Claude drafts the bank memo, get a review from a fresh chat that hasn't seen the grades, and stop after three rounds. The checking you learn: a limit is real only once tested, and a second AI's opinion doesn't replace checking the figures.
 
-**In class:** step 3 instructions 1 to 7 (the lock, the second signature, the test, the desk sheet, the schedule), and step 4's writer and reviewer threads.
+**In class:** step 5 instructions 1 to 7 (the lock, the second signature, the test, the desk sheet, the schedule), and step 6's writer and reviewer threads.
 
-**At home:** check that the scheduled run fired (step 3, instruction 8); finish step 4's rounds, the fact check and the bank's PDF copy.
+**At home:** check that the scheduled run fired (step 5, instruction 8); finish step 6's rounds, the fact check and the bank's PDF copy.
 
 **Claude plan:** Pro for the project settings and the scheduled run. Without Pro, the run is done by hand and marked simulated.
 
-**Read before class 4** (at home; class 4 opens with a recall):
+**Read before class 5** (at home; class 5 opens with a recall):
 
-- Step 05: An Overnight Job for a Client: [Case 2: Nisha's First Client](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/overview/); [A paid job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/a-paid-job/); [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/); [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
-- Step 06: A Worker the Whole Team Shares: [Case 3: Nisha's Firm](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/overview/); [A worker with its own name](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/a-worker-with-its-own-name/); [Two routines and one rule](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/two-routines-and-one-rule/); [Sana's skill](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/sanas-skill/)
-- Step 07: One Setup for the Month-End: [Case 4: Nisha's Month-End](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/overview/); [Two days of copying](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/two-days-of-copying/); [One place for Northgate](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/one-place-for-lakeshore/); [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/); [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
+- Step 07: An Overnight Job for a Client: [Case 2: Nisha's First Client](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/overview/); [A paid job](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/a-paid-job/); [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/); [Thursday night](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/thursday-night/)
+- Step 08: A Worker the Whole Team Shares: [Case 3: Nisha's Firm](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/overview/); [A worker with its own name](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/a-worker-with-its-own-name/); [Two routines and one rule](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/two-routines-and-one-rule/); [Sana's skill](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/sanas-skill/)
+- Step 09: One Setup for the Month-End: [Case 4: Nisha's Month-End](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/overview/); [Two days of copying](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/two-days-of-copying/); [One place for Northgate](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/one-place-for-lakeshore/); [The run](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/the-run/); [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/)
 
 **If you read only one:** [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/), because it shows how an overnight job is briefed and locked before it runs.
 
-### Class 4: Overnight jobs, a shared worker and the month-end
+### Class 5: Overnight jobs, a shared worker and the month-end
 
-**Bootcamp:** [Step 05: An Overnight Job for a Client](../step-05-overnight-client-job), [Step 06: A Worker the Whole Team Shares](../step-06-shared-worker), [Step 07: One Setup for the Month-End](../step-07-month-end-setup), and the [project defence](../SUBMITTING.md#10-defend-your-work)
+**Bootcamp:** [Step 07: An Overnight Job for a Client](../step-07-overnight-client-job), [Step 08: A Worker the Whole Team Shares](../step-08-shared-worker), [Step 09: One Setup for the Month-End](../step-09-month-end-setup), and the [project defence](../SUBMITTING.md#10-defend-your-work)
 
 **New words:** **unattended run**, a job that runs while nobody watches; **skill**, a saved set of steps (a `SKILL.md` file) that Claude follows for a recurring task; **approval by name**, a named person signing off a skill before the team uses it.
 
@@ -431,74 +468,46 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 - decide who can make a shared worker act, and approve a skill by name after testing it
 - build a month-end setup and judge it by its results
 
-**Deliverables:** `brief.md`, your `learn-ai-at-work-cloud` project, `statement-pack/` and `morning-check.md` (step 5); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 6); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 7); the Milestone 1 defence recording.
+**Deliverables:** `brief.md`, your `learn-ai-at-work-cloud` project, `statement-pack/` and `morning-check.md` (step 7); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 8); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 9); the Milestone 1 defence recording.
 
-**Description:** You write the brief, set up a cloud project on your fork, test its lock and schedule the overnight statement job before you leave; at home you review the run's branch, check every statement and reminder, get a second opinion, and merge it. In class you map who can cause a send, test Ben's skill with and without it, and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
+**Description:** You write the brief, set up a cloud project on your fork, test its lock and schedule the overnight statement job before you leave; at home you review the run's branch, check every statement and reminder, get a second opinion, and merge it. In class you map who can cause a send, write a skill description that loads at the right time, test Ben's skill with and without it (and on a task it is not for), and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
 
-**In class:** step 5's brief, cloud project and lock; all of step 6; step 7's setup and the October run; defence rehearsal. Everything done so far is committed and pushed before you leave; the overnight run is scheduled last, in your cloud project, so it runs with your laptop off.
+**In class:** step 7's brief, cloud project and lock; all of step 8; step 9's setup and the October run; defence rehearsal. Everything done so far is committed and pushed before you leave; the overnight run is scheduled last, in your cloud project, so it runs with your laptop off.
 
-**At home:** step 5's branch review, morning check, second opinion and merge, then commit and push it the next morning; any of step 7's instructions 5 to 8 not finished; record defence 1 in one take.
+**At home:** step 7's branch review, morning check, second opinion and merge, then commit and push it the next morning; any of step 9's instructions 5 to 8 not finished; record defence 1 in one take.
 
 **Claude plan:** Pro for the overnight run and the two skills. Without Pro, they are run by hand and marked simulated.
 
-**Read before class 5** (at home; class 5 opens with a recall):
-
-- Step 08: The Big Picture: From Chatbot to AI Worker: [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/); [Preface: The same box, a different machine behind it](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it); [Preface: The ladder of interaction](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction); [Preface: The thesis and five lines](https://agentfactory.panaversity.org/preface/#the-thesis-and-five-lines); [Preface: Why certification, governance and earning belong on one path](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path); [How to Use This Book](https://agentfactory.panaversity.org/how-to-use-this-book/); [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/); [The FDE 2027 Master Plan: the four-stage pathway](https://agentfactory.panaversity.org/fde-2027-master-plan/#the-four-stage-fde-certification-pathway); [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
-- Step 09: What AI Actually Is: [0.1.1 The machine](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/the-machine/); [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/); [0.1.3 From predictor to worker](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/from-predictor-to-worker/); [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/)
-- Step 10: Markdown: One Page, Checked: [0.2.1 Markdown going in](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/); [0.2.2 What comes back](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/); [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/); [0.2.4 Keep a page as a file in your app](https://agentfactory.panaversity.org/how-ai-works/markdown/both-ai-vendors/)
-
-**If you read only one:** [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/), because it explains why an AI can be confidently wrong, the puzzle of step 9.
-
-## Milestone 2: the big picture and how AI works
-
-### Class 5: The big picture, and what AI actually is
-
-**Bootcamp:** [Step 08: The Big Picture](../step-08-the-big-picture), [Step 09: What AI Actually Is](../step-09-what-ai-actually-is) and [Step 10: Markdown: One Page, Checked](../step-10-markdown)
-
-**New words:** **AI Worker**, an AI that holds a role and does the same work again and again, inside limits a person sets; **model**, the AI system behind Claude, chosen per job (stronger models cost more); **tool**, something the AI can use, such as code or web search, instead of guessing; **Markdown**, simple formatted text with marks such as `#` for a heading.
-
-**By the end of this class, you can:**
-
-- explain the move from a chatbot question to a delegated task to a standing responsibility
-- explain why an AI can be confidently wrong, and show how a source, a tool or web search changes its answer
-- turn a long policy into a Markdown page whose every rule matches the source
-
-**Deliverables:** `three-ways.md` and `briefing-for-amira.md` (step 8); `field-notes.md` and `model-choices.md` (step 9); `credit-policy-summary.md` and `policy-check.md` (step 10).
-
-**Description:** You do one Monday job three ways: as a chatbot question, as a delegated task and as a standing responsibility. You then draft a briefing for Amira on where AI work is going, dating every product claim. In step 9 you find out why an AI said "90 days" when Copperleaf's policy says 60. You push back, start new chats, count with and without a tool, and test a cheaper model instead of guessing. In step 10 you turn the credit policy into one Markdown page and use it in a new chat. The checking you learn: every product claim has a date and a source, and every rule on the page matches the policy.
-
-**In class:** step 8 instructions 1 to 3, all of step 9, and step 10 instructions 1 to 5.
-
-**At home:** the briefing for Amira (step 8, instructions 4 to 6); step 10's fix and the new-chat test (instructions 6 and 7).
-
-**Claude plan:** free.
-
 **Read before class 6** (at home; class 6 opens with a recall):
 
+- Step 10: The Big Picture: From Chatbot to AI Worker: [The Five Horizons: From Agent to Autonomous Economy](https://agentfactory.panaversity.org/five-horizons/); [Preface: The same box, a different machine behind it](https://agentfactory.panaversity.org/preface/#the-same-box-a-different-machine-behind-it); [Preface: The ladder of interaction](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction); [Preface: The thesis and five lines](https://agentfactory.panaversity.org/preface/#the-thesis-and-five-lines); [Preface: Why certification, governance and earning belong on one path](https://agentfactory.panaversity.org/preface/#why-certification-governance-and-earning-belong-on-one-path); [How to Use This Book](https://agentfactory.panaversity.org/how-to-use-this-book/); [Certification and Portfolio Roadmaps](https://agentfactory.panaversity.org/certification-and-portfolio-roadmaps/); [The FDE 2027 Master Plan: the four-stage pathway](https://agentfactory.panaversity.org/fde-2027-master-plan/#the-four-stage-fde-certification-pathway); [From Skills to Income](https://agentfactory.panaversity.org/from-skills-to-income/overview/)
 - Step 11: AI Fluency: The 4Ds: [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/); [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/); [0.3.3 Putting the 4Ds together](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/putting-them-together/)
 - Step 12: Critical Thinking and Judgment: [0.4.1 Why judgment is the job](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/why-judgment-is-the-job/); [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/); [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/); [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/); [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/); [0.4.6 Delegate the work, keep the judgment](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/delegate-not-surrender/); [0.4.7 Check an answer with your app's tools](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/both-ai-vendors/)
 
 **If you read only one:** [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/), because you write a 4D plan in the first hour of class.
 
-### Class 6: Judgment: the 4Ds and critical thinking
+## Milestone 2: the big picture and judgment
 
-**Bootcamp:** [Step 11: AI Fluency: The 4Ds](../step-11-ai-fluency) and [Step 12: Critical Thinking and Judgment](../step-12-critical-thinking)
+### Class 6: The big picture and judgment
 
-**New words:** **the 4Ds**, the four skills of working with AI: Delegation (what to hand over), Description (how to describe it), Discernment (how to judge the result) and Diligence (what you stay responsible for); **claim** and **evidence**, what a draft says and what proves it; **decision note**, a recommendation that names its evidence, its assumptions and the person who decides.
+**Bootcamp:** [Step 10: The Big Picture](../step-10-the-big-picture), [Step 11: AI Fluency: The 4Ds](../step-11-ai-fluency) and [Step 12: Critical Thinking and Judgment](../step-12-critical-thinking)
+
+**New words:** **AI Worker**, an AI that holds a role and does the same work again and again, inside limits a person sets; **the 4Ds**, the four skills of working with AI: Delegation (what to hand over), Description (how to describe it), Discernment (how to judge the result) and Diligence (what you stay responsible for); **claim** and **evidence**, what a draft says and what proves it; **decision note**, a recommendation that names its evidence, its assumptions and the person who decides.
 
 **By the end of this class, you can:**
 
+- explain the move from a chatbot question to a delegated task to a standing responsibility
 - commit a 4D plan before a run, and compare the run with it
 - separate claims from evidence, and write a decision note in which a person, not the AI, decides
 - answer timed questions without AI and list your misses by domain
 
-**Deliverables:** `4d-plan.md`, `reminder-list.md` and `plan-vs-run.md` (step 11); `checkpoint.md`, `claims.md` and `harbourline-decision.md` (step 12); a screenshot of the Basic Concepts sample exam score.
+**Deliverables:** `three-ways.md` and `briefing-for-amira.md` (step 10); `4d-plan.md`, `reminder-list.md` and `plan-vs-run.md` (step 11); `checkpoint.md`, `claims.md` and `harbourline-decision.md` (step 12); a screenshot of the Basic Concepts sample exam score.
 
-**Description:** You sort three jobs, commit a 4D plan before the run, then compare the run with the plan. In step 12 you get a first draft on whether to keep delivering to Harbourline Hotels, whose invoices are more than 70 days overdue, sort its claims, check the numbers, find the trap, ask AI to argue against it, and test whether the wording changes the answer. The class ends with the book's Basic Concepts sample exam, timed, with no AI and phones away. This completes the first level, AI Work Practitioner. The checking you learn: separate each claim from its evidence before deciding.
+**Description:** You do one Monday job three ways: as a chatbot question, as a delegated task and as a standing responsibility, and draft a briefing for Amira on where AI work is going, dating every product claim. Then you sort three jobs, commit a 4D plan before the run, and compare the run with the plan. In step 12 you get a first draft on whether to keep delivering to Harbourline Hotels, whose invoices are more than 70 days overdue, sort its claims, check the numbers, find the trap, ask AI to argue against it, and test whether the wording changes the answer. The class ends with the book's Basic Concepts sample exam, timed, with no AI and phones away. This completes the first level, AI Work Practitioner. The checking you learn: every product claim has a date and a source, and each claim is separated from its evidence before deciding.
 
-**In class:** all of step 11; step 12 instructions 1 to 8; the Basic Concepts sample exam at the end of class, timed.
+**In class:** step 10 instructions 1 to 3; all of step 11; step 12 instructions 1 to 8; the Basic Concepts sample exam at the end of class, timed. This is a full class, and it may be split over two meetings.
 
-**At home:** the decision note (instruction 9) and a review of the exam's misses by domain. If there was no time for the exam in class, sit it at home in one timed sitting.
+**At home:** the briefing for Amira (step 10, instructions 4 to 6); the decision note (step 12, instruction 9) and a review of the exam's misses by domain. If there was no time for the exam in class, sit it at home in one timed sitting. On the core path, skip the instructions marked ➕, and read each step's must-read lesson (in its ⭐ note) before the Check yourself round, then only what you missed.
 
 **Claude plan:** free.
 
@@ -552,9 +561,9 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 - name a worker's parts (what it knows, remembers, tracks and acts through)
 - decide what a company rents and what it must own, with a reason
 
-**Deliverables:** `one-line-run.md`, `first-10.md`, `rhythm-run/` and `final-10.md` (step 15); `architecture.md` and `move-test.md` (step 16); drafts 2 and 3 of `role-contract.md`; the Milestone 3 defence recording.
+**Deliverables:** `one-line-run.md`, `first-10.md`, `rhythm-run/`, `final-10.md` and `split-plan.md` (step 15); `architecture.md` and `move-test.md` (step 16); drafts 2 and 3 of `role-contract.md`; the Milestone 3 defence recording.
 
-**Description:** You see why Ben's one-line request fails, then run the same job properly: the first 10 percent of setup, the 80 percent of work, the final 10 percent of checking. In step 16 you map channels and runtime, what the worker knows (KSoR), what it remembers, where the work stands (SSoR) and the door it acts through (DSoR), then run the move test and write Amira's answer. The class ends with defence rehearsals in pairs. The checking you learn: the final 10 percent is where the person signs off.
+**Description:** You see why Ben's one-line request fails, then run the same job properly: the first 10 percent of setup, the 80 percent of work, the final 10 percent of checking. Then the coordinator proposes how to split Rosa's Monday into parallel threads, and you check its plan before anything starts. In step 16 you map channels and runtime, what the worker knows (KSoR), what it remembers, where the work stands (SSoR) and the door it acts through (DSoR), then run the move test and write Amira's answer. The class ends with defence rehearsals in pairs. The checking you learn: the final 10 percent is where the person signs off.
 
 **In class:** all of step 15; step 16 instructions 1 to 7; defence rehearsal.
 
@@ -646,7 +655,7 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Deliverables:** `delegation-map.md`, `jobs/`, `runs/`, `initiative.md`, `note-for-the-team.md` and `get-paid-faster-plan.md` (step 21); `governance-record.md`, `de-identified/customers-for-analysis.csv`, `de-identify-check.md`, `ai-policy-for-the-bank.md` and `settings-check.md` (step 22); `incident.md`, `rerun/` and `transfer/` (step 23); the completed `role-contract.md`; the Milestone 5 defence recording.
 
-**Description:** This is the biggest class, so most of it is finished at home. You now write your own prompts from a goal and its checks, then compare with the example kept folded away. You set up the scheduled Monday report and the triggered payment check in your cloud project, each with its checks written and pushed first, and review each run's branch before you merge it. In step 22 you rate six proposed uses, prepare customer data for analysis in line with a policy, plan the first hour after bank details are pasted into a chat by mistake, and write the policy for the bank. In step 23 you hold a failed run, read its record before changing anything, fix one thing, rerun and check. Then you try the same method on a job from another field, with made-up data. The class ends with defence rehearsals in pairs. The checking you learn: read the record before you change anything, and fix the cheapest cause first.
+**Description:** This is the biggest class, so most of it is finished at home. You now write your own prompts from a goal and its checks, then compare with the example kept folded away. You set up the scheduled Monday report and the triggered payment check in your cloud project, each with its checks written and pushed first, and review each run's branch before you merge it. In step 22 you rate six proposed uses, prepare customer data for analysis in line with a policy, plan the first hour after bank details are pasted into a chat by mistake, and write the policy for the bank. In step 23 you hold a failed run, read its record before changing anything, fix one thing, rerun and check. Then you try the same method on a job from another field, with made-up data: this transfer challenge is required. The class ends with defence rehearsals in pairs. The checking you learn: read the record before you change anything, and fix the cheapest cause first.
 
 **In class:** step 21 instructions 1 to 6, step 22 instructions 1 to 6, and step 23 instructions 1 to 6.
 
@@ -738,7 +747,7 @@ Each step is graded out of 10 and passes at 7. A grader reviews your fork at the
 
 Your instructor may also require the full 2 points for Checked and governed before a step passes, because checking is what this bootcamp teaches.
 
-**Pass-or-fail gates.** The project defences (classes 4, 8, 10, 11 and 12) and the changed-data check (class 12) are pass or fail, and you can't graduate without them. The capstone has its own rubric: at least Meets on all six criteria and 14 of 18 points.
+**Pass-or-fail gates.** The project defences (classes 5, 8, 10, 11 and 12) and the changed-data check (class 12) are pass or fail, and you can't graduate without them. The capstone has its own rubric: at least Meets on all six criteria and 14 of 18 points.
 
 **Automatic fail for a step:** real personal or company data, an invented figure or citation presented as checked, a simulated run presented as live, an action only a person may take, or copied work.
 
@@ -748,7 +757,7 @@ Your instructor may also require the full 2 points for Checked and governed befo
 
 - **Three before me:** ask Claude in your thread, then your study buddy, then the instructor.
 - **Study buddies.** You have a buddy for the whole milestone. You check each other's work in class, and message each other first when stuck at home.
-- **Catch-up sessions** follow classes 4, 6, 8, 10 and 11: open help time with no new material, for finishing steps, redoing a check or rehearsing a defence.
+- **Catch-up sessions** follow classes 5, 6, 8, 10 and 11: open help time with no new material, for finishing steps, redoing a check or rehearsing a defence.
 - **Before each new milestone,** check you can do four things on your last step: hand a job to Claude without help, check it against Copperleaf's files, say what was wrong and why, and commit and push the checked work. If you can't yet, do one more guided step at the catch-up session.
 
 Finish an unfinished step before the next class. If you are two steps behind, come to the catch-up session after the milestone and agree a plan with the instructor. Don't skip the checks to catch up: a late, checked step is worth more than an on-time, unchecked one.
@@ -758,7 +767,7 @@ Finish an unfinished step before the next class. If you are two steps behind, co
 ```text
 I am a beginner working through the Put AI Workers to Work bootcamp.
 
-My class and step: [for example, class 3, step 03]
+My class and step: [for example, class 3, step 05]
 What I am trying to do: [describe the task]
 What I have already tried: [what you did]
 What happened: [describe the problem, or paste the error message]

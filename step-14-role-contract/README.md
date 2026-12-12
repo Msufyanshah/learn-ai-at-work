@@ -8,7 +8,13 @@ Describe the AI Worker that Copperleaf needs as a role, not a tool. You write th
 
 > ⏱️ **About 4 to 6 hours**, including the reading. Good places to pause: after instruction 3, after instruction 4, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (2), and do everything else. Read [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
+
+> 🎯 **The AI skill in this step:** describing an AI Worker as a role, in a one-page Role Contract: its mission, responsibilities, authority, tools, knowledge and accountable owner. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
 
 ## Learn first
 
@@ -58,7 +64,7 @@ From this step on, the Receivables Worker is the thread through the rest of the 
 
 **1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
-**2. Tell it apart.** Paste:
+**➕ 2. Tell it apart.** Paste:
 
 ```text
 I'm doing Step 14 of the bootcamp. Using chapter 2.2 of The AI Agent Factory, quiz me with five short Copperleaf examples, one at a time, and ask whether each is a model, an assistant, an automation, an agent or an AI Worker. After each answer, tell me in one line if I'm right and why.
@@ -117,9 +123,19 @@ Read this Role Contract for an AI Worker as if you had to run the worker tomorro
 - [ ] **Runtime needs are dated,** because the products will change.
 - [ ] **Portable:** nothing in the contract only makes sense in one vendor's app.
 
+### Good, weak and failed: compare your own work
+
+These examples are made up. They show the standard of a line in a Role Contract, not the answer for any of your actions. Compare your own `role-contract.md` with them before you tick the boxes above.
+
+| | A line in the contract | Why |
+| --- | --- | --- |
+| ✅ Good | "Owner: Rosa, Finance Manager." and "Reminder emails: draft only. A person reads and sends each one (policy 5.3). Stop and ask Rosa if the customer has said the invoice is wrong." | A named person, a rung, the rule it rests on, and when the worker must stop. Each part can be tested against what the worker did |
+| ⚠️ Weak | "Owner: the finance team." and "Handles reminders carefully." | Nobody in particular answers for it, and "carefully" can't be tested, so nobody can tell whether the worker kept to it |
+| ❌ Failed | "Sends reminders automatically once an invoice is 7 days overdue." | An outward action above draft, which breaks policy 5.3 however well the emails are written |
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** An HR team wants Claude to answer staff questions from the handbook, and every month produce a leave report from a spreadsheet. Which capabilities fit? *Choose one.*
 
@@ -191,10 +207,17 @@ Read this Role Contract for an AI Worker as if you had to run the worker tomorro
 - **C.** It lists every task as a checkbox to tick off when the work is done
 - **D.** It is long and detailed enough to cover every case the worker meets
 
+**11.** An expenses worker approved a 4,000 claim that should have gone to the finance director. Its Role Contract names its role, its owner, its tools, its knowledge and its channels. Nobody had tried it on a claim that size, and nothing told it to hand such claims on. Which part of the anatomy, missing from the contract, would most directly have prevented this? *Choose one.*
+
+- **A.** Better knowledge: the expenses policy loaded as the approved source it answers from
+- **B.** Tighter tools: an expenses system set up so the worker can't approve claims
+- **C.** What bounds it: how far it may act alone, when it must stop, how it is tested
+- **D.** A clearer owner: one named person who answers for every claim the worker approves
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
 **1. D.** Choose the capability for each part: project knowledge for answers from a document, code for exact figures. Memory (A) isn't a source, research (B) is for outside information, and an artifact (C) doesn't hold the handbook. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
@@ -215,6 +238,8 @@ Read this Role Contract for an AI Worker as if you had to run the worker tomorro
 **9. A.** Outside, current information needs research with sources. Memory (B) and the model's training data (C, D) are out of date and unsourced. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
 **10. B.** Checkable means a person can hold the worker to it. The model's approval (A) isn't ownership, and checkboxes (C) or length (D) don't make it checkable. *Domain 5: Configuration and Knowledge Management. Read:* [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/)
+
+**11. C.** Authority (how far it may act alone), escalation (when it stops and asks, and whom) and evaluations (how it is tested) make up "What bounds it", and each would have caught this claim. The policy (A) may already say so, but knowledge doesn't make the worker stop. Removing approval altogether (B) is a setting that carries out an authority decision nobody has written yet. An owner (D) is already named, and answers for results after the fact. *Domain 4: Workflow Design and Integration. Read:* [2.1 Anatomy of an AI Worker](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/anatomy-of-an-ai-worker/)
 
 </details>
 

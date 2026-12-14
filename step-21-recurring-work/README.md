@@ -38,6 +38,8 @@ A **standing** worker starts its own work, on a schedule or when something happe
 
 A recurring job that fails quietly is worse than no job, because people stop looking. So every run reports what it checked, and a person notices when a report doesn't arrive.
 
+This is what the book means by [ambient AI](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#outcome-as-a-service-the-theme-of-this-book): work that runs "always on in the background," in Shawn Kanungo's phrase, instead of waiting for you to type. Ambient does not mean unwatched. Rosa gets her Monday report without asking only because someone decided its trigger, its limits and who still checks it.
+
 ## What you will learn
 
 - Three gates before any recurring work, and a delegation map of who does each step.

@@ -6,9 +6,11 @@ Follow the book's fourth case. Copperleaf's month-end receivables report takes t
 
 > 🍃 **Copperleaf's ask:** Rosa wants the month-end receivables report ready on the first working morning of each month, built the same way every time, whoever runs it.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
-> ⭐ **Core path: about 4 to 6 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+> ⭐ **Core path: about 3½ to 5 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [What the setup did](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/what-the-setup-did/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
+> 🎓 **Semester edition, class 5 (second half).** In class: instructions 1 to 5, and a defence rehearsal in pairs. At home: instructions 6 to 8, **defence 1**, the must-read lesson, the Check yourself round and the practice questions ([class 5 workspace](../docs/classes/class-05.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🆓 **On the free route:** paste the skill's steps into an ordinary chat instead of adding the skill, and mark it **simulated**. The script, the run and the tests work as written.
 
@@ -58,6 +60,7 @@ You don't need to read code. You check a script the way an accountant checks a c
 - `work/test-and-approval.md`: how you tested the setup, and Rosa's approval
 - `NOTES.md`: your answers to the four final-assessment questions and the discussion questions
 - A recorded project defence, because this step ends milestone 1
+- `work/checker-report.md`: the checker's report on the October report, unedited, with Claude's review beside it
 
 ## Key concepts
 
@@ -71,25 +74,35 @@ You don't need to read code. You check a script the way an accountant checks a c
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
+Your project instructions already hold seven rules, so the prompts don't repeat them: the report will quote its policy lines (rule 1), open with its control totals (rule 3), take figures from checked files (rule 4) and draft only (rule 5). Log every test as you go: type `Log:` in your Step 09 thread and say what you did; Claude adds the row and asks you for the result.
+
+**1. Start your Step 09 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
+
+```text
+Start a thread called "Step 09". In it, copy step-09-month-end-setup/start/test-and-approval.md to step-09-month-end-setup/work/test-and-approval.md: it lists this step's tests, with How I checked and Result left blank. Whenever I write "Log:" there, fill in the matching row's How I checked, or add a row for a test or change it doesn't list, then ask me for the result and write my words. Never fill in Result yourself.
+```
+
+Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 
 **2. Make the two files the job needs.** Paste:
 
 ```text
-I'm doing Step 09 of the bootcamp. Make two files, and nothing else yet:
+Make two files, and nothing else yet:
 
-1. step-09-month-end-setup/work/month-end/instructions.md: standing instructions for Copperleaf's month-end receivables report. Inputs: copperleaf/invoices.csv, copperleaf/payments-week-44.csv, copperleaf/customers.csv, the policy, and work/month-end/corrections.csv. Rules: apply a payment only when payer, reference and amount match one open invoice exactly, or when corrections.csv confirms it (policy 8.1); hold everything else as unallocated; age every open invoice as of the run date; keep disputed invoices out of the bands; draft only, send nothing; say at the top which files and policy version were used.
+1. step-09-month-end-setup/work/month-end/instructions.md: standing instructions for Copperleaf's month-end receivables report. Inputs: copperleaf/invoices.csv, copperleaf/payments-week-44.csv, copperleaf/customers.csv, the policy, and work/month-end/corrections.csv. Rules: apply a payment only when payer, reference and amount match one open invoice exactly, or when corrections.csv confirms it (policy 8.1); hold everything else as unallocated; age every open invoice as of the run date; keep disputed invoices out of the bands; say at the top which files and policy version were used, then the control totals: open before the payments, applied, open now, and unallocated.
 2. step-09-month-end-setup/work/month-end/corrections.csv, with the columns payment_id, invoice_no, amount, confirmed_by, date and note, and one row for each payment Rosa approved in step-04-three-deliverables/start/rosas-decisions.md (one row for each invoice a payment pays), confirmed by Rosa on 2 November 2026.
 
-Show me both before saving. Never commit or push.
+Show me both before saving.
 ```
+
+Check the corrections file in one move: put it beside `rosas-decisions.md` and see one row for each invoice a payment Rosa approved pays, with nothing else. `Log:` it.
 
 **3. Build the setup.** Paste:
 
 ```text
 Now write two more files:
 
-1. step-09-month-end-setup/work/month-end/build_report.py, a short Python script that follows instructions.md exactly and writes step-09-month-end-setup/work/month-end/october-report.md with: run date and inputs; total open; totals by band (not yet due, 1-30, 31-60, 61-90, over 90); disputed total; unallocated payments with their total; the five largest balances against their credit limits; accounts that meet the hold rule in policy 4.1; and invoices at the 45-day final-notice stage. Add short comments that say why, not what.
+1. step-09-month-end-setup/work/month-end/build_report.py, a short Python script that follows instructions.md exactly and writes step-09-month-end-setup/work/month-end/october-report.md with: run date and inputs; total open; totals by band (not yet due, 1-30, 31-60, 61-90, over 90); disputed total; unallocated payments with their total; the five largest balances against their credit limits; accounts that meet the hold rule in policy 4.1, each with the 4.1 line it meets and the figure that triggers it, and under them the account closest to each trigger that doesn't meet it (the oldest invoice under 60 days, and the highest balance as a share of its limit); and invoices at the 45-day final-notice stage. Add short comments that say why, not what.
 2. step-09-month-end-setup/work/month-end/skill/copperleaf-month-end/SKILL.md: the steps to run it: read instructions.md, run the script with the run date, check the report's totals add up, list anything unallocated or needing a person, and stop; never send.
 
 Explain in five plain sentences what the script does. Then wait.
@@ -98,12 +111,16 @@ Explain in five plain sentences what the script does. Then wait.
 **4. Run it for October.** Paste:
 
 ```text
-Run build_report.py with the run date 2026-11-02, the first working morning of November. Show me the report, and don't change any other file.
+Run build_report.py with the run date 2026-11-02, the first working morning of November. Show me the report.
 ```
 
 > 💡 **The script needs Python, and you don't have to install it yourself first.** Python is a programming language, and `build_report.py` is a short program in it. Claude writes it and runs it for you. Often it runs on Claude's own computer in the cloud, which already has Python. If it runs on your computer and Claude says Python isn't installed: on a Mac, a window may offer to install the "command line developer tools"; click **Install**, wait for it to finish, and ask Claude to try again. On Windows, install Python from [python.org](https://www.python.org/downloads/) (on the first screen, tick **Add python.exe to PATH**), restart Claude Desktop, and ask again. If you would rather install nothing, ask: `Run build_report.py on your own computer in the cloud, not mine, and save the report into my folder.` You never need to read or edit the code; you test it by its results, below.
 
-**5. Test it by its results.** You already checked these figures in step 4. Compare the report with your checked `step-04-three-deliverables/work/claude/figures.csv` (or the checked copy in `step-05-behind-the-screen/start/figures.csv`): the total open, each band total and the disputed total must agree. If they don't, find out which one is right before going on, and write it all in `work/test-and-approval.md`. Then test one thing you know the answer to that step 4 didn't cover: does the hold list match what section 4.1 says for every account over 60 days overdue?
+**5. Test it by its results.** You don't read the code: you test what it produces, against figures you have already checked. `Log:` each test.
+
+1. **The roll-forward.** Ask the thread to use the [work-checker skill](../docs/work-checker.md) to run `figures` command on `october-report.md` against your checked `figures.csv` and `copperleaf/payments-week-44.csv`, saved as `work/checker-report.md`: every figure it can't place is an exception you look into. Then the control totals should tie to your step 04 checks: open before **minus** applied equals open now, and applied **plus** unallocated equals your step 03 total of last week's payments. Open now must be your checked total from step 04's `my-checks.md`.
+2. **The bands.** The checker's report shows where each band total and the disputed total come from; any it marks "not found" is one to compare with your checked step 04 figures. If any differ, find out which one is right before going on.
+3. **The hold list, at its edges.** For each account on the list, find the 4.1 line it quotes in the policy on GitHub (**Ctrl+F** or **Command+F**). Then look at the two "closest" accounts the report names: sort your checked `figures.csv` by `days_overdue` to confirm the oldest invoice under 60 days, and check the share of its limit against 4.1's "more than 10 percent over". Neither should be on hold.
 
 **6. Fix it by hand, then run again.** Riverside Deli's payment with the reference "OCT STATEMENT" was unallocated. Pretend Ben has now phoned Riverside, and they confirmed it pays INV-4220. Add one row to `work/month-end/corrections.csv` by asking Claude:
 
@@ -111,11 +128,24 @@ Run build_report.py with the run date 2026-11-02, the first working morning of N
 Add a row to corrections.csv: PAY-9037 pays INV-4220 in full (495.46), confirmed by Ben by phone on 2 November 2026. Change nothing else.
 ```
 
-Run the script again. Check that only what should change did: INV-4220 is no longer open, the 1 to 30 days band and the total open each fall by that amount, and the unallocated total falls by the same amount.
+Run the script again. Check that only what should change did, with one subtraction each: the total open, the 1 to 30 days band and the unallocated total each fall by exactly 495.46, every other band is the same, and **Ctrl+F** or **Command+F** for INV-4220 finds it no longer open. `Log:` it.
 
-**7. Add the skill to the project.** Zip the `skill/copperleaf-month-end` folder and add it in **Settings → Plugins**, as in step 8. In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to run `Run the Copperleaf month-end report for the run date 2026-11-02.` and check you get the same report.
+**7. Add the skill to the project.** Zip the `skill/copperleaf-month-end` folder and add it as in step 8 ([Skills and connectors](../step-00-readiness-check/README.md#skills-and-connectors)). In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to run `Run the Copperleaf month-end report for the run date 2026-11-02.` Compare its control totals and band totals with your corrected run, line by line. `Log:` it.
 
-**8. Approve it.** Add Rosa's approval to `work/test-and-approval.md`, naming the files it covers (instructions, skill, script and corrections file) and the date.
+**8. Approve it, then finish.** Ask the thread to add Rosa's approval at the end of `work/test-and-approval.md`, naming the files it covers (instructions, skill, script and corrections file) and the date, only if every test above passed. Then do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) round on your own, without AI help, and paste:
+
+```text
+Help me finish step-09-month-end-setup/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. My answers to the case's four questions: https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/
+2. My answers to the case's questions for discussion. Ask me; don't answer for me.
+3. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+4. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+5. What I learned.
+6. What was hard, and how I got past it.
+7. What I'll learn next on my own.
+```
+
+Then record your defence (below).
 
 ## Optional: repeat it in ChatGPT
 
@@ -129,17 +159,20 @@ Run the script again. Check that only what should change did: INV-4220 is no lon
 
 ## Check it
 
-- [ ] **The report matches your checked figures.** Total open, every band and the disputed total agree with step 4.
-- [ ] **The hold list is right.** Every account it lists meets section 4.1, and every account that meets 4.1 is on it.
-- [ ] **The correction worked, and only it.** After the second run, the changes are exactly the ones in instruction 6.
-- [ ] **The run says what it used.** Inputs, run date and policy version are at the top of the report.
-- [ ] **Same result, fresh thread.** The skill gives the same report in a new thread.
-- [ ] **Nothing else changed.** No file outside this step's folder.
+You logged these as you went, so this is one read of `work/test-and-approval.md`. Every row has your result in your words.
+
+- [ ] **The corrections file** has one row for each invoice a payment Rosa approved pays, and nothing else.
+- [ ] **The roll-forward ties** to your step 04 and step 03 checked totals, and every band and the disputed total match your checked figures.
+- [ ] **The hold list is right at its edges.** Each listed account's 4.1 line found, and neither "closest" account meets 4.1.
+- [ ] **The correction worked, and only it.** Three totals fell by exactly 495.46, and nothing else changed.
+- [ ] **Same result, fresh thread.** The skill's run matches your corrected run line by line.
+- [ ] **The run says what it used,** at the top, and **nothing else changed** outside this step's folder.
+- [ ] **Approved after the evidence.** Rosa's approval comes after every test passed, and names the four files.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-Before your correction, the October report shows the same figures as step 04 (total open **36,878.25**). After you add the correction row confirming PAY-9037 against INV-4220: total open **36,382.79**, the 1 to 30 band **11,946.45**, unallocated money down from **2,413.22** to **1,917.76**, and INV-4220 drops off the reminder list. No other band changes.
+Before your correction, the October report shows the same figures as step 04: open before **65,832.94**, applied **28,954.69**, total open **36,878.25**, unallocated **2,413.22** (applied plus unallocated **31,367.91**, last week's payments). The only account on hold is **Harbourline** (INV-4141, 72 days overdue, 4.1). The oldest invoice under 60 days is Harbourline's INV-4161 (58 days, the 45-day final-notice stage); the highest share of a limit is **The Lantern Room**, 6,484.91 against 7,000 (about 93 percent), which is under its limit, not more than 10 percent over it. After you add the correction row confirming PAY-9037 against INV-4220: total open **36,382.79**, the 1 to 30 band **11,946.45**, unallocated money down from **2,413.22** to **1,917.76**, and INV-4220 drops off the reminder list. No other band changes.
 
 </details>
 
@@ -165,7 +198,7 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 09 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all thirteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 09.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 09.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A finance manager wants the month-end report produced the same way every month. Which combination fits best? *Choose one.*
 
@@ -205,14 +238,14 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 **6.** A month-end script gives correct totals on test data but a wrong total on the real data. What is the best next step? *Choose one.*
 
 - **A.** Use the real result: the script passed every test it was given
-- **B.** Rewrite the script from scratch with a different approach to the sums
+- **B.** Rewrite the script from scratch, with a different approach to the sums
 - **C.** Find how the real data differs, such as a new column, then test again
 - **D.** Ask Claude to re-run the script on the real data with more effort
 
 **7.** Why keep a client's files in one place for the month-end? *Choose one.*
 
 - **A.** So every run reads the same, current sources and nothing is missed
-- **B.** Because Claude can only read files that sit together in one folder
+- **B.** Because Claude can only read files that sit together in one shared folder
 - **C.** So the files take less storage space and the project loads faster
 - **D.** So the client's owner can review every one of the files at login
 
@@ -234,7 +267,7 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 
 - **A.** The summary's wording: the script's numbers come from code
 - **B.** The script's totals, run on inputs whose answers she already knows
-- **C.** Only the final report's layout: both parts were tested together
+- **C.** Only the final report's layout: both parts were already tested together
 - **D.** The summary's tone and length against the client's house style
 
 **11.** A charity corrected a wrong figure in its donor slides, but the report document still shows the old figure, and both reached the donor. Which setup prevents this? *Choose one.*
@@ -291,7 +324,6 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 
 </details>
 
-
 ## Record your defence
 
 This step ends milestone 1, so record a project defence of up to five minutes ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-work)). Show the setup running; trace one figure in the report back to the invoices; explain one thing the setup may never do and how you made sure; and show one change you made to what Claude produced.
@@ -300,25 +332,34 @@ Before you share it, go through the [privacy checklist](../SUBMITTING.md#before-
 
 ## Keep it
 
-Do this last, after the checks, your notes and your defence. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 09 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks, your notes and your defence. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `test-and-approval.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-09: month-end setup and October report` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-09-done` and click **Create Tag**.
+3. This step ends milestone 1, so tag it: in **History**, right-click that commit, choose **Create Tag…**, type `milestone-1-done` and click **Create Tag**. Only the last step of a milestone gets a tag.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+5. This step ends milestone 1. Submit the milestone through the form ([SUBMITTING.md, section 8](../SUBMITTING.md#8-submit-each-milestone)): your fork, milestone 1, the tag `milestone-1-done`, one screenshot with its defence video link. Check first that every step of the milestone is committed and pushed.
 
 ## Submission checklist
 
 - [ ] `work/month-end/` with `instructions.md`, `corrections.csv`, `build_report.py`, the skill and `october-report.md`
 - [ ] `work/test-and-approval.md`, with the test by results, the correction rerun and Rosa's approval
 - [ ] Optional: `work/chatgpt-october-report.md`
-- [ ] **Checked:** the report's totals compared with your checked step 4 figures, and the hold list checked against policy 4.1
+- [ ] **Checked:** the report's roll-forward tied to your checked step 03 and 04 totals, its bands compared with your checked figures, the hold list checked at its edges against policy 4.1, and the correction rerun checked by subtraction
 - [ ] `NOTES.md`: your answers to the [four questions](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/final-assessment-four-questions/) and the discussion questions
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-4-nishas-month-end/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-09-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed, tagged `milestone-1-done` and pushed
 
 ## References
 

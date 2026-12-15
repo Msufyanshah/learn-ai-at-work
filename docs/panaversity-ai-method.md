@@ -23,7 +23,7 @@ One idea sits under all five steps: **AI does most of the work, and a person dec
 - [One bootcamp step, start to finish](#one-bootcamp-step-start-to-finish)
 - [Rules that never change](#rules-that-never-change)
 - [A prompt for anything you write](#a-prompt-for-anything-you-write)
-- [Checklist before you tag a step](#checklist-before-you-tag-a-step)
+- [Checklist before you commit a step](#checklist-before-you-commit-a-step)
 - [References](#references)
 
 ## The five steps at a glance
@@ -34,7 +34,7 @@ One idea sits under all five steps: **AI does most of the work, and a person dec
 | **2. Set up the environment** | A safe place for the work that keeps every version, with Claude given only the access it needs. | Once, in [Step 00](../step-00-readiness-check/README.md), Part A, and [How we work](../README.md#how-we-work-local-first-human-in-the-loop) items 1 to 3: your fork, your local clone, a Claude project with the folder and the fork, and "never commit or push" in its instructions. Then you brief Claude in the project's main chat for each step, and its coordinator starts a thread for the work. |
 | **3. Write the four-part brief** | Outcome, context, format and constraints, with the checks the work must pass. | Until step 12, each step's prompts under **Do it with Claude** are briefs written for you: read each one before you paste it, so you know what "done" means. From step 13 you change them to fit (each step's 🧭 note says how far), in [step 17](../step-17-four-part-brief/README.md) you learn the four parts, from step 21 you write them, and in the capstone you write one for a task from your own role. |
 | **4. Improve the work with the Dr. Gilsdorf method** | Grade and improve the work in rounds toward 9.5 out of 10, run the checks, and get an independent review from a second AI. | You learn it and do it in full in [step 6](../step-06-second-opinion/README.md#the-dr-gilsdorf-method). After that, use the [prompt below](#a-prompt-for-anything-you-write) on anything you write. The step's **Check it** section and checklist are the pass-or-fail checks. |
-| **5. Check and commit** | A person checks the final result, approves it and saves it as the official version. | Each step's **Check it** and **Keep it** sections: check the facts against Copperleaf's files, open any Word or slide file the job made, read the changes in GitHub Desktop, then commit, tag `step-NN-done` and push them yourself, and submit as [SUBMITTING.md](../SUBMITTING.md) says. |
+| **5. Check and commit** | A person checks the final result, approves it and saves it as the official version. | Each step's **Check it** and **Keep it** sections: check the facts against Copperleaf's files, open any Word or slide file the job made, read the changes in GitHub Desktop, then commit and push them yourself (tagging `milestone-N-done` at the end of a milestone), and submit each milestone as [SUBMITTING.md](../SUBMITTING.md) says. |
 
 ## Your first time
 
@@ -44,7 +44,7 @@ You don't need every part of the method on day one. In [Step 00](../step-00-read
 2. Fork and clone the repo, and link the folder to a Claude project that is told never to commit or push.
 3. In the project's main chat, paste the step's prompt: it is your brief. The coordinator starts a thread for the job and reports back; open the thread to read its full result.
 4. Check the result yourself, as the step's **Check it** section shows.
-5. Read the changes in GitHub Desktop, then commit, tag and push them yourself.
+5. Read the changes in GitHub Desktop, then commit and push them yourself (and tag the end of each milestone).
 
 In step 4 you improve a doc yourself and with Claude, and in step 6 you add the grading rounds and the second AI's review, so from then on you use all five steps.
 
@@ -58,7 +58,7 @@ In step 4 you improve a doc yourself and with Claude, and in step 6 you add the 
 | **Diff** | A view of exactly what changed: lines added in green, lines removed in red |
 | **Commit** | A saved snapshot of your changes, with a short note saying what changed |
 | **Push** | Sending your commits from your computer up to GitHub |
-| **Tag** | A name on one commit, such as `step-06-done`, that marks a finished step for the grader |
+| **Tag** | A name on one commit, such as `milestone-1-done`, that marks a finished milestone for the grader |
 | **Branch** | A separate line of work, so changes don't touch the main version until they are ready |
 | **Claude project** | A workspace in Claude with its own files and instructions, a coordinator you brief in its main chat, and the threads (separate working sessions) it starts for each job |
 | **Markdown** | Plain text with simple marks, such as # for a heading, that shows as formatted text |
@@ -96,7 +96,7 @@ A good setup gives Claude everything it needs and gives you a record of every ch
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/how-we-work-dark.png">
-  <img src="../assets/how-we-work-light.png" alt="Your fork on GitHub is cloned to a folder on your computer with GitHub Desktop. A Claude thread does each step in that folder and saves its work. You read every change in GitHub Desktop, then commit, tag and push it to your fork, and submit. Optionally, ChatGPT repeats the same job from attached files. The AI never commits or pushes." width="100%">
+  <img src="../assets/how-we-work-light.png" alt="Your fork on GitHub is cloned to a folder on your computer with GitHub Desktop. A Claude thread does each step in that folder and saves its work. You read every change in GitHub Desktop, then commit and push it to your fork, and submit each milestone. Optionally, ChatGPT repeats the same job from attached files. The AI never commits or pushes." width="100%">
 </picture>
 
 You set it up once, in [Step 00](../step-00-readiness-check/README.md), Part A, following [How we work](../README.md#how-we-work-local-first-human-in-the-loop):
@@ -180,7 +180,7 @@ AI can be confidently wrong, so the last word belongs to a person. You decide wh
 2. **Review any problems still open** from the grades and the second AI's review, and decide on each one.
 3. **Make the final formats a reader needs.** If Rosa needs a Word memo or a slide deck, have Claude make it from the Markdown, save it in `work/` beside its source, then open it as Rosa would and check that nothing was lost: tables, figures and page breaks.
 4. **Read the diff in GitHub Desktop,** including new files. Keep or discard each change, so you know exactly what you are accepting. If a job in the cloud did some of the work, read its branch the same way before you bring it into your work.
-5. **Commit by hand** with a message that says what changed. If anything changed after Claude's final checks, check those parts again first. Then tag the commit `step-NN-done` and push it to your fork, as each step's **Keep it** section shows.
+5. **Commit by hand** with a message that says what changed. If anything changed after Claude's final checks, check those parts again first. Then push it to your fork (and, at the end of a milestone, tag it `milestone-N-done`), as each step's **Keep it** section shows.
 
 **On a team** (at work, not in this bootcamp), your work goes on a separate branch, and the project owner reviews it in a pull request before it joins the main version. Never open a pull request to the bootcamp repo.
 
@@ -196,7 +196,7 @@ Here is [step 3](../step-03-first-whole-job/README.md), the first whole job, thr
 | **2. Set up** | Already done in Step 00. You open your Claude project's main chat for step 3. |
 | **3. Brief** | You read and paste the brief in instruction 6: it names the outcome (a matches file and a one-page summary), Copperleaf's payment, invoice and customer files, the credit policy as the source that wins, and where to save the result. |
 | **4. Improve** | If a check fails, you tell Claude exactly what is wrong and ask it to fix only that (instruction 10). Repeating the job in ChatGPT and comparing the results payment by payment is an optional second view. From step 6 on, you add the full grading rounds. |
-| **5. Check and commit** | You run **Check it** yourself: every payment there once, the total added up by you, five matches spot-checked. Then you read the diff, commit, tag `step-03-done` and push to your fork. |
+| **5. Check and commit** | You run **Check it** yourself: every payment there once, the total added up by you, five matches spot-checked. Then you read the diff, commit and push to your fork. |
 
 ## Rules that never change
 
@@ -216,7 +216,7 @@ Before I keep this, check every figure and fact in it against Copperleaf's files
 
 Then ask a second AI to review it: open the same folder in Codex and tell it to review only, or, if you can't, ask Claude for a zip of the work and its sources and give it to ChatGPT on the web. Without ChatGPT, attach the same files to a fresh incognito Claude chat. Ask it to review and grade the same three areas, with specific fixes and evidence. Don't show it Claude's grades. Paste its review back into the thread and ask Claude to weigh each point, fix what is right, and check the facts again.
 
-## Checklist before you tag a step
+## Checklist before you commit a step
 
 - [ ] You know the step's "Done when": what the finished work must show.
 - [ ] You worked in your Claude project, and Claude didn't commit or push.
@@ -224,7 +224,7 @@ Then ask a second AI to review it: open the same folder in Codex and tell it to 
 - [ ] Each graded area reached 9.5, or you wrote down the gap.
 - [ ] From step 6 on, a second AI reviewed the work without Claude's grades, and Claude weighed its findings.
 - [ ] Any sheet, doc or slides are final before you save their copy, and the copy is opened and saved in `work/` beside its source.
-- [ ] You read the whole diff, committed it by hand, tagged `step-NN-done` and pushed it to your fork.
+- [ ] You read the whole diff, committed it by hand and pushed it to your fork (tagged `milestone-N-done` at the end of a milestone).
 - [ ] Your three reflection lines are in `NOTES.md`: what you learned, what was hard and how you got past it, and what you will learn next on your own ([how](take-charge-of-your-own-learning.md#after-each-step-reflect)).
 
 ## References

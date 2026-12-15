@@ -2,15 +2,17 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Learn the simple language AI reads and writes. You turn Copperleaf's long credit and collections policy into a clean one-page Markdown summary, mark every rule with the policy section it came from, check each one line by line, and keep the page as a file the team can use.
+Learn the simple language AI reads and writes. You turn Copperleaf's credit policy into one Markdown page, prove it matches the policy, and teach your Worker to write every summary that way.
 
 > 🍃 **Copperleaf's ask:** Copperleaf's credit policy is a long document that few people read to the end. Rosa wants a one-page version the team and the AI can both use, and proof that it says what the full policy says.
 
-> ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 2 to 2½ hours**, including the reading. Good places to pause: after instruction 2 and after instruction 4. Your files stay in your folder.
 
-> ⭐ **Core path: about 1 to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (3), and do everything else. Read [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+> ⭐ **Core path: about 1 hour.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and do everything else. Read [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
-> 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 4, 5 and 7, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
+> 🎓 **Semester edition, class 2.** In class: instructions 1 to 3. At home: instructions 4 to 6, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 2 workspace](../docs/classes/class-02.md); [how the semester edition works](../docs/semester-edition.md)).
+
+> 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 2, 3, 5 and 6, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
 
 > 🎯 **The AI skill in this step:** reading and writing Markdown, the plain format AI reads and writes best, and checking an AI summary rule by rule against its source. Copperleaf is only the material you practise on.
 
@@ -27,103 +29,139 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 ## Why this step matters
 
-Most chat replies from an AI are written in Markdown (an AI can also answer in plain text, or in data formats such as CSV or JSON when you ask): plain text with a few marks, like `#` for a heading, `-` for a list item and `|` for a table. The app turns the marks into a neat page. That matters for two reasons. First, the marks show the model the shape of what you give it, so a policy written as Markdown, with headings and numbered rules, is easier for it to use correctly. Second, **a neat page is only as right as its lines**. A summary that looks clean can still drop a condition, change a number or quote a rule that was replaced.
-
-Copperleaf's policy has a trap for summaries: Appendix A lists the old rules, so a careless summary can pick up a superseded number. A summary in which every line names its section is one you can check, and one the AI can be held to.
+You met Markdown's marks in [Step 00](../step-00-readiness-check/README.md#4-reading-markdown) and saw in Step 01 that a sure answer can be wrong. New here: the same reply looks different wherever you paste it, so you ask for the shape the reader needs. And a neat page can still drop a condition or carry an old rule, so every line names its section, and you check it.
 
 ## What you will learn
 
-- The handful of Markdown marks you need: headings, lists, bold, tables and links.
-- How the same Markdown looks in an app and in a plain text box.
-- How to ask for a copy in the shape its next reader needs.
-- How to check a summary line by line against its source.
-- How to keep a page as a `.md` file and use it in a new chat.
+- How Markdown looks in the app, in a plain text editor and in an email.
+- How to change a page's shape without changing its facts.
+- How to check a summary against its source quickly, and spot what it left out.
+- How to use a page as an AI's only source.
 
 ## What you will make
 
-- `work/credit-policy-summary.md`: the one-page summary, each rule marked with the policy section it came from
-- `work/policy-check.md`: your line-by-line check, and anything you corrected
-- Optional: `work/chatgpt-summary.md`, ChatGPT's summary, checked the same way
-- `NOTES.md`: what you learned about Markdown, and how the summary did in a new chat
+- `work/credit-policy-summary.md`: the one-page summary, each rule marked with its section.
+- `work/policy-check.md`: each bullet with its section, exact quote and your verdict, plus any section the page left out.
+- Optional: `work/chatgpt-summary.md`, ChatGPT's page, compared with yours.
+- `NOTES.md`: your answers, recorded by Claude as you give them.
+- Your Worker's second rule, in your project instructions.
 
 ## Key concepts
 
-- **Markdown:** plain text with a few marks for a page's shape: `#` headings, `-` lists, `**bold**`, `|` tables.
-- **Rendered:** shown as a neat page by the app. The same text in a plain box shows the marks.
-- **Source mark:** the policy section a rule came from, written next to it, such as "(4.1)".
-- **Superseded rule:** a rule that has been replaced and must not be used; Copperleaf lists them in Appendix A.
-- **Line-by-line check:** comparing each line of a copy with its source, one at a time, and marking it confirmed or wrong.
+- **Markdown:** plain text with a few marks: `#` headings, `-` lists, `**bold**`, `|` tables. *Typed notes on how text should look.*
+- **Rendered:** shown as a neat page by the app; a plain text box shows the marks. *The printed page, not the draft.*
+- **Code block:** text shown exactly as typed, marks and all. *A glass case: nothing inside gets formatted.*
+- **Source mark:** the section a rule came from, written after it, such as "(4.1)". *A footnote pointing to the rule.*
+- **Superseded rule:** a replaced rule that must not be used; Copperleaf lists its old rules in Appendix A. *An old rule kept on file.*
+- **Line-by-line check:** marking each line of a copy right or wrong against its source. *Ticking a copy against the original.*
 
 ## Do it with Claude
 
-> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief, then check and keep your work as **Check it** and **Keep it** say.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
-
-**2. See the marks.** Paste:
+**1. Same facts, two shapes.** The main chat can't write files, so this starts one thread for the whole step. In your project's main chat, paste:
 
 ```text
-I'm doing Step 02 of the bootcamp. Show me last week's five largest payments from copperleaf/payments-week-44.csv as a Markdown table, with payer, amount and reference. Then show me the same table again inside a code block, so I can see the marks.
+In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email.
 ```
 
-Copy the first table and paste it into a plain text editor (TextEdit set to plain text, or Notepad). You see the `|` marks. Paste it into a Word or Google document, and you may see a table or a mess. That is the difference between Markdown and what the app shows you.
+Copy the code block (its copy button) into a plain text editor (TextEdit set to plain text, or Notepad): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not.
 
-**➕ 3. Ask for the shape the next reader needs.** Paste:
+From here on, paste each prompt in the **Step 02 page** thread (open it from the Overview pane) unless an instruction says otherwise.
+
+**2. Turn the policy into one page.** Paste:
 
 ```text
-Now give me the same five payments as a simple list Ben could paste into an email, with no table.
+Read copperleaf/policies/credit-and-collections-policy.md. Write step-02-markdown/work/credit-policy-summary.md, one page for the finance team and for AI tools: a title; one line with the version, effective date and owner; a ## heading per topic; one rule per bullet, ending with its section, such as "(4.1)". Keep every number and every "or" exactly as written. Use only the rules in force today.
 ```
 
-Notice that the facts must stay the same when the shape changes.
-
-**4. Turn the policy into one page.** Paste:
+**3. Check every bullet.** Paste:
 
 ```text
-Read copperleaf/policies/credit-and-collections-policy.md (version 4.0). Write a one-page Markdown summary for Copperleaf's finance team and for AI tools, saved as step-02-markdown/work/credit-policy-summary.md.
-
-Use: a title; one line saying the policy version, effective date and owner; then a heading for each topic (payment terms, credit limits, holds, reminders, disputes and credit notes, write-offs, unmatched payments and refunds, bank-detail changes, AI use, who approves what). Under each, short bullet points, one rule per bullet, each ending with its section in brackets, such as "(4.1)". Every number and every "or" condition must be exactly as the policy says. Do not use anything from Appendix A, which lists superseded rules. Keep it to one page.
-
-Don't change the policy. Never commit or push.
+Make step-02-markdown/work/policy-check.md: one row per bullet, with the columns #, Bullet, Section, Exact quote, My verdict. Leave My verdict empty; never fill it yourself. Below the table, list any numbered policy section with no bullet.
 ```
 
-**5. Check each rule against the policy.** Open the summary and the policy side by side. Then paste:
+Give every row your verdict, using the quickest check that fits:
+
+- **The four rules that changed in version 4.0** (payment terms, hold trigger, where limits come from, the Finance Manager's credit-note limit): match Appendix A's right-hand column, and must not cite Appendix A.
+- **Who approves what:** match section 11's table.
+- **Already checked:** the hold rule (Step 01) and the reminder days (Step 00). Compare the numbers and both halves of the hold rule; write "checked in Step 01" or "Step 00".
+- **Every other row:** open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search 3 or 4 words from the middle of the quote (bold marks can stop a longer search). Is it in the section named? Does the bullet say all the line says, and nothing more?
+- **Left out:** read the list of sections with no bullet. Does any hold a rule the team needs?
+
+Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, Appendix A; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
+
+**4. Fix what's wrong.** Paste:
 
 ```text
-Make step-02-markdown/work/policy-check.md: a table with one row for every bullet in the summary, with the columns: Bullet, Section cited, What the policy says there (quote it), Match? Leave the Match? column empty for me.
+Fix bullets [their numbers] only, from the policy. Show each old and new line with the new quote, and update policy-check.md.
 ```
 
-Now fill in **Match?** yourself for every row (*yes*, or what is wrong), reading the quoted line and, for anything that looks off, the policy itself. Don't trust the quote column without looking: the quotes are the AI's too.
+Find each new quote once and update your verdict.
 
-**6. Fix it, and see its marks.** For each row that isn't a match, ask Claude to fix that bullet only, naming the row. Then open `credit-policy-summary.md` in a plain text editor and look at its marks. Is every heading a `#` line, and every rule a `-` line?
+**5. Use the page alone.** Open a new [incognito chat](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary) (if one is open, close it with the **X** at the top right, then click the ghost icon). It keeps connectors and web search on, so the prompt rules them out. Attach only `credit-policy-summary.md` and ask:
 
-**7. Use the page in a new chat.** Start a fresh ordinary chat, attach only `credit-policy-summary.md`, and ask three questions: `When is an account put on hold?`, `Who can approve a credit note of 1,800?` and `What are the payment terms?` Check each answer against the full policy. Write the results in `NOTES.md`.
+```text
+Using only the attached page, and no tools, connectors or web search, answer each with its section mark: When is an account put on hold? Who can approve a credit note of 1,800? What are the payment terms?
+```
+
+Compare each answer with your checked rows, not the policy. Does any answer add something the page doesn't say?
+
+**6. Answer Rosa, keep a rule, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-02-markdown/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. What the payments table looked like in the text editor and in the email.
+2. The page-only chat's three answers, and whether each matched my checked rows.
+3. My reply to Rosa: is the page ready, and what is the proof?
+4. My Check yourself score in each domain, and what I'll re-read for any under 70 percent.
+5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+6. What I learned.
+7. What was hard, and how I got past it.
+8. What I'll learn next on my own.
+Then suggest one line for our project instructions that makes this step's check automatic. Show it; don't add it.
+```
+
+Expect something like "When you summarise rules, end each line with its section, and use only the rules in force."
+
+Now see what the rule changes. In your project's main chat, send `In a new thread that sees only this message: From Copperleaf's credit policy, give Ben a three-line summary of who can approve credit notes and write-offs.` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). Open that thread and read its own reply: does each line end with its section and give today's limits (2,500, not the old 1,000)? Add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)), your Worker's second rule, and send the same message again. Compare the two replies: the second should carry both on its own. You started with a policy nobody reads; you end with a page you have proved and a Worker that writes summaries you can check.
 
 ## Optional: repeat it in ChatGPT
 
 > **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
-1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach the policy and paste the prompt from instruction 4, asking for the file to download. Save it as `work/chatgpt-summary.md`.
-2. Check it line by line in the same way, adding a "ChatGPT" section to `work/policy-check.md`.
-3. In `NOTES.md`, compare: did either summary drop a condition, change a number or use a superseded rule?
+1. In ChatGPT (a project, or a new chat), attach the policy, paste instruction 2's prompt, and ask for the file to download. Save it as `work/chatgpt-summary.md`.
+2. Your Claude page is checked, so check only the differences. In your Step 02 page thread, paste:
+
+   ```text
+   Compare step-02-markdown/work/chatgpt-summary.md with my checked credit-policy-summary.md. Add a "ChatGPT" section to policy-check.md listing only the rules where they differ (a number, a condition, a section, or a rule one left out), each with the policy's exact quote and an empty My verdict.
+   ```
+
+3. Find each quote and give your verdicts, as in instruction 3.
+4. In instruction 6, end your reply to Rosa with which app's page needed more fixes.
 
 ## Check it
 
-- [ ] **Every bullet is checked by you.** Every row of `policy-check.md` has your own Match? entry.
-- [ ] **No superseded rule.** Nothing in the summary comes from Appendix A. Check the payment terms, the hold trigger, where credit limits come from, and the Finance Manager's credit-note limit especially.
+Most of these are in your check table, so this is one read of `work/policy-check.md`.
+
+- [ ] **Every row has your verdict** and how you know: Appendix A, section 11, Step 00 or 01, or the quote you found.
+- [ ] **No superseded rule.** The four changed rules match Appendix A's right-hand column, and no bullet cites Appendix A.
 - [ ] **Every condition is whole.** Both halves of the hold rule in 4.1 are there.
+- [ ] **Nothing needed is left out.** You read the list of sections with no bullet.
 - [ ] **One page,** with the version, effective date and owner at the top.
-- [ ] **It works in a new chat.** The three answers in instruction 7 match the full policy.
+- [ ] **It works alone.** The three page-only answers match your checked rows and add nothing.
+- [ ] **The rule works.** After you added it, the fresh thread's summary for Ben (read in the thread) came back with sections and today's limits, unasked, and you can say what changed from the reply before the rule.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-The rules your summary must carry, as version 4.0 states them: terms **30 days** (45 days was the old rule, before 1 March 2026); the Finance Manager sets limits up to **10,000**, the Owner above; hold at **more than 60 days** overdue **or** more than **10 percent** over the limit; reminders at **7, 21, 35, 45 and 60** days; disputes logged within **2 working days**; credit notes up to **500** by the Credit Controller, **2,500** by the Finance Manager, the Owner above (so 1,800 is the Finance Manager's); write-offs up to **250** by the Finance Manager, the Owner above; unmatched money followed up within **5 working days**; bank-detail changes need a phone call-back on the number on file and the Finance Manager's approval. The usual mistakes are dropping "or 10 percent over the limit" and quoting an Appendix A figure as current.
+The rules your summary must carry, as version 4.0 states them: terms **30 days** (45 days was the old rule, before 1 March 2026); the Finance Manager sets limits up to **10,000**, the Owner above, and the only valid limits are those in the customer list; hold at **more than 60 days** overdue **or** more than **10 percent** over the limit; reminders at **7, 21, 35, 45 and 60** days; disputes logged within **2 working days**; credit notes up to **500** by the Credit Controller, **2,500** by the Finance Manager, the Owner above (so 1,800 is the Finance Manager's); write-offs up to **250** by the Finance Manager, the Owner above; unmatched money followed up within **5 working days**; bank-detail changes need a phone call-back on the number on file and the Finance Manager's approval. The usual mistakes are dropping "or 10 percent over the limit" and quoting an Appendix A figure as current.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 02 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all ten on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 02.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 02.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude turns a 12-page HR policy into a one-page Markdown summary of the leave rules. Before the team uses it, what is the best check? *Choose one.*
 
@@ -156,7 +194,7 @@ The rules your summary must carry, as version 4.0 states them: terms **30 days**
 **5.** A manager pastes a Claude summary into an email and sees # and ** symbols everywhere. What happened? *Choose one.*
 
 - **A.** Claude added formatting errors, so the summary should be regenerated
-- **B.** The email app corrupted the text, so it should be sent as an attachment
+- **B.** The email app corrupted the text, so it should be sent as an attachment instead
 - **C.** The summary was too long for the email, so the formatting broke apart
 - **D.** Markdown doesn't render in email; ask for plain text or paste elsewhere
 
@@ -222,32 +260,39 @@ The rules your summary must carry, as version 4.0 states them: terms **30 days**
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 02 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-02: one-page policy, checked` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-02-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
 - [ ] `work/credit-policy-summary.md`, each rule marked with its section
-- [ ] `work/policy-check.md`, every row checked by you
-- [ ] Optional: `work/chatgpt-summary.md`, checked the same way
+- [ ] `work/policy-check.md`, every row with your verdict and how you know, and the list of sections with no bullet
+- [ ] Optional: `work/chatgpt-summary.md`, with its differences checked in `policy-check.md`
 - [ ] **Checked:** every bullet compared with the policy by you, and no Appendix A rule used
-- [ ] `NOTES.md`: the new-chat test, and how the two apps compared (if you did the optional ChatGPT part)
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] Your project instructions have the new line: summaries end each line with its section and use only the rules in force
+- [ ] `NOTES.md`: the page-only test, your reply to Rosa, and how the two apps compared (if you did the optional ChatGPT part)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-02-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 
 - [Chapter 0.2: Markdown](https://agentfactory.panaversity.org/how-ai-works/markdown/overview/)
-- Copperleaf's [credit and collections policy](../copperleaf/policies/credit-and-collections-policy.md)
+- Copperleaf's [credit and collections policy](../copperleaf/policies/credit-and-collections-policy.md), section 11 and Appendix A
 
 ---
 

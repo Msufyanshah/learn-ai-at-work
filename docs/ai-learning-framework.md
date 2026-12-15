@@ -38,12 +38,24 @@ This bootcamp is taught with the **Panaversity AI Learning Framework (PALF): Rea
 - **The book's Check yourself round** after every step, done without AI, with a score for each domain in `NOTES.md`. It is graded.
 - **The practice questions** at the end of every step, answered without AI.
 - **Project defences** at steps 9, 16, 20, 23 and 24, and the **changed-data check** on the capstone: pass or fail, and you can't graduate without them ([SUBMITTING.md, section 10](../SUBMITTING.md#10-defend-your-work)).
-- **Grading** against the public rubric in [SUBMITTING.md, section 9](../SUBMITTING.md#9-how-each-step-is-graded). An invented figure or citation presented as checked fails a step outright.
+- **Grading** against the public rubric in [SUBMITTING.md, section 9](../SUBMITTING.md#9-how-your-work-is-graded). An invented figure or citation presented as checked fails a step outright.
 - **The exam:** steps 25 to 27 prepare you with the book's sample exams and two timed mocks. Then sit Panaversity's PCAO-F, followed by Anthropic's CCAO-F, booked under Anthropic's own requirements.
 
 What you couldn't explain or show in a defence, a challenge or a practice question tells you what to study, practise and improve next, so the three stages turn into a loop.
 
 A finished project shows what was produced; a defence helps show what you understand. No single defence catches everything, which is why there is one at each milestone and an exam at the end.
+
+### What Defend means
+
+Defend doesn't mean you wrote every line yourself, or that you can recite every line AI wrote for you. It means you can show that you **understand** what you submitted, that you **checked** it, and that you **take responsibility** for it. In a defence, be ready to explain:
+
+- **Why:** why you chose this solution, and what problem it solves for Copperleaf.
+- **How it works:** the job from start to finish: what you handed to AI, the files it worked from, and what it produced.
+- **What it can do:** the AI Workers, skills and connectors you used, and what each one was allowed to do.
+- **How you checked it:** how you tested and validated the result, and why you trust it.
+- **Its limits:** the risks and trade-offs, and what could go wrong.
+
+You don't need to know every line by heart, but you should be able to open any part when asked and walk through it: for example, where you checked a figure against its source, or why you held something back for a person to decide. Nobody expects you to become an expert in every detail overnight; you are expected to understand, verify and stand behind what you hand in.
 
 **What if you can't defend your work?** Your grader tells you what to improve. Go back to the reading your grader recommends and revise your work before you try again. The goal is to learn, not to pass on the first attempt.
 

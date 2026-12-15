@@ -2,101 +2,116 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Turn one piece of receivables work into the three things a business actually uses: a sheet, a doc and a short deck. From Copperleaf's open invoices you make them as Claude **artifacts**, live pieces of work that you keep editing: an aged receivables sheet, a one-page memo on the accounts most overdue, and five slides for the owner's Monday meeting. You improve the memo together with Claude, and when all three are final you save a copy of each as a file in your folder, where the team can find it.
+Turn one set of checked figures into the three things a business uses: a sheet, a one-page memo and five slides. You make them as Claude **artifacts**, improve them with Claude, save a copy of each in your folder, and teach your Worker to keep every figure straight.
 
 > 🍃 **Copperleaf's ask:** Amira, Copperleaf's owner, asks every month how much customers owe and who is late. She wants one sheet she can sort, one page she can read, and slides she can show the bank.
 
-> ⏱️ **About 5 to 6 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6a, and after the checks. Your artifacts stay in Claude's **Artifacts** tab between sittings. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 3½ to 4 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, and after instruction 7. Your artifacts stay in Claude's **Artifacts** tab, and your log and files stay in your folder, so you can stop at any of these and carry on later.
 
-> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (5a, 6a, 7a, 10 and 11), and do everything else. Read [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+> ⭐ **Core path: about 1½ to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (4a, 5a, 9 and 10), and do everything else. Read [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
-> 🎯 **The AI skill in this step:** turning one set of checked figures into the three things a business uses (a sheet, a doc and slides) as live Claude artifacts, improving them together with Claude, and keeping all three in agreement. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
+> 🎓 **Semester edition, class 3.** In class: instructions 1 to 6, and 7a (the fourth rule, which step 05 needs in the same class). At home: instructions 7 and 8, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 3 workspace](../docs/classes/class-03.md); [how the semester edition works](../docs/semester-edition.md)).
+
+> 🎯 **The AI skill in this step:** turning one set of checked figures into a sheet, a doc and slides, each fit for its reader, and keeping all three true to the figures. Copperleaf is only the material.
 >
 > **Facts for this step**
 >
 > - The date is **Monday 2 November 2026**. **Days overdue** = 2 November minus the due date. The age bands are not yet due, 1 to 30, 31 to 60, 61 to 90 and over 90 days ([Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes)).
-> - Rosa has already decided what happens to the eight payments that needed a person in step 03. Her decisions are in [`start/rosas-decisions.md`](start/rosas-decisions.md): you don't work them out.
+> - Rosa has decided on the eight payments that needed a person in step 03: apply three, hold five. Her decisions are in [`start/rosas-decisions.md`](start/rosas-decisions.md). Read it once; you don't work them out.
 > - A disputed invoice goes on its own line, never in the bands.
-> - The memo cites two parts of the policy: section 4 (holds) and section 5 (the reminder schedule).
 
 ## Learn first
 
-Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
+Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start. Each is short: read the part on Claude, and skim the rest.
 
-- [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/): what the apps can make, and in what form.
-- [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/): where each deliverable ends up, and how to keep it.
-- [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/): the aged receivables sheet.
-- [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/): the one-page memo.
-- [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/): the five slides.
-- [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/): the pattern this step follows, and the book's version of this step.
-- [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/): working with a table of data, and, under "Going further", a dashboard connected to practice data (paid plan): the book's place to connect a data source.
-- [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/): optional: two more forms a deliverable can take.
-- [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
+- [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/): the pattern this step follows. Start here.
+- [Where your work is saved](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/where-your-work-is-saved/): an artifact and the copies you save from it.
+- [Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/), [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/) and [Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/): how you and Claude edit each one. Read each just before its instruction.
+- [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, at the end: your submission checklist asks for its scores.
+
+[Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/) gives the overview, and [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/), [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/) go with the optional instructions 9 and 10.
 
 ## Why this step matters
 
-In step 3 the AI gave you a table and a page of text. Real work arrives in other shapes: a spreadsheet someone sorts and filters, a document someone signs, slides someone presents. Claude can now make all three as **artifacts**: a live sheet, doc or deck that stays in your Claude account and that you, and Claude, keep editing. A file you save from an artifact is only a copy: it doesn't change when the artifact does, so you save copies last, once the work is final. The skill is not "make slides". It is keeping one set of facts true in every shape: if the sheet says customers owe one amount and the slides say another, the bank stops trusting all of it.
+Real work arrives in shapes: a sheet someone sorts, a page someone signs, slides someone presents. The skill is not "make slides". It is keeping one set of facts true in every shape: if the sheet says customers owe one amount and the slides say another, the bank stops trusting all of it. So you check the figures once, at the source, and compare every deliverable with them, never with each other.
 
-An **aged receivables report** sorts what customers owe by how late it is. It is one of the first things an owner, an auditor or a bank asks for, so it is worth getting exactly right.
+An **aged receivables report** is one of the first things an owner, an auditor or a bank asks for, so it is worth getting exactly right.
 
 ## What you will learn
 
-- How to ask for a deliverable in the form its reader needs: a sheet, a document or a deck.
-- How to make three deliverables from one set of figures, so they agree.
-- The difference between an artifact you keep editing and a file you save from it, and how to keep a copy in your folder.
-- Four ways to improve a doc: type in it yourself, ask Claude about some selected words, leave a comment for Claude, or ask in the chat. A sheet and a deck change in the same ways: type in them, ask Claude about a part, or ask in the chat.
+- How to ask for a sheet, a doc or a deck, and judge whether it suits its reader.
+- How to keep three deliverables true to one set of checked figures.
+- How to improve an artifact yourself and with Claude, and how an artifact differs from a copy saved from it.
 - How to check who can open an artifact before anyone else sees it.
-- How to check a deliverable's numbers against its sources, not against each other.
-- Optional, on a paid plan: when a connector to your data beats uploading a file.
 
 ## What you will make
 
-Three artifacts in Claude, which stay in its **Artifacts** tab, and a copy of each in this step's `work/` folder:
-
-- The sheet **Copperleaf aged receivables**, saved as `work/claude/aged-receivables.xlsx`: every open invoice with its customer, due date, days overdue and age band, and a summary of totals by band and by customer
-- The doc **Overdue accounts memo**, saved as `work/claude/overdue-memo.docx`: a one-page memo to Amira on the accounts most overdue, with what the policy says to do about each
-- The slides **Monday meeting**, saved as `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
+- Three artifacts in Claude's **Artifacts** tab: the sheet **Copperleaf aged receivables**, the doc **Overdue accounts memo** (one page to Amira) and the slides **Monday meeting** (five slides)
+- A copy of each in `work/claude/`: `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`
 - `work/claude/figures.csv`: the checked figures every later step uses
-- Optional: `work/chatgpt/`, the same files made in ChatGPT
-- `work/my-checks.md`: the total and the age you worked out by hand, the result of every check, and whether all three deliverables agree
-- Optional, on a paid plan: `work/dashboard-note.md`, on the same view built as a dashboard through a connector
-- `NOTES.md`: the name of each artifact and where its copy is saved, one line for each of the four ways you improved the memo, one line for each of the three ways you changed the slides, and (if you used ChatGPT) how the two apps compared
+- `work/my-checks.md`: your log of every check and change. Claude writes the rows; you give the results
+- `NOTES.md`, recorded by Claude as you answer, and one new line in your project instructions: figures come from the checked file
+- Optional: `work/chatgpt/` and, on a paid plan, `work/dashboard-note.md`
+- `work/checker-figures.md` and `work/checker-ages.md`: the work-checker skill's reports on your figures, unedited, with Claude's reviews beside them
 
 ## Key concepts
 
-- **Aged receivables:** what customers owe, sorted into age bands by how many days each invoice is past its due date.
-- **Age band:** a range of days overdue, here: not yet due, 1 to 30 days, 31 to 60, 61 to 90 and over 90.
-- **Days overdue:** the number of days from an invoice's due date to the report date. Copperleaf's report date is Monday 2 November 2026.
-- **Deliverable:** a finished piece of work in the form its reader uses, such as a sheet, a document or a deck.
-- **Artifact:** a live doc, deck or sheet that you keep editing. It is kept in your Claude account, in the Artifacts tab and in the chat that made it, and it starts private.
-- **Copy:** a file saved or exported from an artifact, such as a Word or Excel file. It doesn't update when the artifact changes.
-- **Connector:** a link that lets the app read from another service, such as Google Drive, instead of a file you upload.
+- **Aged receivables:** what customers owe, sorted by how late it is. *A queue of debts, oldest first.*
+- **Age band:** a range of days overdue: not yet due, 1 to 30, 31 to 60, 61 to 90 and over 90. *Buckets sorted by lateness.*
+- **Roll-forward:** what was open, minus what was paid, equals what is open now. *Opening balance to closing balance.*
+- **Artifact:** a live sheet, doc or deck that you and Claude keep editing. It stays in your Claude account and starts private. *A live document on Claude's shelf.*
+- **Copy:** a file saved or exported from an artifact, such as a Word or Excel file. *A photocopy: it never updates.*
+- **Connector:** a link that lets the app read another service, such as Google Drive, instead of a file you upload. *A pipe to the live source.*
 
 ## Do it with Claude
 
-> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
+> 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief, then check and keep your work as **Check it** and **Keep it** say.
 
-**1. Sync and open your project.** Sync your fork and pull in GitHub Desktop, as in step 3. Then open your Claude project's main chat for this step.
+Do this step's work in one [thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) called **Step 04**: a thread can reach the files on your computer, and the main chat can't. Your project instructions already cover plans, commits, the copperleaf folder and quoting sources, so the prompts don't repeat them. Log every check and change: type `Log:` and say what you did (several at once is fine); Claude adds the rows and asks you for the results.
 
-**2. Check that Claude can make artifacts and files.** In Claude Desktop, **Settings → Capabilities** must have **Create and edit files** turned on (Step 00, A6). Without it, Claude can describe a spreadsheet but can't make one. Then find the **Artifacts** tab in Claude's sidebar: the sheet, doc and slides you make in this step will stay there.
+> 🆓 **On the free route:** docs and slides work on every plan, but sheets need a paid plan. Make the book's free-plan version instead: in instruction 4, ask for a doc called "Aged receivables sheet" that holds only the two tables, and in instruction 7 save it as a Word copy, `work/claude/aged-receivables.docx`. Its totals are Claude's own arithmetic, not formulas, so check each band total against `checker-figures.md`. Without a project on your folder, download each copy and move it into `work/claude/` yourself (Step 00, A9).
 
-> 🆓 **On the free route:** docs and slides work on every plan, but sheets need a paid plan. Make the book's free-plan version instead: in instruction 5, ask for a doc called "Aged receivables sheet" that holds only the two tables, and in instruction 8 save it as a Word copy, `work/claude/aged-receivables.docx`. Its totals are Claude's own arithmetic, not formulas, so add the band totals up yourself in [Check it](#check-it). Without a project on your folder, download each copy from the chat and move it into `work/claude/` yourself (Step 00, A9).
-
-**3. Settle the figures first.** One set of figures, then three shapes. First, Rosa has read your step 03 summary and decided on the eight payments that need a person: apply three as the files show, and hold the other five (Riverside's until Ben confirms it with the customer, which you do in step 09). Her decisions are written down for you in [`start/rosas-decisions.md`](start/rosas-decisions.md). Read it once; you don't need to copy it anywhere. Then paste:
+**1. Start your Step 04 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
 
 ```text
-I'm doing Step 04 of the bootcamp. First, settle the figures, and make no deliverables yet.
-
-Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-03-first-whole-job/work/claude/payment-matches.csv: apply the rows marked "matched" (with any correction I noted in step-03-first-whole-job/work/my-checks.md), and the three payments Rosa approved in step-04-three-deliverables/start/rosas-decisions.md, exactly as she approved them. Leave every other "needs a person" payment unapplied, and give me the total left unallocated.
-
-Then, as of Monday 2 November 2026, list every invoice still open, with customer, invoice date, due date, amount still open, days overdue (2 November minus the due date) and age band: not yet due, 1-30, 31-60, 61-90, over 90. Keep disputed invoices out of the bands and show them on their own line.
-
-Save it as step-04-three-deliverables/work/claude/figures.csv and tell me: the total still open, the total in each band, the disputed total, and the five customers who owe most. Don't change anything in the copperleaf folder. Never commit or push.
+Start a thread called "Step 04". In it, create step-04-three-deliverables/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself.
 ```
 
-**4. Check the figures before anything else.** Do the first three checks in [Check it](#check-it) now. A mistake here would be copied into all three deliverables.
+Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 
-**5. Make the sheet.** Paste:
+**2. Settle the figures first.** One set of figures, then three shapes. Paste:
+
+```text
+Step 04: settle the figures. Make no deliverables yet.
+Start from copperleaf/invoices.csv (the ledger before last week's payments). Use only these files, no connectors or web search. Apply the payments marked "matched" in step-03-first-whole-job/work/claude/payment-matches.csv (with any correction in step-03-first-whole-job/work/my-checks.md) and the three Rosa approved in step-04-three-deliverables/start/rosas-decisions.md, exactly as she says. Leave every other payment unapplied.
+Save step-04-three-deliverables/work/claude/figures.csv: every invoice still open on Monday 2 November 2026, with customer, invoice date, due date, amount open, days overdue (2 November minus the due date) and age band (not yet due, 1-30, 31-60, 61-90, over 90). Disputed invoices get their own line, not a band.
+Then show me: open before the payments, minus applied, equals open now; applied plus unallocated; each band total; the disputed total; the five customers who owe most.
+```
+
+If it shows a plan first, check it matches the brief and reply `Go ahead`. If it says it can't run code or create files, see [Step 00, A6](../step-00-readiness-check/README.md#first-accounts-and-apps): exact figures for 40 rows need code, not mental arithmetic.
+
+**3. Check the figures before anything else.** A mistake here would be copied into all three deliverables. In your Step 04 thread, paste:
+
+```text
+Use the work-checker skill on step-04-three-deliverables/work/claude/figures.csv: the total of amount_open by age_band, with duplicates checked on invoice_no, saved as step-04-three-deliverables/work/checker-figures.md; and the ages worked out again as of 2026-11-02, checking days_overdue and age_band, saved as step-04-three-deliverables/work/checker-ages.md. Write your review beside each. Don't edit the reports, and don't fix anything.
+```
+
+Then log each check:
+
+1. **Open now.** `checker-figures.md`'s **Sum of `amount_open`** must equal Claude's "open now", with no duplicates, and its totals by `age_band` must equal Claude's band totals and disputed total.
+2. **It ties to last week's cash.** Claude's applied plus unallocated must equal your control total of last week's payments from step 03 (`checker-payments.md`). Every payment is either applied or waiting. If they differ, ask the skill which payments the figures applied, and compare them with step 03's matches and Rosa's three decisions.
+3. **The edges.** Press **Ctrl+F** (Windows) or **Command+F** (Mac) and find three invoices: **INV-4197** (Rosa's decision cleared it, so it isn't there), **INV-4247** (a part payment: what is left should match Rosa's file) and **INV-4199** (disputed, on its own line, not in a band).
+4. **Every age, and the rule behind them.** `checker-ages.md` works out every invoice's days overdue and band again from its due date: any exception is a row to look into. Then ask:
+
+   ```text
+   In one line: how did you work out days overdue and the age band?
+   ```
+
+   Is it the rule your prompt gave? The checker shows the rows agree; the rule tells you they will agree next month too.
+
+When all four pass, type `Log: checked figures: the open total, each band total, the overdue total (1 to 90 days) and the disputed total, from your report`. Every deliverable is compared with this row.
+
+**4. Make the sheet.** Paste:
 
 ```text
 Using only step-04-three-deliverables/work/claude/figures.csv, make a sheet called "Copperleaf aged receivables" with two tabs:
@@ -105,92 +120,113 @@ Using only step-04-three-deliverables/work/claude/figures.csv, make a sheet call
 Tell me which cell holds the grand total. Don't save a file yet.
 ```
 
-Open the sheet and click the grand total: it should show a formula, not a typed number.
+Click the grand total: it should show a formula, not a typed number. Harbourline paid nothing last week (try Ctrl/Cmd+F in `copperleaf/payments-week-44.csv`), so its total on the Summary tab should equal the C001 total you checked in Step 00. Read it as Amira would: can she sort it by customer and by days overdue? If not, ask for it. Log what you found.
 
-**➕ 5a. Work in the sheet yourself (about 10 minutes).** A sheet is live too: you and Claude edit the same cells ([Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)). On the free route, your table is in a doc, so skip this and go on to instruction 6.
+**➕ 4a. Work in the sheet yourself (about 7 minutes).** A sheet is live too ([Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)). On the free route, skip this.
 
-1. **Ask Claude about some cells.** On the Summary tab, select one band total, right-click and choose **Ask Claude**. Ask which rows of the Invoices tab it adds up, and check the answer against the formula you see.
-2. **Type in it yourself.** In an empty cell, type your own SUM of the open amounts on the Invoices tab. It should equal the grand total. Then delete your cell.
-3. **Look at the version history.** Open **Version history** and see the versions Claude and you have made. Don't restore one: restoring an old version also removes every edit made after it.
+1. **Ask Claude about some cells.** On the Summary tab, select one band total and ask Claude which rows of the Invoices tab it adds up. Check the answer against the formula you see.
+2. **Type in it yourself,** for a small fix, such as a clearer column heading.
+3. **Look at the version history.** Open **Version history** and see the versions Claude and you made. Don't restore one: restoring an old version also removes every edit made after it.
 
-**6. Make the memo.** Paste:
+Log what you did.
 
-```text
-Using the same figures and copperleaf/policies/credit-and-collections-policy.md, write a one-page doc to Amira called "Overdue accounts memo". Don't save a file yet. Cover: the total owed, how much is overdue, and the accounts with any invoice more than 30 days overdue. For each of those accounts, say what the policy's reminder schedule (section 5) and hold rule (section 4) call for now, citing the section. Recommend nothing the policy doesn't support, and mark anything that needs Rosa's or Amira's decision.
-```
-
-**➕ 6a. Improve the memo together (about 20 minutes).** A doc is live: you and Claude both work on it. Open the memo and improve it once in each of the book's four ways ([Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)):
-
-1. **Type in it yourself,** for a small fix, such as a heading or a word you would put differently.
-2. **Select some words and click Edit with Claude** (your app may show **Ask Claude**), to change only those words, for example to make one paragraph shorter.
-3. **Select some words and click Comment,** for a change you want explained. **@Claude** is already in the comment box: write what you want changed, for example `cite the policy section for this hold`, and send it with **Send to Claude** ticked. Claude makes the change and says why.
-4. **Ask in the chat,** for a big change. Paste:
-
-   ```text
-   In the Overdue accounts memo, put the decisions that need Rosa or Amira in a short list at the top. Keep every figure exactly as it is in figures.csv, and tell me what you changed.
-   ```
-
-After each change, check that no figure moved. In `NOTES.md`, write one line for each way: what you asked for and what Claude did. Grading a piece of work in rounds and getting a second AI's review is the [Dr. Gilsdorf method](../step-06-second-opinion/README.md#the-dr-gilsdorf-method), which you learn in step 06.
-
-**7. Make the slides.** Paste:
+**5. Make the memo.** Paste:
 
 ```text
-Turn the Overdue accounts memo into five slides for Amira's Monday meeting, called "Monday meeting": 1) title and report date, 2) total owed and how much is overdue, 3) a bar chart of the age bands, 4) the five largest balances, 5) what needs a decision this week. Every number must come from figures.csv. Put the source file and date in a small footer on slides 2 to 5. Don't save a file yet.
+Using only figures.csv and copperleaf/policies/credit-and-collections-policy.md, write a one-page doc to Amira called "Overdue accounts memo". Cover the total owed, how much is overdue, and each account with an invoice more than 30 days overdue: what sections 4 and 5 call for now. Put the decisions that need Rosa or Amira in a short list at the top. Recommend nothing the policy doesn't support. End with a Sources list: each policy claim with its section and exact line. Don't save a file yet.
 ```
 
-Then change the deck once in each of the book's three ways ([Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)), and check after each change that no figure moved:
+Check two things, and log each:
 
-1. **Type in it yourself,** for a small fix, such as a shorter slide title.
-2. **Leave a comment for Claude.** Click **Comment**, click a slide or a box on it, write the change you want, and send it with **Send to Claude** ticked.
-3. **Ask in the chat,** for a big change. Paste:
+1. **Its figures.** The total owed and the overdue total are exactly your checked figures.
+2. **Its policy claims.** Take the Sources list. Open the policy in your fork on GitHub and find each section 5 line with Ctrl/Cmd+F: search 3 or 4 words from the middle of the line, because bold marks can block a longer search. (You checked 4.1 in step 01, so just see it's the same line.) Then ask of each: is it the rule in force, not an older one? Does the memo say everything the line says, for every account it applies to? And does any line of the memo go beyond the policy, such as a promise or a payment plan the policy doesn't give? If so, tell Claude what to fix, and check again.
 
-   ```text
-   In the Monday meeting slides, show the amount on each bar of the age-band chart on slide 3, exactly as in figures.csv, with no rounding. Tell me what you changed.
-   ```
+**➕ 5a. Improve the memo for its reader (about 15 minutes).** A doc is live: you and Claude both work on it. Read it as Amira would: can she find the decisions and the key figure in a minute? Then improve it once in each of the book's four ways ([Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)):
 
-Present the deck as Amira would see it: click **Present**, press **F** for full screen, and move through it with the arrow keys. Press **Escape** to end.
+1. **Type** a small fix yourself, such as a heading.
+2. **Select some words and click Ask Claude** (Anthropic calls it Edit with Claude) to change only those words, for example to shorten one paragraph.
+3. **Select some words and click Comment.** Keep **@Claude** in the box, write the change, for example `make it clear who decides this hold`, and send it with **Send to Claude** ticked. Claude makes it and says why.
+4. **Ask in the chat** for the biggest change your reading found, ending `Keep every figure as in figures.csv, and tell me what you changed.`
 
-**➕ 7a. Check who can open them.** A new artifact is private: only you can open it until you share it. Open **Share** on the sheet, the memo and the slides, and confirm that each one is still open only to you. Don't share them: nothing goes to anyone before the checks are done and the right person has signed. And open artifacts other people share with you only if you trust them: a page can hide instructions that try to trick an AI.
+After each change, glance at the total owed and the overdue total, and log it, for example `Log: memo, comment: asked who decides the hold; Claude named Rosa; figures unchanged`. Grading work in rounds, with a second AI's review, is the [Dr. Gilsdorf method](../step-06-second-opinion/README.md#the-dr-gilsdorf-method), which you learn in step 06.
 
-**8. Save a copy of each, last.** A copy doesn't change when its artifact does, so save the copies only now that all three are final. Paste:
+**6. Make the slides.** Paste:
 
 ```text
-Save a copy of each artifact in step-04-three-deliverables/work/claude/: the "Copperleaf aged receivables" sheet as aged-receivables.xlsx, the "Overdue accounts memo" doc as overdue-memo.docx and the "Monday meeting" slides as monday-slides.pptx. Don't change the artifacts. Never commit or push.
+Turn the Overdue accounts memo into five slides for Amira's Monday meeting, called "Monday meeting": 1) title and report date, 2) total owed and how much is overdue, 3) a bar chart of the age bands, with each amount on its bar, 4) the five largest balances, 5) what needs a decision this week. Every number comes from figures.csv, exactly, never rounded. Put the source file and date in a small footer on slides 2 to 5. Don't save a file yet.
 ```
 
-If saving into the folder fails, export each one yourself (for the doc, the arrow beside its name, then **Export**) and move the file into `work/claude/`. Then open each copy in its app (Excel, Numbers or Google Sheets for the sheet; Word or Pages for the memo; PowerPoint or Keynote for the slides). If one won't open, tell Claude which one and what you saw.
+Read it as the bank would: one point a slide, nothing that needs explaining. Change it once in each of the book's three ways ([Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)), logging each: **type** a small fix yourself (a shorter title), click **Comment**, click a slide and write a change with **Send to Claude** ticked, and **ask in the chat** for the biggest change your reading found, ending `Keep every figure as in figures.csv, and tell me what you changed.`
 
-See for yourself that a copy is only a copy: type one word into the memo artifact, open `overdue-memo.docx` again and see that the word isn't there, then delete the word from the artifact. If you change an artifact later, save its copy again.
+Then check every figure on slides 2 to 4 against your checked figures: the same, and not rounded (36,878.25, never "36.9k": a rounded number can hide a mistake). Does slide 5 ask for any decision the memo doesn't support? Log it. Present the deck as Amira would see it: click **Present**, press **F** for full screen, and use the arrow keys. Press **Escape** to end.
 
-**9. Check them.** Do the rest of [Check it](#check-it), and write your results in `work/my-checks.md`.
+**7. Check who can open them, then save a copy of each.** A new artifact is private. Open **Share** on each of the three and confirm only you can open it (on the Free plan, Share may offer less, or nothing). Don't share them: nothing goes out before the checks are done and the right person has signed. And open artifacts others share with you only if you trust them: a page can hide instructions that try to trick an AI.
 
-**➕ 10. Optional, on a paid plan: a dashboard through a connector.** Put your checked `step-04-three-deliverables/work/claude/figures.csv` in a folder in your own Google Drive and open it as a Google Sheet. (Use `figures.csv`, not `copperleaf/invoices.csv`: the invoices file is from before last week's payments, so its total can't match your sheet.) In Claude, connect Google Drive, and Google Sheets if your app lists it separately (**Settings → Plugins**). Then ask for the age bands and the five largest balances as a Claude Data dashboard that reads from that Google Sheet. Check it the way the book's [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/) page says: open the query behind the total owed and answer three questions (what is counted, which dates, what is left out), then check that the total is the same as your sheet's grand total. (The book's "Going further" does the same with a BigQuery practice dataset.) In `work/dashboard-note.md`, write what the query showed, when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
+A copy doesn't change when its artifact does, so save copies only now, when all three are final. Paste:
 
-**➕ 11. Optional: one more kind of artifact.** The book shows three more forms a piece of work can take: [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/), [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/). Try one with the same figures, for example a whiteboard that plans Monday's chase-up calls (Whiteboards need a paid plan), or a one-page printable handout of the age bands. In `NOTES.md`, write which reader it would suit better than the sheet, the doc or the slides, and why.
+```text
+Save a copy of each artifact in step-04-three-deliverables/work/claude/: the "Copperleaf aged receivables" sheet as aged-receivables.xlsx, the "Overdue accounts memo" doc as overdue-memo.docx and the "Monday meeting" slides as monday-slides.pptx. Don't change the artifacts.
+```
+
+If saving fails, export each one yourself (the arrow beside its name, then **Export**) into `work/claude/`. Open each copy and find the total owed: it should be your checked figure.
+
+See that a copy is only a copy: type one word into the memo artifact, and it doesn't appear in `overdue-memo.docx`. Delete the word again. If you change an artifact later, save its copy again. Log it.
+
+**7a. Keep a rule, and see it work.** Paste in your Step 04 thread:
+
+```text
+Suggest one line for our project instructions that makes this step's main check automatic, such as "Take every figure for a deliverable from the checked figures file, exactly as written, and name that file on it." Show it; don't add it yourself.
+```
+
+Don't add it yet. First see what your Worker does without it. In your project's main chat, send:
+
+```text
+In a new thread that sees only this message: Amira wants one slide for the bank on what customers owe Copperleaf as of 2 November 2026, and whether any account goes on hold. Use only the files in this folder, no connectors or web search.
+```
+
+Open that [thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) and read its own reply and slide, not the main chat's summary. Compare it with your checked figures: which file did it use, are the total owed and overdue total yours, are they rounded, and is the file named on the slide? Log what you see.
+
+Now add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)). It is your Worker's fourth rule. Send the same message again, open the new thread, and compare in the same way: your checked figures, unrounded, `figures.csv` named on the slide, and the hold answered with section 4.1 quoted (your first rule). If the second slide is no better than the first, tighten the line and try once more. Log the before and after. Amira's Monday pack is ready, and your Worker now keeps the figures straight without being told.
+
+**8. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-04-three-deliverables/NOTES.md, in the layout of docs/notes-template.md. Write the three artifacts' names and where their copies are. Then ask me one at a time, push back once on a vague answer, and write my words:
+1. Which reader each deliverable is for, and one thing I changed to suit them. Ask me; don't answer for me.
+2. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+3. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+4. What I learned.
+5. What was hard, and how I got past it.
+6. What I'll learn next on my own.
+```
+
+**➕ 9. Optional, on a paid plan: a dashboard through a connector.** Put your checked `figures.csv` (not `copperleaf/invoices.csv`, which is from before last week's payments) in your own Google Drive and open it as a Google Sheet. Connect Google Drive in Claude, and Google Sheets if listed separately ([Skills and connectors](../step-00-readiness-check/README.md#skills-and-connectors)). Ask for the age bands and the five largest balances as a Claude Data dashboard that reads from that sheet. Check it as the book's [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/) page says: open the query behind the total owed, answer three questions (what is counted, which dates, what is left out), and check the total is your checked figure. In `work/dashboard-note.md`, write what the query showed, when a connector beats an upload (data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
+
+**➕ 10. Optional: one more kind of artifact.** The book shows three more forms: [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/), [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/). Try one with the same figures, for example a whiteboard that plans Monday's chase-up calls (paid plan), or a one-page printable handout of the age bands. In `NOTES.md`, write which reader it would suit better than the sheet, the doc or the slides, and why.
 
 ## Optional: repeat it in ChatGPT
 
 > **Optional.** We recommend doing all the work in Claude, so you can skip this part. Repeating the job in ChatGPT is extra practice in a second app and earns no extra points. If you skip it, go on to [Check it](#check-it).
 
-1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `copperleaf/invoices.csv`, `copperleaf/policies/credit-and-collections-policy.md` and your checked `step-03-first-whole-job/work/claude/payment-matches.csv` (or your `work/chatgpt/` copy, if you work only in ChatGPT).
-2. Paste the prompts from instructions 3, 5, 6 and 7 in turn, changing `work/claude/` to `work/chatgpt/` and asking for each one as a file to download. (ChatGPT's own pages and slides live in **Space**, on Pro, Business and Enterprise plans; a file to download works on every plan.)
-3. Download the files into `work/chatgpt/`, open each one, and run the same checks.
-4. In `NOTES.md`, compare: did both apps get the same band totals? Which made the better sheet, memo and slides, and why? Where did each app save the files before you downloaded them?
+1. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `copperleaf/invoices.csv`, `copperleaf/policies/credit-and-collections-policy.md`, `start/rosas-decisions.md` and your checked `step-03-first-whole-job/work/claude/payment-matches.csv` (or your `work/chatgpt/` copy, if you work only in ChatGPT).
+2. Paste the prompts from instructions 2, 4, 5 and 6 in turn, changing `work/claude/` to `work/chatgpt/` and asking for each one as a file to download. (ChatGPT's own pages and slides live in **Space**, on Pro, Business and Enterprise plans; a file to download works on every plan.)
+3. Download the files into `work/chatgpt/`, open each one, and compare its figures with your checked figures from Claude's run (instruction 3). You check against the source once; the second run is compared with the checked one.
+4. In `NOTES.md`, compare: did both apps get the same band totals? Which made the better sheet, memo and slides for their readers, and why? Where did each app keep the files before you downloaded them?
 
-> 💡 Working only in ChatGPT? Later steps read files you made here, such as `step-04-three-deliverables/work/claude/figures.csv`. Wherever a step names a file in a `work/claude/` folder, use your copy in the matching `work/chatgpt/` folder instead (and the other way round if you work only in Claude).
+> 💡 Working only in ChatGPT? Later steps read files you made here, such as `step-04-three-deliverables/work/claude/figures.csv`. Wherever a step names a file in a `work/claude/` folder, use your copy in the matching `work/chatgpt/` folder instead (and the other way round if you work only in Claude). Do instruction 3's checks on your own run.
 
 ## Check it
 
-- [ ] **The grand total, by hand.** In `figures.csv`, add up the open amounts yourself. It must equal the total Claude reported in instruction 3, and the grand total in the sheet.
-- [ ] **One age, by hand, and the rule behind the rest.** Pick the oldest invoice and work out its days overdue yourself, from its due date to 2 November 2026 (a date calculator on the web is fine), and check its band. Then ask Claude how it worked out days overdue and the bands, and check that its rule is the one your prompt gave. One checked example plus the right rule covers every row.
-- [ ] **The payments really were applied.** Pick one invoice that a matched payment paid last week, and INV-4197, which Rosa's decision cleared. Neither should appear as open.
-- [ ] **The disputed invoice is on its own line,** and is not counted as overdue in the bands.
-- [ ] **The sheet uses formulas.** In the sheet artifact, click a band total on the Summary tab. It shows a formula, not a typed number. (On the free route, your table in a doc has no formulas: add each band total up yourself instead.)
-- [ ] **All three agree.** The total owed and the overdue total are the same in the sheet, the memo and the slides.
-- [ ] **No rounded figures.** The slides show each figure exactly as the sheet does, such as 36,878.25, not "36.9k": a rounded number can hide a mistake.
-- [ ] **All three are still private.** On each artifact, **Share** shows that only you can open it.
-- [ ] **The copies match.** Each copy in `work/claude/` shows the same total owed as its artifact, and the memo copy has the changes you made in instruction 6a.
-- [ ] **The policy claims in the memo are right.** Ask Claude to list every policy section the memo cites, each with the sentence from the policy it relies on. Open the policy at two of them and check that the sentence is there and says that. If either is wrong, check the rest the same way.
+You logged these as you went, so this is one read of `work/my-checks.md`. Every row has your result in your words.
+
+- [ ] **The figures tie out.** Open now and each band total equal the work-checker skill's totals in `checker-figures.md`, and applied plus unallocated equals your step 03 control total of last week's payments.
+- [ ] **The edges are right.** INV-4197 isn't open, INV-4247 shows only what Rosa's file leaves open, and INV-4199 is on its own line, not in a band.
+- [ ] **Every age, and the rule behind them.** `checker-ages.md` has no exception you haven't looked into, and Claude's one-line rule is the one your prompt gave.
+- [ ] **The sheet uses formulas.** The grand total shows a formula, and Harbourline's total equals your Step 00 C001 total. (On the free route, each band total matches `checker-figures.md`.)
+- [ ] **Each deliverable matches the checked figures,** not each other: the memo's and the slides' total owed and overdue total are your checked figures, with nothing rounded.
+- [ ] **The memo's policy claims hold.** You found each section 5 line, each is the rule in force, and the memo leaves out nothing the lines say and adds nothing they don't.
+- [ ] **All three are still private,** and **the copies match**: each copy shows the checked total owed, and the memo copy has your changes.
+- [ ] **The rule works.** Your project instructions have the fourth rule, and your log compares the fresh thread's slide before and after it: after, it used your checked figures, unrounded, with the file named.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
@@ -207,13 +243,15 @@ With Rosa's three decisions applied and the other five payments held, so that **
 | Disputed (INV-4199, on its own line) | 1,084.06 |
 | **Total still open** | **36,878.25** |
 
-The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40**, the run applied only the exact matches and left out Rosa's decisions; if it is 36,382.79, it applied Riverside's payment, which nobody has confirmed yet. The sheet, the memo and the slides must all show the same figures.
+The overdue total (1 to 90 days) is **17,765.64**. The roll-forward: **65,832.94** open before the payments, minus **28,954.69** applied, equals **36,878.25**; and 28,954.69 applied plus 2,413.22 unallocated equals **31,367.91**, last week's payments. If your total is **40,048.40**, the run applied only the exact matches and left out Rosa's decisions; if it is 36,382.79, it applied Riverside's payment, which nobody has confirmed yet.
+
+The oldest invoice is INV-4141 (Harbourline), **72** days overdue, in the 61 to 90 band. Harbourline's total is **10,211.79**, as in Step 00. Because INV-4141 is more than 60 days overdue, section 4.1 puts Harbourline on hold, and because its limit (25,000) is above 10,000, section 4.3 says the Owner is told the same day. A memo that leaves that out has left out part of the rule.
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all seventeen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 04 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 04.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 04.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A sales director wants the quarter's pipeline as something she can sort and filter, plus a one-page note for the board. Which pair of deliverables fits each reader? *Choose one.*
 
@@ -375,31 +413,37 @@ The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40*
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 04 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-04: three deliverables` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-04-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
 - [ ] `work/claude/` with `figures.csv` and a copy of each artifact: `aged-receivables.xlsx` (`aged-receivables.docx` on the free route), `overdue-memo.docx` and `monday-slides.pptx`
 - [ ] Optional: `work/chatgpt/` with ChatGPT's files
-- [ ] `work/my-checks.md` with your hand-worked total and age and the result of every check
-- [ ] **Checked:** the grand total and one age worked out by you, Claude's rule for the rest checked, and the same figures in all three deliverables
-- [ ] `NOTES.md`: the name of each artifact, one line for each of the four ways you improved the memo, and one line for each of the three ways you changed the slides
-- [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and where each kept its work
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `work/my-checks.md`: every check and every change, with your result on each
+- [ ] **Checked:** the figures tied to your own column sum and your step 03 total, the edges and one age checked by you, and each deliverable compared with the checked figures
+- [ ] Your project instructions have the fourth rule: figures come from the checked file, exactly, with the file named
+- [ ] `NOTES.md`: the name of each artifact and where its copy is, which reader each suits, and how the apps compared (if you did the optional ChatGPT part)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] Optional: `work/dashboard-note.md`
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-04-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
-> 🎉 **Your first win.** When steps 1 to 4 have passed, about 15 to 20 hours in, Step 00 included, you have done something most people who use AI never do: you handed an AI a whole job, checked what came back against its sources instead of trusting it, and turned one set of checked figures into a sheet, a memo and slides for real readers. That skill is useful at work tomorrow, in any job. It is not a level or a certificate, just a good moment to notice how far you have come, and to tell someone. The first finish line, AI Work Practitioner, is at step 12 ([Three finish lines](../README.md#milestones-and-pacing)).
+> 🎉 **Your first win.** When steps 1 to 4 have passed, about 14 to 16 hours in, Step 00 included, you have done something most people who use AI never do: you handed an AI a whole job, checked what came back against its sources instead of trusting it, and turned one set of checked figures into a sheet, a memo and slides for real readers. That skill is useful at work tomorrow, in any job. It is not a level or a certificate, just a good moment to notice how far you have come, and to tell someone. The first finish line, AI Work Practitioner, is at step 12 ([Three finish lines](../README.md#milestones-and-pacing)).
 
 ## References
 

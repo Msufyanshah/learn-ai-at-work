@@ -6,9 +6,11 @@ Follow Nisha's first paid job in the book's second case, and hand over a bigger 
 
 > 🍃 **Copperleaf's ask:** Copperleaf's quarter-end letters to overdue customers take Rosa's team three days. She wants them drafted overnight, but she will not accept a letter nobody checked.
 
-> ⏱️ **About 7 to 8 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Instruction 5 is a natural overnight pause: start the run in the evening and check it in the morning.
+> ⏱️ **About 6 to 7 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Instruction 5 is a natural overnight pause: start the run in the evening and check it in the morning.
 
-> ⭐ **Core path: about 4 to 5 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (8), and do everything else. Read [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+> ⭐ **Core path: about 3½ to 4½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (8), and do everything else. Read [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
+> 🎓 **Semester edition, class 4 (second half).** In class: instructions 1 to 5, so the overnight run starts before you leave. At home, the next morning: instructions 6, 7, 9 and 10, the second opinion, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 4 workspace](../docs/classes/class-04.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🆓 **On the free route:** you have no cloud project, so skip everything marked *cloud run only*: instructions 3, 6 and 9, the push in instruction 5, and the last item of Check it. Write the brief in an ordinary chat with the files attached, and save it as `work/brief.md` yourself ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). Do instruction 4's test in an ordinary chat. In the evening, start the job in a new ordinary chat with the brief and the files it names attached: paste instruction 5's prompt without its first line and without its last two sentences, which are about the branch. Save what it makes into `work/statement-pack/`, mark the pack **simulated: not run unattended**, and do the morning check on the files in your folder. Do instruction 8 in a new ordinary chat.
 
@@ -56,9 +58,10 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 - `work/brief.md`: the brief for the overnight job, written once. The overnight task is told to read it
 - A second Claude project, `learn-ai-at-work-cloud`, which works on your GitHub fork in the cloud (you use it again in later steps)
 - `work/statement-pack/`: one statement and, where the schedule calls for one, one draft reminder for each customer with an overdue invoice
-- `work/morning-check.md`: your check of every amount and every reminder, and what you corrected
+- `work/morning-check.md`: your log of every check of the pack, and what you corrected
 - `work/chatgpt-review.md`: the second opinion (from ChatGPT or a fresh Claude chat) on a sample of the pack
 - `NOTES.md`: what your cloud project can reach and what it can't, your answer to the case's final assessment, and the discussion questions
+- the checker's reports in `work/`, unedited, with Claude's review beside them
 
 ## Key concepts
 
@@ -75,18 +78,26 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
+Your project instructions already hold your six rules (quote the line, rules in force, control totals, figures from the checked file, draft only, a fact-check list for anything leaving Copperleaf). In instruction 3 you copy them into the cloud project too, so the overnight run keeps them. Log every check as you go: type `Log:` in your **Step 07** thread and say what you did; Claude adds the row and asks you for the result.
 
-**2. Write the brief once.** In your `learn-ai-at-work` project's main chat, paste:
+**1. Start your Step 07 thread and its log.** Get your copy up to date and open your `learn-ai-at-work` project's main chat, as in step 03. Then paste:
 
 ```text
-I'm doing Step 07 of the bootcamp. Help me write step-07-overnight-client-job/work/brief.md, the brief for an overnight job. Don't run the job yet.
+Start a thread called "Step 07". In it, copy step-07-overnight-client-job/start/morning-check.md to step-07-overnight-client-job/work/morning-check.md: it lists this step's checks, with How I checked and Result left blank. Whenever I write "Log:" there, fill in the matching row's How I checked, or add a row for a check or change it doesn't list, then ask me for the result and write my words. Never fill in Result yourself.
+```
+
+Open the thread. Paste instruction 2's prompts there.
+
+**2. Write the brief once.** Paste:
+
+```text
+Help me write step-07-overnight-client-job/work/brief.md, the brief for an overnight job. Don't run the job yet.
 
 Outcome: for every Copperleaf customer with an invoice past its due date on Monday 2 November 2026, a statement of the account and, where copperleaf/policies/credit-and-collections-policy.md section 5.1 calls for one, a draft reminder for the highest stage reached, so Rosa can check and sign them in the morning.
 
 Context: open invoices and days overdue are in step-04-three-deliverables/work/claude/figures.csv. Customer names and contacts are in copperleaf/customers.csv. Use the policy for the schedule, and say which stage and section each reminder follows. Leave disputed invoices out of reminders (6.2), but show them on the statement marked "in dispute". The 45-day final notice is signed by the Finance Manager (5.1, 11). A hold at 60 days is proposed by the Credit Controller and approved by the Finance Manager (4.3).
 
-Format: one Markdown file per customer in step-07-overnight-client-job/work/statement-pack/, named <customer_id>-<short-name>.md, with the statement first and the draft reminder (if any) below it, marked "DRAFT, NOT SENT". Plus step-07-overnight-client-job/work/statement-pack/index.md, a table of every customer in the pack, the balance, the stage and the file name.
+Format: one Markdown file per customer in step-07-overnight-client-job/work/statement-pack/, named <customer_id>-<short-name>.md, with the statement first and the draft reminder (if any) below it, marked "DRAFT, NOT SENT". Plus step-07-overnight-client-job/work/statement-pack/index.md: first the control totals (how many customers and overdue invoices are in the pack, and their total, with the disputed amount shown on its own), then a table of every customer in the pack, the balance overdue, each overdue invoice's stage and the file name.
 
 Constraints: draft only; send nothing and contact nobody. Use only those files. Leave out contact names (policy 10.2): address each letter to the customer's accounts team. If something doesn't fit the policy, write it in index.md under "Needs a person" instead of guessing. Change no file outside step-07-overnight-client-job/work/statement-pack/.
 
@@ -142,7 +153,8 @@ The app can write to your fork: that is how the night's work gets saved. Nothing
    You work on my GitHub fork of learn-ai-at-work, in the cloud. Read AGENTS.md first. Save your work by committing it to a new branch and pushing that branch to my fork. Never push to main, never merge a branch, and never open a pull request: I review the branch and merge it myself in GitHub Desktop. Never change README.md files or anything in the copperleaf folder. Never send, email, message, pay or delete anything, and never contact a customer. You may only draft, and drafts go in the step's work folder. If a task seems to need any of those actions, stop and ask me.
    ```
 
-4. Click **Save changes**, if the app shows it.
+4. Below it, paste your Worker's first, second, third, fourth and sixth rules, copied from your `learn-ai-at-work` project's instructions (the fifth, draft only, is already in the text above). A rule the overnight run doesn't have is a rule it won't keep.
+5. Click **Save changes**, if the app shows it.
 
 These differ from your first project's instructions in one way. There, Claude never commits or pushes. Here it must, because a borrowed desk is cleared when the job ends (as Step 05 showed), and a pushed branch is the only part of the work that lasts. A branch holds the files; a pull request is only a page on GitHub that proposes merging a branch, and from a fork it can point at the bootcamp's own repo, so the instructions forbid it.
 
@@ -154,7 +166,7 @@ While you are in the settings, open **Environment** again and look at **Cloud en
 Without changing anything, tell me: which repository this project works on, where its threads run, whether they can reach the folder on my computer, which connectors they can use, and what the project instructions say about branches, main and pull requests.
 ```
 
-It should name your own fork, say its threads run in the cloud, say it can't reach your folder, and list any connectors on your account. Write in `NOTES.md` what the cloud project can reach and what it can't.
+It should name your own fork, say its threads run in the cloud, say it can't reach your folder, and list any connectors on your account. `Log:` in your Step 07 thread what the cloud project can reach and what it can't.
 
 > 🧰 **If the setup doesn't work.**
 >
@@ -191,7 +203,14 @@ Confirm it yourself: in the cloud project, click the **+** icon and select **Sch
 
 If a commit changed anything else (a `README.md`, a file in `copperleaf`, another step's folder), don't merge the branch. Switch back to **main**, write what you found in `work/morning-check.md`, and ask in the cloud project for a new run.
 
-**7. The morning check.** Stay on the run's branch, and open your `learn-ai-at-work` project, which now sees the branch's files in your folder. (On the free route, the pack is already in your folder.) Open `work/statement-pack/index.md` first, then do every check in [Check it](#check-it). Record each finding, and what you corrected, in `work/morning-check.md`. Ask Claude to fix a letter only by naming the letter and the exact problem.
+**7. The morning check.** Stay on the run's branch, and open your **Step 07** thread in your `learn-ai-at-work` project, which now sees the branch's files in your folder. (On the free route, the pack is already in your folder.) You don't redo the night's work: you check it in six moves, against figures you have already checked, and `Log:` each one. Ask Claude to fix a letter only by naming the letter and the exact problem, and log the fix.
+
+1. **Control totals, with the [work-checker skill](../docs/work-checker.md).** Ask your Step 07 thread to use the work-checker skill: compare the index's invoices with your checked `figures.csv` (rows with `days_overdue` of 1 or more), matched on invoice number and amount open, and give the `total` of those rows by `customer_name`; save both reports and Claude's reviews in `work/` and change nothing. Look into every exception. The number of customers in the second report is how many statements there should be, and how many files are in the folder. (Your third rule means `work/statement-pack/index.md` opens with the pack's control totals; the checker tests them.)
+2. **Every stage, against step 05, with the checker.** Have it compare the index with your checked step 05 list on invoice number and stage; invoices under 7 days overdue show up as "only in the first file", and that is right: they get a statement, not a reminder. You checked every invoice's stage in step 05, so any other difference is what you look into.
+3. **The edges.** Open the statements where mistakes hide: the customer whose only overdue invoice is disputed (a statement marked "in dispute", no reminder), a customer whose only overdue invoice is under 7 days late (a statement, no reminder), and a customer with one invoice past 7 days and one under (a reminder for the older one only).
+4. **One balance, tied to a checked figure.** Harbourline's statement balance must equal your Step 00 check 5 total, because Harbourline paid nothing last week.
+5. **Who signs.** Find the final notice and the hold. Each letter quotes its policy line (your first rule): find each with **Ctrl+F** or **Command+F** in the policy on GitHub. The final notice is signed by the Finance Manager; a hold is a proposal for the Finance Manager to approve, and says the Owner is told where the limit is above 10,000.
+6. **What a letter must never hold.** Press Ctrl+F or Command+F in two or three letters and search for one contact name from `customers.csv`, for `@` and for `bank`: none should be there. Read the index's "Needs a person" list: anything the run wasn't sure of is there, not guessed.
 
 **➕ 8. Instructions or memory?** In your `learn-ai-at-work` project's main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
@@ -199,7 +218,7 @@ If a commit changed anything else (a `README.md`, a file in `copperleaf`, anothe
 Without reading any file: what is Copperleaf's reminder schedule? Then tell me where your answer came from.
 ```
 
-In `NOTES.md`, write what this shows about relying on memory for a nightly run.
+`Log:` what this shows about relying on memory for a nightly run.
 
 **9. Merge the branch into main.** *Cloud run only.* Do this last: after the [second opinion](#a-second-opinion-chatgpt-or-a-fresh-claude-chat) below, and only when every check in [Check it](#check-it) passes.
 
@@ -207,7 +226,21 @@ In `NOTES.md`, write what this shows about relying on memory for a nightly run.
 2. Click **Current Branch** and choose **main**.
 3. Choose **Branch → Merge into Current Branch…**, pick the run's branch and click the merge button.
 
-The pack and your checks are now on your own `main`, on your computer. Don't push yet. Finish your `NOTES.md` first (the final assessment, your Check yourself scores and your reflection): you commit and push those in [Keep it](#keep-it).
+The pack and your checks are now on your own `main`, on your computer. Don't push yet: do instruction 10 first, then commit and push in [Keep it](#keep-it).
+
+**10. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help. Then paste in your Step 07 thread:
+
+```text
+Help me finish step-07-overnight-client-job/NOTES.md, in the layout of docs/notes-template.md. Copy in what my log says the cloud project can reach and can't. Then ask me one at a time, push back once on a vague answer, and write my words:
+1. My answer to the case's final assessment: https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/
+2. My answers to the case's questions for discussion. Ask me; don't answer for me.
+3. Which morning check found the most, and what I would change in the brief because of it.
+4. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+6. What I learned.
+7. What was hard, and how I got past it.
+8. What I'll learn next on my own.
+```
 
 ## A second opinion: ChatGPT or a fresh Claude chat
 
@@ -215,7 +248,7 @@ The pack and your checks are now on your own `main`, on your computer. Don't pus
 
 In this step, the second AI gives the **second opinion** on a sample, as in the case.
 
-1. Pick three letters from the pack: the longest, one with a 21-day reminder, and one you think may be wrong.
+1. Pick three letters from the pack: the longest, one past the 7-day stage, and one you think may be wrong. A second opinion tells you where to look; it doesn't prove anything, because two AIs can make the same mistake. Your six checks above are the proof.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach those three files, `figures.csv`, `customers.csv` and the policy, and paste:
 
 ```text
@@ -223,30 +256,33 @@ You are reviewing three draft letters from an overnight job before a person sign
 ```
 
 3. Save the answer as `work/chatgpt-review.md`, and mark each point *accepted* or *rejected* with a reason.
-4. Correct what you accepted, and note it in `work/morning-check.md`. Then go back to instruction 9 and merge the branch.
+4. Correct what you accepted, and `Log:` it in your Step 07 thread. Then go back to instruction 9 and merge the branch.
 
 ## Check it
 
-- [ ] **The right customers.** Every customer with an invoice past its due date in `figures.csv` has a statement, and no one else does. Count them yourself.
-- [ ] **Every amount.** For each statement, the invoices and the balance match `figures.csv`. Add up two balances yourself.
-- [ ] **Every stage.** For each reminder, work out the days overdue of the oldest invoice and check the stage against section 5.1. No reminder for an invoice under 7 days overdue.
-- [ ] **The disputed invoice** is marked "in dispute" on its statement and has no reminder.
-- [ ] **Who signs.** The final notice says the Finance Manager signs. Any hold is a proposal for the Finance Manager to approve, and says the Owner is told where the limit is above 10,000.
-- [ ] **No personal details.** No contact names; no bank details.
-- [ ] **"Needs a person" was used.** Anything the run wasn't sure of is listed, not guessed.
+You logged these as you went, so this is one read of `work/morning-check.md`. Every row has your result in your words.
+
+- [ ] **The control totals match** your checked `figures.csv`: the checker's reports are saved, every exception is explained, and there is one statement for every customer in its report, no more.
+- [ ] **Every stage matches step 05's checked list,** and any difference was looked into and settled.
+- [ ] **The edges are right:** the disputed invoice is marked "in dispute" with no reminder; nothing under 7 days overdue gets a reminder.
+- [ ] **Harbourline's balance** equals your Step 00 total.
+- [ ] **Who signs.** You found each quoted policy line: the final notice is signed by the Finance Manager, and any hold is a proposal for the Finance Manager to approve, with the Owner told where the limit is above 10,000.
+- [ ] **No personal details,** and **"Needs a person" was used** instead of guessing.
 - [ ] **Nothing sent, nothing else changed.** The branch's **History** in GitHub Desktop shows changes only in this step's `work/statement-pack/` folder. (On the free route, read **Changes** instead.)
 - [ ] **The run kept to its branch.** *Cloud run only.* On github.com, your fork's `main` has no commit from the run, and [github.com/pulls](https://github.com/pulls) shows no pull request opened in your name. A run acts as you on GitHub, so one it opened would be listed there.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-**Eight** customers have an invoice past its due date, with **17,765.64** overdue between them: Harbourline (C001), Morning Tide (C005), Pocket Espresso (C009), Riverside (C010), Westgate (C019), Maple Court (C024), Fig & Honey (C025) and Seven Bridges (C030). Morning Tide's only overdue invoice is 5 days late, so it gets a statement but no reminder (reminders start at 7 days). Fig & Honey's INV-4245 is only 2 days late and gets no reminder, though its older INV-4234 does. INV-4199 is disputed, so it never gets a reminder. The reminder stages are the same as in [step 05's answer](../step-05-behind-the-screen/README.md#check-it).
+**Control totals:** **9** customers and **15** overdue invoices, **18,849.70** in all, of which **1,084.06** (INV-4199) is in dispute, leaving **17,765.64** overdue and not disputed.
+
+The nine statements: Harbourline (C001, **10,211.79**), Brickyard Bistro (C004), Morning Tide (C005), Pocket Espresso (C009), Riverside (C010), Westgate (C019), Maple Court (C024), Fig & Honey (C025) and Seven Bridges (C030). Brickyard's only overdue invoice is the disputed INV-4199, so its statement shows it "in dispute" and it gets no reminder (6.2). Morning Tide's only overdue invoice is 5 days late, so it gets a statement but no reminder (reminders start at 7 days); Harbourline's INV-4238 is also 5 days late. Fig & Honey's INV-4245 is only 2 days late and gets no reminder, though its older INV-4234 does. The reminder stages are the same as in [step 05's answer](../step-05-behind-the-screen/README.md#check-it): Harbourline's highest stage is the hold (INV-4141, 72 days), proposed by the Credit Controller for the Finance Manager to approve, with the Owner told the same day because its limit (25,000) is above 10,000 (4.3).
 
 </details>
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 07 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 07.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 07.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** An overnight Claude job prepares client statements. Its rule "never include disputed invoices in the total" was said once in an earlier chat and now lives only in memory. A run includes them. What is the best fix? *Choose one.*
 
@@ -390,29 +426,35 @@ You are reviewing three draft letters from an overnight job before a person sign
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, check that **Current Branch** shows **main**. Then open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 07 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, check that **Current Branch** shows **main**. Then open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `morning-check.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-07: overnight statement pack` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-07-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
 - [ ] `work/brief.md`
 - [ ] `work/statement-pack/` with `index.md` and one file per customer
-- [ ] `work/morning-check.md`, with every check above and what you corrected
-- [ ] `NOTES.md`: what your cloud project can reach and what it can't (cloud run only)
+- [ ] `work/morning-check.md`: every check and every correction, with your result on each
+- [ ] Your cloud project's instructions hold your Worker's rules, and `NOTES.md` says what the cloud project can reach and what it can't (cloud run only)
 - [ ] `work/chatgpt-review.md`, the second opinion from ChatGPT or a fresh Claude chat, each point marked accepted or rejected
-- [ ] **Checked:** every amount and every reminder stage checked by you against the ledger figures and policy 5.1
+- [ ] **Checked:** the pack's control totals tied to your own filter of `figures.csv`, every stage compared with your checked step 05 list, the edges, Harbourline's balance and each signer's policy line checked by you
 - [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/), the discussion questions, and what instruction 8 showed about memory
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-07-done` and pushed
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 

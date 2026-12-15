@@ -162,10 +162,10 @@ Reading about a client is not the same as knowing it. Before you work for Copper
 
 ### Talk it through with Claude
 
-In your Claude project's main chat, paste this. Claude asks the questions and you answer them; it doesn't lecture you.
+In your Claude project's main chat, paste this. Files are read in threads, so it starts one called **Copperleaf quiz**: open it from the **Overview** pane and answer there. Claude asks the questions and you answer them; it doesn't lecture you.
 
 ```text
-Answer here, without starting a thread. I'm about to start work for Copperleaf Supply, the client in this bootcamp, and I want to be sure I understand the case. Read copperleaf/README.md, and open the other files in copperleaf/ only to check my answers.
+In a new thread called Copperleaf quiz: I'm about to start work for Copperleaf Supply, the client in this bootcamp, and I want to be sure I understand the case. Read copperleaf/README.md, and open the other files in copperleaf/ only to check my answers.
 
 Ask me one question at a time, and wait for my answer before the next. Cover: what Copperleaf does and for whom, how a sale becomes money, what each file and each column holds, how the files connect to each other, and who at Copperleaf decides what. At least twice, ask me to open a file myself and find something in it.
 

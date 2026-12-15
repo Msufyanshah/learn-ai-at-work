@@ -6,9 +6,11 @@ Step back and see where the work you did in steps 3 to 9 fits in the bigger chan
 
 > 🍃 **Copperleaf's ask:** Amira keeps hearing that AI will change how companies like Copperleaf work. Before she spends more money on it, she wants a plain one-page answer: what is changing, where Copperleaf is today, and what comes next.
 
-> ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 2½ to 3½ hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
-> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (6), and do everything else. Read [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+> ⭐ **Core path: about 1½ to 2½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part, the optional second opinion and the instruction marked ➕ (6), and do everything else. Read [Preface, "The ladder of interaction"](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+
+> 🎓 **Semester edition, class 6.** This step is the class's concept talk. In class: instructions 1 to 3. At home: instructions 4, 5 and 7, the must-read lesson (this step has no Check yourself round), the practice questions and the Finish. Skip the ➕ instructions and the optional second opinion ([class 6 workspace](../docs/classes/class-06.md); [how the semester edition works](../docs/semester-edition.md)).
 
 > 🎯 **The AI skill in this step:** seeing where AI work is heading, on the ladder of interaction and the five horizons, and placing a real piece of work on it. Copperleaf is only the material you practise on.
 
@@ -43,7 +45,8 @@ Owners like Amira hear big promises about AI. Your job is to give a plain, hones
 
 - `work/three-ways.md`: one piece of Copperleaf's Monday work done as a chatbot question, a delegated task and a standing responsibility, with what your job becomes each time
 - `work/briefing-for-amira.md`: a one-page briefing on the ladder and the five horizons for Copperleaf, with every claim about an AI product dated and sourced
-- `work/chatgpt-briefing-review.md`: the second opinion on the briefing (from ChatGPT or a fresh Claude chat)
+- `work/my-checks.md`: your log of every check
+- Optional: `work/chatgpt-briefing-review.md`, a second opinion on the briefing
 - `NOTES.md`: your chosen route through the book, the four exams and one way to earn from these skills
 
 ## Key concepts
@@ -58,12 +61,20 @@ Owners like Amira hear big promises about AI. Your job is to give a plain, hones
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
+Your project instructions already hold seven rules, so the prompts don't repeat them: in particular, Claude quotes the exact line for anything it takes from a source (rule 1). Log every check as you go: type `Log:` in your Step 10 thread and say what you did; Claude adds the row and asks you for the result.
+
+**1. Start your Step 10 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
+
+```text
+Start a thread called "Step 10". In it, create step-10-the-big-picture/work/my-checks.md with a table: Check, How I checked, Result. Whenever I write "Log:" there, add a row for each check or change with the first two columns, then ask me for the result and write my words. Never fill in Result yourself.
+```
+
+Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 
 **2. One job, three ways.** Choose one piece of Copperleaf's Monday work you already know, such as "find the payments that need a person". Do it three ways, saving what each gives you:
 
 - **As a chatbot question,** in an ordinary chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)) with no files attached: `What should a finance team do with a customer payment that has no invoice reference?`
-- **As a delegated task,** in your project thread:
+- **As a delegated task,** in your Step 10 thread:
 
   ```text
   Using copperleaf/payments-week-44.csv, copperleaf/invoices.csv and section 8 of the policy, list last week's payments that need a person, with the reason for each. Save nothing; just show me.
@@ -77,18 +88,24 @@ Describe, in under 200 words, how "find the payments that need a person" would w
 **3. Write the three ways down.** Paste:
 
 ```text
-Write step-10-the-big-picture/work/three-ways.md: a table with three rows (chatbot question, delegated task, standing responsibility) and the columns: what I typed, what came back, which rung of the ladder of interaction it is (from the book's Preface), and what my job became (asking, checking, or setting limits and reviewing). Base it on what we did in this thread. Never commit or push.
+Write step-10-the-big-picture/work/three-ways.md: a table with three rows (chatbot question, delegated task, standing responsibility) and the columns: what I typed, what came back, which rung of the ladder of interaction it is, with the Preface's exact line for that rung, and what my job became (asking, checking, or setting limits and reviewing). Base it on what we did in this thread.
 ```
 
-Correct anything that isn't what happened.
+Correct anything that isn't what happened. Then check the rungs in one move: open the [Preface](https://agentfactory.panaversity.org/preface/#the-ladder-of-interaction) and find each quoted line with **Ctrl+F** or **Command+F**. Does the line describe what you actually did on that row? `Log:` it.
 
 **4. Draft the briefing for Amira.** Paste:
 
 ```text
-Draft step-10-the-big-picture/work/briefing-for-amira.md, one page for Copperleaf's owner, in plain words. Sections: "What is changing" (the ladder of interaction and the five horizons, as the book's Preface and Five Horizons pages describe them; quote no more than one short line); "Where Copperleaf is today" (based on what we did in steps 3 to 9 of this bootcamp: which rungs the work is on now); "What the next rung would ask of Copperleaf" (the briefing, limits, checking and an accountable person it would need); and "Claims with a date" (every statement about a specific product's features, price or availability, each with the date and source, or removed). Keep it to one page. Never commit or push.
+Draft step-10-the-big-picture/work/briefing-for-amira.md, one page for Copperleaf's owner, in plain words. Sections: "What is changing" (the ladder of interaction and the five horizons, as the book's Preface and Five Horizons pages describe them; quote no more than one short line); "Where Copperleaf is today" (based on what we did in steps 3 to 9 of this bootcamp: which rungs the work is on now); "What the next rung would ask of Copperleaf" (the briefing, limits, checking and an accountable person it would need); and "Claims with a date" (every statement about a specific product's features, price or availability, each with the date, the source's link and the exact line it relies on, or removed). After the page, under "Sources for Copperleaf today", list each thing the page says Copperleaf does now, with the step and file of this bootcamp that shows it. Keep the page itself to one page.
 ```
 
-**5. Date every product claim.** Read the draft. For each claim about a product, open the source it gives and check the claim is there and the date is right. Where it has no source, either find one in the book (for example, [Which plan has what](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/#which-plan-has-what)) or remove the claim. Ask Claude to make only those changes.
+**5. Check the claims, quote by quote.** You don't research each claim: you check that the quote is where Claude says it is. `Log:` each move.
+
+1. **Every product claim.** Open each source link and find the quoted line with Ctrl+F or Command+F. Is it there, is the date the page's date, and does the claim say no more than the line? Where a claim has no source, either find one in the book (for example, [Which plan has what](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/#which-plan-has-what)) or remove it.
+2. **Copperleaf today.** Read the "Sources for Copperleaf today" list: each item should name a file you made. Open two of them. Anything the list can't point to comes out of the page.
+3. **Read it as Amira.** Read the page once as Copperleaf's owner would, in five minutes: mark every word she would have to ask about.
+
+Ask Claude to make only those changes, and remove the sources list from the page Amira gets (keep it in your log).
 
 **➕ 6. Choose your route.** Read How to Use This Book, the Certification and Portfolio Roadmaps, the FDE 2027 Master Plan and From Skills to Income. Then paste:
 
@@ -96,11 +113,23 @@ Draft step-10-the-big-picture/work/briefing-for-amira.md, one page for Copperlea
 Ask me five short questions, one at a time, to help me choose my route through The AI Agent Factory: my job, the time I have, whether I want to build or manage, which exam I'm aiming for, and how I'd like to earn. Then suggest a route using only the book's own routes and the four ways to earn, and say which pages you based it on.
 ```
 
-Write your chosen route in `NOTES.md`, in your own words: the book route, the exams you plan to take and when, and one way to earn you want to try.
+Claude records your chosen route in instruction 7.
 
-## A second opinion: ChatGPT or a fresh Claude chat
+**7. Finish.** Paste:
 
-> **The second opinion is required; ChatGPT is optional.** A second opinion works best from an AI that has never seen the work. If you have ChatGPT, use it as below. If not, do it in Claude: start an incognito chat outside your project ([Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)), attach the same files, paste the same prompt, and save the answer under the same file name, with a first line saying which app made it.
+```text
+Help me finish step-10-the-big-picture/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
+1. If I did instruction 6: my route through the book, the exams I plan to take and when, and one way to earn I want to try. Ask me; don't answer for me.
+2. Which rung most of Copperleaf's work is on now, and what the next rung would ask of me.
+3. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+4. What I learned.
+5. What was hard, and how I got past it.
+6. What I'll learn next on my own.
+```
+
+## ➕ Optional: a second opinion, in ChatGPT or a fresh Claude chat
+
+> **Optional.** On a one-page briefing whose every claim you have already found at its source, a second AI adds little: two AIs can make the same mistake, and agreeing doesn't make them right. Do it if you want the practice; it earns no points and you can go straight to [Check it](#check-it). If you do it without ChatGPT, start an incognito chat outside your project ([Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)), attach the same files and paste the same prompt.
 
 1. Optional, in ChatGPT only: ask instruction 2's chatbot question there too, and add its answer to `three-ways.md`.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach `work/briefing-for-amira.md` and paste:
@@ -113,21 +142,23 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 
 ## Check it
 
-- [ ] **The rungs are the book's.** Each rung in `three-ways.md` matches the Preface's ladder of interaction; check each one against the page.
-- [ ] **"Where Copperleaf is today" is true.** Everything it says Copperleaf does now is something you did in steps 3 to 9.
-- [ ] **Every product claim is dated and sourced,** and you opened each source.
-- [ ] **One page, plain words.** Amira could read it in five minutes without asking what a word means.
-- [ ] **Your route is yours.** `NOTES.md` explains it in your own words, not the AI's.
+You logged these as you went, so this is one read of `work/my-checks.md`. Every row has your result in your words.
+
+- [ ] **The rungs are the book's.** You found each quoted Preface line, and it describes what you did on that row.
+- [ ] **Every product claim is dated and sourced.** You found each quoted line at its source, and no claim says more than its line.
+- [ ] **"Where Copperleaf is today" is true.** Every item points to a file you made in steps 3 to 9, and you opened two.
+- [ ] **One page, plain words.** You read it as Amira, and every word she would have asked about is gone or explained.
+- [ ] **Your route is yours** (if you did instruction 6): `NOTES.md` has it in your own words, as you answered.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 10 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all twelve on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 10.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 10.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A manager says, "Our AI answers questions when asked, but we want it to own the weekly overdue-accounts review without anyone asking." Where is that on the ladder of interaction? *Choose one.*
 
 - **A.** A role, held over time and started by its triggers
 - **B.** A task: the review is one job with a clear end
-- **C.** A query, asked each week by whoever needs the list
+- **C.** A query, asked each week by whoever happens to need the list
 - **D.** A message, sent by a person to start each review
 
 **2.** A colleague's slide says, "Claude's Team plan costs X per seat and includes feature Y." What should the slide also show? *Choose one.*
@@ -168,7 +199,7 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 **7.** A manager uses the same request three ways: a chat answer, a task, and a role. What changes as the same request moves up the ladder? *Choose one.*
 
 - **A.** Who starts it, how long it runs and how much control it needs
-- **B.** Only the model used: the words of the request stay the same
+- **B.** Only the model used: the words of the request stay exactly the same
 - **C.** Only the price: longer-running work costs more to run
 - **D.** Nothing that matters: the same text box is used each time
 
@@ -238,25 +269,31 @@ Review this one-page briefing for a company owner. Mark every claim about an AI 
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+```text
+Use the work-checker skill to check my step 10 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
+
+1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-10: the big picture` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-10-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
 - [ ] `work/three-ways.md` and `work/briefing-for-amira.md`
-- [ ] `work/chatgpt-briefing-review.md`, the second opinion from ChatGPT or a fresh Claude chat, each point marked accepted or rejected
-- [ ] **Checked:** every product claim in the briefing opened at its source and dated, and every rung checked against the Preface
+- [ ] `work/my-checks.md`: every check, with your result on each (optional: `work/chatgpt-briefing-review.md`)
+- [ ] **Checked:** every product claim's quoted line found at its source with its date, every rung's Preface line found, and two of the "Copperleaf today" files opened
 - [ ] `NOTES.md`: your route through the book, the exams you plan to take, and one way to earn
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
-- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-10-done` and pushed
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
+- [ ] Committed and pushed
 
 ## References
 

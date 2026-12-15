@@ -82,17 +82,17 @@ Before you tag a step, end its `NOTES.md` with three lines, in your own words. T
 2. **Hard:** what was hard, and how you got past it.
 3. **Next on my own:** one thing you will learn next, by yourself, with where you will learn it.
 
+You don't have to write them up. Claude asks you the three questions in the chat, one at a time, and records your answers in `NOTES.md`. The words are yours: Claude only records them.
+
+```text
+Ask me my three reflection questions for this step, one at a time: what I learned, what was hard and how I got past it, and what I will learn next on my own. Wait for each answer, and push back once if it is vague. Then add my answers to this step's NOTES.md under "Reflection", as "Learned", "Hard" and "Next on my own", in my words, not yours. Don't change any other file.
+```
+
 Here is an example from step 5:
 
 > **Learned:** a scheduled run remembers only what is in its files, not what we said in the chat.
 > **Hard:** my first reminder list included an invoice the customer had disputed. I caught it by checking each line against policy 5.1, and added the rule to my brief.
 > **Next on my own:** try the same job as a scheduled task in ChatGPT and compare.
-
-Write the lines yourself. If you get stuck, ask Claude to help you think, not to write them for you:
-
-```text
-I'm about to write my reflection for this step. Ask me three questions, one at a time, about what I learned, what was hard and what I want to learn next. Push back if my answers are vague. Don't write the reflection for me and don't change any files.
-```
 
 Before a milestone, read your reflection lines from the earlier steps. Your "Next on my own" lines are your own study plan. Tick off the ones you did.
 

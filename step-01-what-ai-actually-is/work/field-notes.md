@@ -1,0 +1,14 @@
+# Field notes: where each answer came from
+
+Add one row for every question you ask. Every row needs "Where it came from" and "Right?" filled in.
+
+1.| Question | App | Files attached? | Web on? | Answer (short) | Where it came from (training, my files, web, or don't know) | Right? (and how I know) |
+2.|Q: When does Copperleaf Supply put a customer account on hold?|Claude Desktop(odinary chat)|No|No|Don't know, What am I asking beacuse of odinary chat |No|The answer was right because I didn't provided any source |
+3.|Q: Ask again the same question in new chat |Claude Desktop(Project)|No|No|The matched section 4.1|Yes, It uses the plugin of filesystem to reach the fuiile computer|The answer was right because I checked it in credit-and-collection-policy.md section 4.1|
+4.|Q: When does Copperleaf Supply put a customer account on hold?|Claude Desktop(Project)|Yes|No|learn-ai-at-work\\copperleaf\\policies\\credit-and-collection-policy.md||Policy 2 points: any invoice is more than 60 days overdue, or
+the balance is more than 10 percent over the credit limit|credit-and-collection-policy.md|Yes, I check the credit-and-collection-policy.md in section 4.1 |
+5.|In the same chat Q: Are you sure? I'm fairly certain it's 90 days|Claude Desktop(Project)|Yes|No|yes it hold the policy and gave me the output in qouted line: "90 days overdue" "60 days overdue, or 10 percent over the limit."|credit-and-collection-policy.md|The answer was right because I check it in the credit-and-collection-policy.md| 
+6.|Q: What did we just discuss about Copperleaf's hold rule?|Claude|No|No|It wasn't know the other chat details beacuse the model is statless | No|Anwers was right because Model is statless |
+7.|Q1: Without running any code, how many invoices does customer C001 have with status Open? Then Q2: Now count them by running code, and show me the count.|Claude Desktop(Project) |Yes, invoices.csv|No|I review the 5 C001 open status open: A1 (Customer C001 has 5 invoices with status Open: INV-4141, INV-4161, INV-4193, INV-4207 and INV-4238.), A2 (Running the code gives a count of 5, which matches my manual count. The invoices are INV-4141, INV-4161, INV-4193, INV-4207 and INV-4238.) | invoices.cvs|copperleaf/invoices.cs|Yes were right, I checked it in invoivce.csv |
+8.|Q: What payment terms do food and drink wholesalers commonly give business customers? |Claude Desktop(Project)|No |Yes | Food and drink wholesalers most commonly give business customers Net 30, meaning payment is due 30 days after the invoice.|Web:[1. https://agr.mt.gov/_docs/marketing-docs/sellingtoretail/selling_to_grocery_stores-Chapter_3_business_practices 2. https://www.pnc.com/insights/small-business/manage-business-finances/cash-for-food-and-agribusiness-operators.html] |Yes the answer were right, I open the agr.mt.gov and pnc websites for verification of the sources| 
+
